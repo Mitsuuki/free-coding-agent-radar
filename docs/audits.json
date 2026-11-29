@@ -1,6 +1,6 @@
 {
-  "updated": "2026-11-28T23:45:49.341901+00:00",
-  "eligible": 208,
+  "updated": "2026-11-29T07:40:22.699906+00:00",
+  "eligible": 214,
   "audits": [
     {
       "repo": "CodebuffAI/freebuff",
@@ -101,7 +101,7 @@
     {
       "repo": "backnotprop/plannotator",
       "url": "https://github.com/backnotprop/plannotator",
-      "checked": "2026-11-22T11:25:22.229707+00:00",
+      "checked": "2026-11-29T07:40:22.699906+00:00",
       "status": "Review required",
       "notes": [
         "npm install lifecycle hooks are declared; inspect before installation.",
@@ -109,9 +109,9 @@
       ],
       "checks": {
         "license": "Apache-2.0",
-        "last_push": "2026-11-22T11:21:51Z",
+        "last_push": "2026-11-29T07:16:02Z",
         "archived": false,
-        "stars": 14271,
+        "stars": 15599,
         "root_files": 33,
         "security_policy_root": true,
         "dependency_manifests": [
@@ -6644,6 +6644,324 @@
         "npm_lifecycle_hooks": [],
         "exact_pins_found": 0,
         "unresolved_entries": 1,
+        "pins_checked": 0,
+        "known_advisory_matches": null
+      },
+      "errors": []
+    },
+    {
+      "repo": "srvsngh99/Krill",
+      "url": "https://github.com/srvsngh99/Krill",
+      "checked": "2026-11-29T07:40:22.699906+00:00",
+      "status": "Review required",
+      "notes": [
+        "Review installer scripts before running them.",
+        "No exact dependency versions checked; lockfiles and transitive dependencies are not covered."
+      ],
+      "checks": {
+        "license": "MIT",
+        "last_push": "2026-11-29T07:39:36Z",
+        "archived": false,
+        "stars": 7,
+        "root_files": 22,
+        "security_policy_root": false,
+        "dependency_manifests": [],
+        "install_script_names": [
+          "install.sh"
+        ],
+        "exact_pins_found": 0,
+        "unresolved_entries": 0,
+        "pins_checked": 0,
+        "known_advisory_matches": null
+      },
+      "errors": []
+    },
+    {
+      "repo": "ctxpipe-ai/ctxpipe",
+      "url": "https://github.com/ctxpipe-ai/ctxpipe",
+      "checked": "2026-11-29T07:40:22.699906+00:00",
+      "status": "Review required",
+      "notes": [
+        "Some dependency entries were outside the supported or bounded review."
+      ],
+      "checks": {
+        "license": "MIT",
+        "last_push": "2026-11-29T07:33:53Z",
+        "archived": false,
+        "stars": 28,
+        "root_files": 42,
+        "security_policy_root": false,
+        "dependency_manifests": [
+          "package.json",
+          "pnpm-lock.yaml"
+        ],
+        "install_script_names": [],
+        "npm_lifecycle_hooks": [],
+        "exact_pins_found": 3,
+        "unresolved_entries": 11,
+        "pins_checked": 3,
+        "known_advisory_matches": 0
+      },
+      "errors": []
+    },
+    {
+      "repo": "aterrylu/autonomOS",
+      "url": "https://github.com/aterrylu/autonomOS",
+      "checked": "2026-11-29T07:40:22.699906+00:00",
+      "status": "Review required",
+      "notes": [
+        "npm install lifecycle hooks are declared; inspect before installation.",
+        "Published advisories match one or more checked dependency versions; review upgrades before use.",
+        "Some dependency entries were outside the supported or bounded review."
+      ],
+      "checks": {
+        "license": "MIT",
+        "last_push": "2026-11-29T07:35:16Z",
+        "archived": false,
+        "stars": 10,
+        "root_files": 27,
+        "security_policy_root": false,
+        "dependency_manifests": [
+          "package.json",
+          "pnpm-lock.yaml"
+        ],
+        "install_script_names": [],
+        "npm_lifecycle_hooks": [
+          "postinstall",
+          "prepare"
+        ],
+        "exact_pins_found": 1,
+        "unresolved_entries": 6,
+        "pins_checked": 1,
+        "known_advisory_matches": 1
+      },
+      "errors": []
+    },
+    {
+      "repo": "cloveric/tarobird",
+      "url": "https://github.com/cloveric/tarobird",
+      "checked": "2026-11-29T07:40:22.699906+00:00",
+      "status": "Review required",
+      "notes": [
+        "Some dependency entries were outside the supported or bounded review."
+      ],
+      "checks": {
+        "license": "AGPL-3.0",
+        "last_push": "2026-11-29T07:31:36Z",
+        "archived": false,
+        "stars": 309,
+        "root_files": 36,
+        "security_policy_root": false,
+        "dependency_manifests": [
+          "package-lock.json",
+          "package.json"
+        ],
+        "install_script_names": [],
+        "npm_lifecycle_hooks": [],
+        "exact_pins_found": 30,
+        "unresolved_entries": 6,
+        "pins_checked": 30,
+        "known_advisory_matches": 0
+      },
+      "errors": []
+    },
+    {
+      "repo": "sbluemin/fleet-harness",
+      "url": "https://github.com/sbluemin/fleet-harness",
+      "checked": "2026-11-29T07:40:22.699906+00:00",
+      "status": "Review required",
+      "notes": [
+        "npm install lifecycle hooks are declared; inspect before installation.",
+        "Some dependency entries were outside the supported or bounded review."
+      ],
+      "checks": {
+        "license": "MIT",
+        "last_push": "2026-11-29T07:38:14Z",
+        "archived": false,
+        "stars": 18,
+        "root_files": 20,
+        "security_policy_root": false,
+        "dependency_manifests": [
+          "package.json",
+          "pnpm-lock.yaml"
+        ],
+        "install_script_names": [],
+        "npm_lifecycle_hooks": [
+          "postinstall"
+        ],
+        "exact_pins_found": 3,
+        "unresolved_entries": 2,
+        "pins_checked": 3,
+        "known_advisory_matches": 0
+      },
+      "errors": []
+    },
+    {
+      "repo": "Yu-Robotics/remote-cli",
+      "url": "https://github.com/Yu-Robotics/remote-cli",
+      "checked": "2026-11-29T07:40:22.699906+00:00",
+      "status": "Review required",
+      "notes": [
+        "Some dependency entries were outside the supported or bounded review."
+      ],
+      "checks": {
+        "license": "MIT",
+        "last_push": "2026-11-29T07:34:51Z",
+        "archived": false,
+        "stars": 9,
+        "root_files": 40,
+        "security_policy_root": false,
+        "dependency_manifests": [
+          "package-lock.json",
+          "package.json"
+        ],
+        "install_script_names": [],
+        "npm_lifecycle_hooks": [],
+        "exact_pins_found": 1,
+        "unresolved_entries": 4,
+        "pins_checked": 1,
+        "known_advisory_matches": 0
+      },
+      "errors": []
+    },
+    {
+      "repo": "amirfish1/claude-command-center",
+      "url": "https://github.com/amirfish1/claude-command-center",
+      "checked": "2026-11-29T07:40:22.699906+00:00",
+      "status": "Review required",
+      "notes": [
+        "License needs manual review.",
+        "No exact dependency versions checked; lockfiles and transitive dependencies are not covered."
+      ],
+      "checks": {
+        "license": "NOASSERTION",
+        "last_push": "2026-11-29T07:30:22Z",
+        "archived": false,
+        "stars": 223,
+        "root_files": 70,
+        "security_policy_root": true,
+        "dependency_manifests": [
+          "pyproject.toml"
+        ],
+        "install_script_names": [],
+        "exact_pins_found": 0,
+        "unresolved_entries": 0,
+        "pins_checked": 0,
+        "known_advisory_matches": null
+      },
+      "errors": []
+    },
+    {
+      "repo": "petekp/coordinator",
+      "url": "https://github.com/petekp/coordinator",
+      "checked": "2026-11-29T07:40:22.699906+00:00",
+      "status": "Review required",
+      "notes": [
+        "Review installer scripts before running them.",
+        "No exact dependency versions checked; lockfiles and transitive dependencies are not covered."
+      ],
+      "checks": {
+        "license": "MIT",
+        "last_push": "2026-11-29T07:32:42Z",
+        "archived": false,
+        "stars": 54,
+        "root_files": 11,
+        "security_policy_root": false,
+        "dependency_manifests": [],
+        "install_script_names": [
+          "SETUP.md",
+          "install.sh"
+        ],
+        "exact_pins_found": 0,
+        "unresolved_entries": 0,
+        "pins_checked": 0,
+        "known_advisory_matches": null
+      },
+      "errors": []
+    },
+    {
+      "repo": "gulagala001/oh-my-dsh",
+      "url": "https://github.com/gulagala001/oh-my-dsh",
+      "checked": "2026-11-29T07:40:22.699906+00:00",
+      "status": "Review required",
+      "notes": [
+        "Published advisories match one or more checked dependency versions; review upgrades before use.",
+        "Some dependency entries were outside the supported or bounded review."
+      ],
+      "checks": {
+        "license": "MIT",
+        "last_push": "2026-11-29T07:38:31Z",
+        "archived": false,
+        "stars": 53,
+        "root_files": 22,
+        "security_policy_root": false,
+        "dependency_manifests": [
+          "package.json",
+          "pnpm-lock.yaml"
+        ],
+        "install_script_names": [],
+        "npm_lifecycle_hooks": [],
+        "exact_pins_found": 52,
+        "unresolved_entries": 0,
+        "pins_checked": 40,
+        "known_advisory_matches": 3
+      },
+      "errors": []
+    },
+    {
+      "repo": "constellation-works/orbit",
+      "url": "https://github.com/constellation-works/orbit",
+      "checked": "2026-11-29T07:40:22.699906+00:00",
+      "status": "Review required",
+      "notes": [
+        "Review installer scripts before running them.",
+        "No exact dependency versions checked; lockfiles and transitive dependencies are not covered."
+      ],
+      "checks": {
+        "license": "MIT",
+        "last_push": "2026-11-29T07:39:40Z",
+        "archived": false,
+        "stars": 24,
+        "root_files": 39,
+        "security_policy_root": true,
+        "dependency_manifests": [
+          "Cargo.lock",
+          "Cargo.toml"
+        ],
+        "install_script_names": [
+          "install.sh"
+        ],
+        "exact_pins_found": 0,
+        "unresolved_entries": 0,
+        "pins_checked": 0,
+        "known_advisory_matches": null
+      },
+      "errors": []
+    },
+    {
+      "repo": "argyelan-ai/mission-control",
+      "url": "https://github.com/argyelan-ai/mission-control",
+      "checked": "2026-11-29T07:40:22.699906+00:00",
+      "status": "Review required",
+      "notes": [
+        "Review installer scripts before running them.",
+        "No exact dependency versions checked; lockfiles and transitive dependencies are not covered."
+      ],
+      "checks": {
+        "license": "AGPL-3.0",
+        "last_push": "2026-11-28T19:47:19Z",
+        "archived": false,
+        "stars": 7,
+        "root_files": 42,
+        "security_policy_root": true,
+        "dependency_manifests": [],
+        "install_script_names": [
+          "install.sh",
+          "setup.ps1",
+          "setup.sh"
+        ],
+        "exact_pins_found": 0,
+        "unresolved_entries": 0,
         "pins_checked": 0,
         "known_advisory_matches": null
       },
