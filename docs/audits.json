@@ -1,6 +1,6 @@
 {
-  "updated": "2026-11-29T07:40:22.699906+00:00",
-  "eligible": 214,
+  "updated": "2026-11-29T17:57:51.811590+00:00",
+  "eligible": 215,
   "audits": [
     {
       "repo": "CodebuffAI/freebuff",
@@ -131,16 +131,16 @@
     {
       "repo": "wanderingstan/vibeconf-app",
       "url": "https://github.com/wanderingstan/vibeconf-app",
-      "checked": "2026-11-22T11:25:22.229707+00:00",
+      "checked": "2026-11-29T17:57:51.811590+00:00",
       "status": "Review required",
       "notes": [
         "No exact dependency versions checked; lockfiles and transitive dependencies are not covered."
       ],
       "checks": {
         "license": "MIT",
-        "last_push": "2026-11-16T20:04:03Z",
+        "last_push": "2026-11-28T16:07:17Z",
         "archived": false,
-        "stars": 32,
+        "stars": 41,
         "root_files": 18,
         "security_policy_root": false,
         "dependency_manifests": [
@@ -159,15 +159,15 @@
     {
       "repo": "elie222/rakazo",
       "url": "https://github.com/elie222/rakazo",
-      "checked": "2026-11-22T11:25:22.229707+00:00",
+      "checked": "2026-11-29T17:57:51.811590+00:00",
       "status": "Limited checks completed",
       "notes": [],
       "checks": {
         "license": "Apache-2.0",
-        "last_push": "2026-11-22T11:19:39Z",
+        "last_push": "2026-11-29T17:55:04Z",
         "archived": false,
-        "stars": 9450,
-        "root_files": 43,
+        "stars": 10184,
+        "root_files": 46,
         "security_policy_root": true,
         "dependency_manifests": [
           "package.json",
@@ -185,17 +185,17 @@
     {
       "repo": "yetone/magpie",
       "url": "https://github.com/yetone/magpie",
-      "checked": "2026-11-22T11:25:22.229707+00:00",
+      "checked": "2026-11-29T17:57:51.811590+00:00",
       "status": "Review required",
       "notes": [
         "No exact dependency versions checked; lockfiles and transitive dependencies are not covered."
       ],
       "checks": {
         "license": "MIT",
-        "last_push": "2026-11-22T11:07:28Z",
+        "last_push": "2026-11-29T17:12:24Z",
         "archived": false,
-        "stars": 39915,
-        "root_files": 25,
+        "stars": 43190,
+        "root_files": 26,
         "security_policy_root": false,
         "dependency_manifests": [
           "go.mod",
@@ -212,7 +212,7 @@
     {
       "repo": "Tencent/WeKnora",
       "url": "https://github.com/Tencent/WeKnora",
-      "checked": "2026-11-22T11:25:22.229707+00:00",
+      "checked": "2026-11-29T17:57:51.811590+00:00",
       "status": "Review required",
       "notes": [
         "License needs manual review.",
@@ -220,9 +220,9 @@
       ],
       "checks": {
         "license": "NOASSERTION",
-        "last_push": "2026-11-21T18:51:50Z",
+        "last_push": "2026-11-27T05:25:06Z",
         "archived": false,
-        "stars": 37983,
+        "stars": 38444,
         "root_files": 49,
         "security_policy_root": true,
         "dependency_manifests": [
@@ -240,17 +240,17 @@
     {
       "repo": "Graphify-Labs/graphify",
       "url": "https://github.com/Graphify-Labs/graphify",
-      "checked": "2026-11-22T11:25:22.229707+00:00",
+      "checked": "2026-11-29T17:57:51.811590+00:00",
       "status": "Review required",
       "notes": [
         "No exact dependency versions checked; lockfiles and transitive dependencies are not covered."
       ],
       "checks": {
         "license": "Apache-2.0",
-        "last_push": "2026-11-21T21:27:31Z",
+        "last_push": "2026-11-28T20:36:44Z",
         "archived": false,
-        "stars": 151776,
-        "root_files": 29,
+        "stars": 154898,
+        "root_files": 33,
         "security_policy_root": true,
         "dependency_manifests": [
           "pyproject.toml",
@@ -267,7 +267,7 @@
     {
       "repo": "alibaba/open-code-review",
       "url": "https://github.com/alibaba/open-code-review",
-      "checked": "2026-11-22T11:25:22.229707+00:00",
+      "checked": "2026-11-29T17:57:51.811590+00:00",
       "status": "Review required",
       "notes": [
         "Review installer scripts before running them.",
@@ -275,9 +275,9 @@
       ],
       "checks": {
         "license": "Apache-2.0",
-        "last_push": "2026-11-22T09:27:26Z",
+        "last_push": "2026-11-26T02:19:51Z",
         "archived": false,
-        "stars": 55243,
+        "stars": 57203,
         "root_files": 38,
         "security_policy_root": false,
         "dependency_manifests": [
@@ -6964,6 +6964,173 @@
         "unresolved_entries": 0,
         "pins_checked": 0,
         "known_advisory_matches": null
+      },
+      "errors": []
+    },
+    {
+      "repo": "botzrDev/dreamd",
+      "url": "https://github.com/botzrDev/dreamd",
+      "checked": "2026-11-29T17:57:51.811590+00:00",
+      "status": "Review required",
+      "notes": [
+        "No exact dependency versions checked; lockfiles and transitive dependencies are not covered."
+      ],
+      "checks": {
+        "license": "Apache-2.0",
+        "last_push": "2026-11-29T17:57:51Z",
+        "archived": false,
+        "stars": 9,
+        "root_files": 44,
+        "security_policy_root": true,
+        "dependency_manifests": [
+          "Cargo.lock",
+          "Cargo.toml"
+        ],
+        "install_script_names": [],
+        "exact_pins_found": 0,
+        "unresolved_entries": 0,
+        "pins_checked": 0,
+        "known_advisory_matches": null
+      },
+      "errors": []
+    },
+    {
+      "repo": "OoneBreath/project-brain",
+      "url": "https://github.com/OoneBreath/project-brain",
+      "checked": "2026-11-29T17:57:51.811590+00:00",
+      "status": "Review required",
+      "notes": [
+        "Review installer scripts before running them.",
+        "No exact dependency versions checked; lockfiles and transitive dependencies are not covered."
+      ],
+      "checks": {
+        "license": "MIT",
+        "last_push": "2026-11-29T17:54:19Z",
+        "archived": false,
+        "stars": 14,
+        "root_files": 14,
+        "security_policy_root": true,
+        "dependency_manifests": [],
+        "install_script_names": [
+          "install.sh"
+        ],
+        "exact_pins_found": 0,
+        "unresolved_entries": 0,
+        "pins_checked": 0,
+        "known_advisory_matches": null
+      },
+      "errors": []
+    },
+    {
+      "repo": "LeeYudok/agents-scaffold",
+      "url": "https://github.com/LeeYudok/agents-scaffold",
+      "checked": "2026-11-29T17:57:51.811590+00:00",
+      "status": "Review required",
+      "notes": [
+        "No exact dependency versions checked; lockfiles and transitive dependencies are not covered."
+      ],
+      "checks": {
+        "license": "MIT",
+        "last_push": "2026-11-29T17:52:35Z",
+        "archived": false,
+        "stars": 40,
+        "root_files": 33,
+        "security_policy_root": true,
+        "dependency_manifests": [],
+        "install_script_names": [],
+        "exact_pins_found": 0,
+        "unresolved_entries": 0,
+        "pins_checked": 0,
+        "known_advisory_matches": null
+      },
+      "errors": []
+    },
+    {
+      "repo": "antoinedc/MantaUI",
+      "url": "https://github.com/antoinedc/MantaUI",
+      "checked": "2026-11-29T17:57:51.811590+00:00",
+      "status": "Review required",
+      "notes": [
+        "npm install lifecycle hooks are declared; inspect before installation.",
+        "Some dependency entries were outside the supported or bounded review."
+      ],
+      "checks": {
+        "license": "MIT",
+        "last_push": "2026-11-29T17:54:34Z",
+        "archived": false,
+        "stars": 14,
+        "root_files": 44,
+        "security_policy_root": true,
+        "dependency_manifests": [
+          "package-lock.json",
+          "package.json"
+        ],
+        "install_script_names": [],
+        "npm_lifecycle_hooks": [
+          "postinstall"
+        ],
+        "exact_pins_found": 5,
+        "unresolved_entries": 81,
+        "pins_checked": 5,
+        "known_advisory_matches": 0
+      },
+      "errors": []
+    },
+    {
+      "repo": "eogee/a4agent",
+      "url": "https://github.com/eogee/a4agent",
+      "checked": "2026-11-29T17:57:51.811590+00:00",
+      "status": "Review required",
+      "notes": [
+        "No exact dependency versions checked; lockfiles and transitive dependencies are not covered."
+      ],
+      "checks": {
+        "license": "MIT",
+        "last_push": "2026-11-29T17:50:11Z",
+        "archived": false,
+        "stars": 22,
+        "root_files": 21,
+        "security_policy_root": false,
+        "dependency_manifests": [
+          "pyproject.toml",
+          "uv.lock"
+        ],
+        "install_script_names": [],
+        "exact_pins_found": 0,
+        "unresolved_entries": 0,
+        "pins_checked": 0,
+        "known_advisory_matches": null
+      },
+      "errors": []
+    },
+    {
+      "repo": "aceshooting/lyra-ui",
+      "url": "https://github.com/aceshooting/lyra-ui",
+      "checked": "2026-11-29T17:57:51.811590+00:00",
+      "status": "Review required",
+      "notes": [
+        "npm install lifecycle hooks are declared; inspect before installation.",
+        "Some dependency entries were outside the supported or bounded review."
+      ],
+      "checks": {
+        "license": "MIT",
+        "last_push": "2026-11-29T17:50:44Z",
+        "archived": false,
+        "stars": 7,
+        "root_files": 39,
+        "security_policy_root": true,
+        "dependency_manifests": [
+          "package.json",
+          "pnpm-lock.yaml"
+        ],
+        "install_script_names": [],
+        "npm_lifecycle_hooks": [
+          "prepare"
+        ],
+        "exact_pins_found": 10,
+        "unresolved_entries": 32,
+        "pins_checked": 10,
+        "known_advisory_matches": 0
       },
       "errors": []
     }
