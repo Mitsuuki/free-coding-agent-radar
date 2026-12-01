@@ -1,6 +1,6 @@
 {
-  "updated": "2026-11-30T13:57:51.172463+00:00",
-  "eligible": 211,
+  "updated": "2026-12-01T05:53:14.155484+00:00",
+  "eligible": 209,
   "audits": [
     {
       "repo": "CodebuffAI/freebuff",
@@ -7809,6 +7809,348 @@
         "unresolved_entries": 14,
         "pins_checked": 3,
         "known_advisory_matches": 0
+      },
+      "errors": []
+    },
+    {
+      "repo": "Soul-Brews-Studio/arra-oracle-skills-cli",
+      "url": "https://github.com/Soul-Brews-Studio/arra-oracle-skills-cli",
+      "checked": "2026-12-01T05:53:14.155484+00:00",
+      "status": "Review required",
+      "notes": [
+        "Review installer scripts before running them.",
+        "npm install lifecycle hooks are declared; inspect before installation.",
+        "No exact dependency versions checked; lockfiles and transitive dependencies are not covered.",
+        "Some dependency entries were outside the supported or bounded review."
+      ],
+      "checks": {
+        "license": "MIT",
+        "last_push": "2026-12-01T05:51:24Z",
+        "archived": false,
+        "stars": 130,
+        "root_files": 26,
+        "security_policy_root": false,
+        "dependency_manifests": [
+          "package.json",
+          "pnpm-lock.yaml"
+        ],
+        "install_script_names": [
+          "install.sh"
+        ],
+        "npm_lifecycle_hooks": [
+          "prepare"
+        ],
+        "exact_pins_found": 0,
+        "unresolved_entries": 10,
+        "pins_checked": 0,
+        "known_advisory_matches": null
+      },
+      "errors": []
+    },
+    {
+      "repo": "eriknewton/sanctuary-framework",
+      "url": "https://github.com/eriknewton/sanctuary-framework",
+      "checked": "2026-12-01T05:53:14.155484+00:00",
+      "status": "Review required",
+      "notes": [
+        "No exact dependency versions checked; lockfiles and transitive dependencies are not covered."
+      ],
+      "checks": {
+        "license": "Apache-2.0",
+        "last_push": "2026-12-01T05:48:23Z",
+        "archived": false,
+        "stars": 10,
+        "root_files": 43,
+        "security_policy_root": true,
+        "dependency_manifests": [
+          "package.json"
+        ],
+        "install_script_names": [],
+        "npm_lifecycle_hooks": [],
+        "exact_pins_found": 0,
+        "unresolved_entries": 0,
+        "pins_checked": 0,
+        "known_advisory_matches": null
+      },
+      "errors": []
+    },
+    {
+      "repo": "garrytan/gstack",
+      "url": "https://github.com/garrytan/gstack",
+      "checked": "2026-12-01T05:53:14.155484+00:00",
+      "status": "Review required",
+      "notes": [
+        "Review installer scripts before running them.",
+        "Some dependency entries were outside the supported or bounded review."
+      ],
+      "checks": {
+        "license": "MIT",
+        "last_push": "2026-12-01T05:51:18Z",
+        "archived": false,
+        "stars": 143127,
+        "root_files": 120,
+        "security_policy_root": true,
+        "dependency_manifests": [
+          "package.json"
+        ],
+        "install_script_names": [
+          "setup",
+          "setup.ps1"
+        ],
+        "npm_lifecycle_hooks": [],
+        "exact_pins_found": 5,
+        "unresolved_entries": 11,
+        "pins_checked": 5,
+        "known_advisory_matches": 0
+      },
+      "errors": []
+    },
+    {
+      "repo": "KettuAI/Kettu",
+      "url": "https://github.com/KettuAI/Kettu",
+      "checked": "2026-12-01T05:53:14.155484+00:00",
+      "status": "Review required",
+      "notes": [
+        "npm install lifecycle hooks are declared; inspect before installation.",
+        "Published advisories match one or more checked dependency versions; review upgrades before use.",
+        "Some dependency entries were outside the supported or bounded review."
+      ],
+      "checks": {
+        "license": "AGPL-3.0",
+        "last_push": "2026-12-01T05:50:56Z",
+        "archived": false,
+        "stars": 295,
+        "root_files": 41,
+        "security_policy_root": true,
+        "dependency_manifests": [
+          "package.json",
+          "pnpm-lock.yaml"
+        ],
+        "install_script_names": [],
+        "npm_lifecycle_hooks": [
+          "postinstall"
+        ],
+        "exact_pins_found": 51,
+        "unresolved_entries": 45,
+        "pins_checked": 40,
+        "known_advisory_matches": 2
+      },
+      "errors": []
+    },
+    {
+      "repo": "rainyflash/agent-room",
+      "url": "https://github.com/rainyflash/agent-room",
+      "checked": "2026-12-01T05:53:14.155484+00:00",
+      "status": "Limited checks completed",
+      "notes": [],
+      "checks": {
+        "license": "MIT",
+        "last_push": "2026-12-01T05:52:45Z",
+        "archived": false,
+        "stars": 24,
+        "root_files": 42,
+        "security_policy_root": true,
+        "dependency_manifests": [
+          "Cargo.lock",
+          "Cargo.toml",
+          "package.json",
+          "pnpm-lock.yaml"
+        ],
+        "install_script_names": [],
+        "npm_lifecycle_hooks": [],
+        "exact_pins_found": 12,
+        "unresolved_entries": 0,
+        "pins_checked": 12,
+        "known_advisory_matches": 0
+      },
+      "errors": []
+    },
+    {
+      "repo": "vllm-project/agentic-api",
+      "url": "https://github.com/vllm-project/agentic-api",
+      "checked": "2026-12-01T05:53:14.155484+00:00",
+      "status": "Review required",
+      "notes": [
+        "No exact dependency versions checked; lockfiles and transitive dependencies are not covered."
+      ],
+      "checks": {
+        "license": "Apache-2.0",
+        "last_push": "2026-12-01T05:51:29Z",
+        "archived": false,
+        "stars": 364,
+        "root_files": 39,
+        "security_policy_root": true,
+        "dependency_manifests": [
+          "Cargo.lock",
+          "Cargo.toml",
+          "pyproject.toml"
+        ],
+        "install_script_names": [],
+        "exact_pins_found": 0,
+        "unresolved_entries": 0,
+        "pins_checked": 0,
+        "known_advisory_matches": null
+      },
+      "errors": []
+    },
+    {
+      "repo": "Kangentic/kangentic",
+      "url": "https://github.com/Kangentic/kangentic",
+      "checked": "2026-12-01T05:53:14.155484+00:00",
+      "status": "Review required",
+      "notes": [
+        "npm install lifecycle hooks are declared; inspect before installation.",
+        "Some dependency entries were outside the supported or bounded review."
+      ],
+      "checks": {
+        "license": "AGPL-3.0",
+        "last_push": "2026-12-01T05:50:50Z",
+        "archived": false,
+        "stars": 155,
+        "root_files": 38,
+        "security_policy_root": true,
+        "dependency_manifests": [
+          "package-lock.json",
+          "package.json"
+        ],
+        "install_script_names": [],
+        "npm_lifecycle_hooks": [
+          "postinstall",
+          "prepare"
+        ],
+        "exact_pins_found": 20,
+        "unresolved_entries": 77,
+        "pins_checked": 20,
+        "known_advisory_matches": 0
+      },
+      "errors": []
+    },
+    {
+      "repo": "Dicklesworthstone/repo_updater",
+      "url": "https://github.com/Dicklesworthstone/repo_updater",
+      "checked": "2026-12-01T05:53:14.155484+00:00",
+      "status": "Review required",
+      "notes": [
+        "License needs manual review.",
+        "Review installer scripts before running them.",
+        "No exact dependency versions checked; lockfiles and transitive dependencies are not covered."
+      ],
+      "checks": {
+        "license": "NOASSERTION",
+        "last_push": "2026-12-01T05:52:47Z",
+        "archived": false,
+        "stars": 134,
+        "root_files": 27,
+        "security_policy_root": false,
+        "dependency_manifests": [],
+        "install_script_names": [
+          "install.sh"
+        ],
+        "exact_pins_found": 0,
+        "unresolved_entries": 0,
+        "pins_checked": 0,
+        "known_advisory_matches": null
+      },
+      "errors": []
+    },
+    {
+      "repo": "abordage/awesome-mcp",
+      "url": "https://github.com/abordage/awesome-mcp",
+      "checked": "2026-12-01T05:53:14.155484+00:00",
+      "status": "Review required",
+      "notes": [
+        "No exact dependency versions checked; lockfiles and transitive dependencies are not covered."
+      ],
+      "checks": {
+        "license": "MIT",
+        "last_push": "2026-12-01T05:50:16Z",
+        "archived": false,
+        "stars": 31,
+        "root_files": 5,
+        "security_policy_root": false,
+        "dependency_manifests": [],
+        "install_script_names": [],
+        "exact_pins_found": 0,
+        "unresolved_entries": 0,
+        "pins_checked": 0,
+        "known_advisory_matches": null
+      },
+      "errors": []
+    },
+    {
+      "repo": "johnkozaris/Kodosi",
+      "url": "https://github.com/johnkozaris/Kodosi",
+      "checked": "2026-12-01T05:53:14.155484+00:00",
+      "status": "Review required",
+      "notes": [
+        "No exact dependency versions checked; lockfiles and transitive dependencies are not covered."
+      ],
+      "checks": {
+        "license": "Apache-2.0",
+        "last_push": "2026-12-01T05:48:27Z",
+        "archived": false,
+        "stars": 12,
+        "root_files": 38,
+        "security_policy_root": false,
+        "dependency_manifests": [],
+        "install_script_names": [],
+        "exact_pins_found": 0,
+        "unresolved_entries": 0,
+        "pins_checked": 0,
+        "known_advisory_matches": null
+      },
+      "errors": []
+    },
+    {
+      "repo": "MandalorianBatman/austere-axi",
+      "url": "https://github.com/MandalorianBatman/austere-axi",
+      "checked": "2026-12-01T05:53:14.155484+00:00",
+      "status": "Review required",
+      "notes": [
+        "No exact dependency versions checked; lockfiles and transitive dependencies are not covered.",
+        "Some dependency entries were outside the supported or bounded review."
+      ],
+      "checks": {
+        "license": "MIT",
+        "last_push": "2026-12-01T05:44:59Z",
+        "archived": false,
+        "stars": 10,
+        "root_files": 34,
+        "security_policy_root": false,
+        "dependency_manifests": [
+          "package-lock.json",
+          "package.json"
+        ],
+        "install_script_names": [],
+        "npm_lifecycle_hooks": [],
+        "exact_pins_found": 0,
+        "unresolved_entries": 36,
+        "pins_checked": 0,
+        "known_advisory_matches": null
+      },
+      "errors": []
+    },
+    {
+      "repo": "tornikegomareli/swapify",
+      "url": "https://github.com/tornikegomareli/swapify",
+      "checked": "2026-12-01T05:53:14.155484+00:00",
+      "status": "Review required",
+      "notes": [
+        "No exact dependency versions checked; lockfiles and transitive dependencies are not covered."
+      ],
+      "checks": {
+        "license": "MIT",
+        "last_push": "2026-11-30T13:56:46Z",
+        "archived": false,
+        "stars": 96,
+        "root_files": 19,
+        "security_policy_root": false,
+        "dependency_manifests": [],
+        "install_script_names": [],
+        "exact_pins_found": 0,
+        "unresolved_entries": 0,
+        "pins_checked": 0,
+        "known_advisory_matches": null
       },
       "errors": []
     }
