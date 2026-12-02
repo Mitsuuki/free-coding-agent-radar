@@ -1,6 +1,6 @@
 {
-  "updated": "2026-12-01T05:53:14.155484+00:00",
-  "eligible": 209,
+  "updated": "2026-12-02T02:58:44.455977+00:00",
+  "eligible": 204,
   "audits": [
     {
       "repo": "CodebuffAI/freebuff",
@@ -8146,6 +8146,355 @@
         "root_files": 19,
         "security_policy_root": false,
         "dependency_manifests": [],
+        "install_script_names": [],
+        "exact_pins_found": 0,
+        "unresolved_entries": 0,
+        "pins_checked": 0,
+        "known_advisory_matches": null
+      },
+      "errors": []
+    },
+    {
+      "repo": "pleaseai/shunt",
+      "url": "https://github.com/pleaseai/shunt",
+      "checked": "2026-12-02T02:58:44.455977+00:00",
+      "status": "Review required",
+      "notes": [
+        "No exact dependency versions checked; lockfiles and transitive dependencies are not covered."
+      ],
+      "checks": {
+        "license": "Apache-2.0",
+        "last_push": "2026-12-02T02:53:45Z",
+        "archived": false,
+        "stars": 263,
+        "root_files": 46,
+        "security_policy_root": true,
+        "dependency_manifests": [
+          "Cargo.lock",
+          "Cargo.toml"
+        ],
+        "install_script_names": [],
+        "exact_pins_found": 0,
+        "unresolved_entries": 0,
+        "pins_checked": 0,
+        "known_advisory_matches": null
+      },
+      "errors": []
+    },
+    {
+      "repo": "greenfield-inc/Pane",
+      "url": "https://github.com/greenfield-inc/Pane",
+      "checked": "2026-12-02T02:58:44.455977+00:00",
+      "status": "Review required",
+      "notes": [
+        "License needs manual review.",
+        "npm install lifecycle hooks are declared; inspect before installation.",
+        "Published advisories match one or more checked dependency versions; review upgrades before use.",
+        "Some dependency entries were outside the supported or bounded review."
+      ],
+      "checks": {
+        "license": "NOASSERTION",
+        "last_push": "2026-12-02T02:51:55Z",
+        "archived": false,
+        "stars": 705,
+        "root_files": 61,
+        "security_policy_root": true,
+        "dependency_manifests": [
+          "package.json",
+          "pnpm-lock.yaml"
+        ],
+        "install_script_names": [],
+        "npm_lifecycle_hooks": [
+          "postinstall"
+        ],
+        "exact_pins_found": 21,
+        "unresolved_entries": 21,
+        "pins_checked": 21,
+        "known_advisory_matches": 2
+      },
+      "errors": []
+    },
+    {
+      "repo": "andrewngcanton-gif/MCP-SuperAssistant-G",
+      "url": "https://github.com/andrewngcanton-gif/MCP-SuperAssistant-G",
+      "checked": "2026-12-02T02:58:44.455977+00:00",
+      "status": "Review required",
+      "notes": [
+        "npm install lifecycle hooks are declared; inspect before installation.",
+        "Some dependency entries were outside the supported or bounded review."
+      ],
+      "checks": {
+        "license": "GPL-3.0",
+        "last_push": "2026-12-02T02:53:32Z",
+        "archived": false,
+        "stars": 139,
+        "root_files": 38,
+        "security_policy_root": false,
+        "dependency_manifests": [
+          "package.json",
+          "pnpm-lock.yaml"
+        ],
+        "install_script_names": [],
+        "npm_lifecycle_hooks": [
+          "postinstall",
+          "prepare"
+        ],
+        "exact_pins_found": 13,
+        "unresolved_entries": 28,
+        "pins_checked": 13,
+        "known_advisory_matches": 0
+      },
+      "errors": []
+    },
+    {
+      "repo": "Srvankit/freellmapi",
+      "url": "https://github.com/Srvankit/freellmapi",
+      "checked": "2026-12-02T02:58:44.455977+00:00",
+      "status": "Review required",
+      "notes": [
+        "No exact dependency versions checked; lockfiles and transitive dependencies are not covered.",
+        "Some dependency entries were outside the supported or bounded review."
+      ],
+      "checks": {
+        "license": "MIT",
+        "last_push": "2026-12-01T13:49:20Z",
+        "archived": false,
+        "stars": 63,
+        "root_files": 31,
+        "security_policy_root": true,
+        "dependency_manifests": [
+          "package-lock.json",
+          "package.json"
+        ],
+        "install_script_names": [],
+        "npm_lifecycle_hooks": [],
+        "exact_pins_found": 0,
+        "unresolved_entries": 2,
+        "pins_checked": 0,
+        "known_advisory_matches": null
+      },
+      "errors": []
+    },
+    {
+      "repo": "epicsagas/epic-harness",
+      "url": "https://github.com/epicsagas/epic-harness",
+      "checked": "2026-12-02T02:58:44.455977+00:00",
+      "status": "Review required",
+      "notes": [
+        "Review installer scripts before running them.",
+        "No exact dependency versions checked; lockfiles and transitive dependencies are not covered.",
+        "Some dependency entries were outside the supported or bounded review."
+      ],
+      "checks": {
+        "license": "Apache-2.0",
+        "last_push": "2026-12-02T02:55:25Z",
+        "archived": false,
+        "stars": 22,
+        "root_files": 47,
+        "security_policy_root": true,
+        "dependency_manifests": [
+          "Cargo.lock",
+          "Cargo.toml",
+          "package.json",
+          "pnpm-lock.yaml"
+        ],
+        "install_script_names": [
+          "install.ps1",
+          "install.sh"
+        ],
+        "npm_lifecycle_hooks": [],
+        "exact_pins_found": 0,
+        "unresolved_entries": 1,
+        "pins_checked": 0,
+        "known_advisory_matches": null
+      },
+      "errors": []
+    },
+    {
+      "repo": "23blocks-OS/ai-maestro",
+      "url": "https://github.com/23blocks-OS/ai-maestro",
+      "checked": "2026-12-02T02:58:44.455977+00:00",
+      "status": "Review required",
+      "notes": [
+        "Review installer scripts before running them.",
+        "npm install lifecycle hooks are declared; inspect before installation.",
+        "Published advisories match one or more checked dependency versions; review upgrades before use.",
+        "Some dependency entries were outside the supported or bounded review."
+      ],
+      "checks": {
+        "license": "MIT",
+        "last_push": "2026-12-02T02:54:26Z",
+        "archived": false,
+        "stars": 862,
+        "root_files": 63,
+        "security_policy_root": true,
+        "dependency_manifests": [
+          "package.json",
+          "yarn.lock"
+        ],
+        "install_script_names": [
+          "install.ps1",
+          "install.sh"
+        ],
+        "npm_lifecycle_hooks": [
+          "postinstall"
+        ],
+        "exact_pins_found": 12,
+        "unresolved_entries": 58,
+        "pins_checked": 12,
+        "known_advisory_matches": 3
+      },
+      "errors": []
+    },
+    {
+      "repo": "smnandre/symfony-ux-skills",
+      "url": "https://github.com/smnandre/symfony-ux-skills",
+      "checked": "2026-12-02T02:58:44.455977+00:00",
+      "status": "Review required",
+      "notes": [
+        "No exact dependency versions checked; lockfiles and transitive dependencies are not covered."
+      ],
+      "checks": {
+        "license": "MIT",
+        "last_push": "2026-12-02T02:58:42Z",
+        "archived": false,
+        "stars": 190,
+        "root_files": 8,
+        "security_policy_root": false,
+        "dependency_manifests": [],
+        "install_script_names": [],
+        "exact_pins_found": 0,
+        "unresolved_entries": 0,
+        "pins_checked": 0,
+        "known_advisory_matches": null
+      },
+      "errors": []
+    },
+    {
+      "repo": "swperb/anvilcad",
+      "url": "https://github.com/swperb/anvilcad",
+      "checked": "2026-12-02T02:58:44.455977+00:00",
+      "status": "Review required",
+      "notes": [
+        "No exact dependency versions checked; lockfiles and transitive dependencies are not covered."
+      ],
+      "checks": {
+        "license": "Apache-2.0",
+        "last_push": "2026-12-02T02:58:03Z",
+        "archived": false,
+        "stars": 17,
+        "root_files": 25,
+        "security_policy_root": false,
+        "dependency_manifests": [
+          "Cargo.lock",
+          "Cargo.toml"
+        ],
+        "install_script_names": [],
+        "exact_pins_found": 0,
+        "unresolved_entries": 0,
+        "pins_checked": 0,
+        "known_advisory_matches": null
+      },
+      "errors": []
+    },
+    {
+      "repo": "THUSI-Lab/Awesome-LFMs-Play-Games",
+      "url": "https://github.com/THUSI-Lab/Awesome-LFMs-Play-Games",
+      "checked": "2026-12-02T02:58:44.455977+00:00",
+      "status": "Review required",
+      "notes": [
+        "License needs manual review.",
+        "No exact dependency versions checked; lockfiles and transitive dependencies are not covered."
+      ],
+      "checks": {
+        "license": "Not detected",
+        "last_push": "2026-11-30T14:22:54Z",
+        "archived": false,
+        "stars": 61,
+        "root_files": 10,
+        "security_policy_root": false,
+        "dependency_manifests": [
+          "package.json"
+        ],
+        "install_script_names": [],
+        "npm_lifecycle_hooks": [],
+        "exact_pins_found": 0,
+        "unresolved_entries": 0,
+        "pins_checked": 0,
+        "known_advisory_matches": null
+      },
+      "errors": []
+    },
+    {
+      "repo": "mrsirg97-rgb/libosmos",
+      "url": "https://github.com/mrsirg97-rgb/libosmos",
+      "checked": "2026-12-02T02:58:44.455977+00:00",
+      "status": "Review required",
+      "notes": [
+        "No exact dependency versions checked; lockfiles and transitive dependencies are not covered."
+      ],
+      "checks": {
+        "license": "MIT",
+        "last_push": "2026-12-01T19:31:01Z",
+        "archived": false,
+        "stars": 50,
+        "root_files": 23,
+        "security_policy_root": false,
+        "dependency_manifests": [],
+        "install_script_names": [],
+        "exact_pins_found": 0,
+        "unresolved_entries": 0,
+        "pins_checked": 0,
+        "known_advisory_matches": null
+      },
+      "errors": []
+    },
+    {
+      "repo": "dmazlum/herdr-revive",
+      "url": "https://github.com/dmazlum/herdr-revive",
+      "checked": "2026-12-02T02:58:44.455977+00:00",
+      "status": "Review required",
+      "notes": [
+        "No exact dependency versions checked; lockfiles and transitive dependencies are not covered."
+      ],
+      "checks": {
+        "license": "MIT",
+        "last_push": "2026-12-01T20:50:37Z",
+        "archived": false,
+        "stars": 28,
+        "root_files": 10,
+        "security_policy_root": false,
+        "dependency_manifests": [
+          "package.json"
+        ],
+        "install_script_names": [],
+        "npm_lifecycle_hooks": [],
+        "exact_pins_found": 0,
+        "unresolved_entries": 0,
+        "pins_checked": 0,
+        "known_advisory_matches": null
+      },
+      "errors": []
+    },
+    {
+      "repo": "lijunzh/koda",
+      "url": "https://github.com/lijunzh/koda",
+      "checked": "2026-12-02T02:58:44.455977+00:00",
+      "status": "Review required",
+      "notes": [
+        "No exact dependency versions checked; lockfiles and transitive dependencies are not covered."
+      ],
+      "checks": {
+        "license": "MIT",
+        "last_push": "2026-12-02T02:41:32Z",
+        "archived": false,
+        "stars": 15,
+        "root_files": 40,
+        "security_policy_root": true,
+        "dependency_manifests": [
+          "Cargo.lock",
+          "Cargo.toml"
+        ],
         "install_script_names": [],
         "exact_pins_found": 0,
         "unresolved_entries": 0,

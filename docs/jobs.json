@@ -1,8 +1,8 @@
 {
-  "updated": "2026-12-01T05:53:18.044161+00:00",
+  "updated": "2026-12-02T02:58:47.359662+00:00",
   "feeds": {
     "Remote OK": {
-      "last_attempt": "2026-12-01T05:53:18.044161+00:00",
+      "last_attempt": "2026-12-02T02:58:47.359662+00:00",
       "jobs": [
         {
           "title": "Bilingual Spanish Customer Support Specialist",
@@ -45,27 +45,13 @@
           "posted": "2026-11-26T12:00:16+00:00",
           "salary": "Not stated",
           "kind": ""
-        },
-        {
-          "title": "Consultant - People Science",
-          "company": "Veeva Systems",
-          "url": "https://remoteOK.com/remote-jobs/remote-consultant-people-science-veeva-systems-1138158",
-          "source": "Remote OK",
-          "location": "US Only",
-          "eligibility": "Check region",
-          "categories": [
-            "Virtual assistant"
-          ],
-          "posted": "2026-11-26T02:40:09+00:00",
-          "salary": "Not stated",
-          "kind": ""
         }
       ],
-      "last_success": "2026-12-01T05:53:18.044161+00:00",
+      "last_success": "2026-12-02T02:58:47.359662+00:00",
       "error": null
     },
     "Remotive": {
-      "last_attempt": "2026-12-01T05:53:18.044161+00:00",
+      "last_attempt": "2026-12-02T02:58:47.359662+00:00",
       "jobs": [
         {
           "title": "WordPress Theme & Plugin Developer",
@@ -138,7 +124,7 @@
           "kind": "freelance"
         }
       ],
-      "last_success": "2026-12-01T05:53:18.044161+00:00",
+      "last_success": "2026-12-02T02:58:47.359662+00:00",
       "error": null
     }
   },
@@ -210,20 +196,6 @@
         "Virtual assistant"
       ],
       "posted": "2026-11-26T12:00:16+00:00",
-      "salary": "Not stated",
-      "kind": ""
-    },
-    {
-      "title": "Consultant - People Science",
-      "company": "Veeva Systems",
-      "url": "https://remoteOK.com/remote-jobs/remote-consultant-people-science-veeva-systems-1138158",
-      "source": "Remote OK",
-      "location": "US Only",
-      "eligibility": "Check region",
-      "categories": [
-        "Virtual assistant"
-      ],
-      "posted": "2026-11-26T02:40:09+00:00",
       "salary": "Not stated",
       "kind": ""
     },
