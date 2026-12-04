@@ -1,6 +1,6 @@
 {
-  "updated": "2026-12-04T04:31:00.255694+00:00",
-  "eligible": 197,
+  "updated": "2026-12-04T15:01:05.115253+00:00",
+  "eligible": 192,
   "audits": [
     {
       "repo": "CodebuffAI/freebuff",
@@ -9114,6 +9114,363 @@
           "pyproject.toml"
         ],
         "install_script_names": [],
+        "exact_pins_found": 0,
+        "unresolved_entries": 0,
+        "pins_checked": 0,
+        "known_advisory_matches": null
+      },
+      "errors": []
+    },
+    {
+      "repo": "BarganConstantin/ccdeck",
+      "url": "https://github.com/BarganConstantin/ccdeck",
+      "checked": "2026-12-04T15:01:05.115253+00:00",
+      "status": "Review required",
+      "notes": [
+        "Published advisories match one or more checked dependency versions; review upgrades before use.",
+        "Some dependency entries were outside the supported or bounded review."
+      ],
+      "checks": {
+        "license": "AGPL-3.0",
+        "last_push": "2026-12-04T14:58:42Z",
+        "archived": false,
+        "stars": 38,
+        "root_files": 26,
+        "security_policy_root": false,
+        "dependency_manifests": [
+          "package-lock.json",
+          "package.json"
+        ],
+        "install_script_names": [],
+        "npm_lifecycle_hooks": [],
+        "exact_pins_found": 17,
+        "unresolved_entries": 13,
+        "pins_checked": 17,
+        "known_advisory_matches": 1
+      },
+      "errors": []
+    },
+    {
+      "repo": "JosephElvisMaman1/ResearchPilot-Skills",
+      "url": "https://github.com/JosephElvisMaman1/ResearchPilot-Skills",
+      "checked": "2026-12-04T15:01:05.115253+00:00",
+      "status": "Review required",
+      "notes": [
+        "No exact dependency versions checked; lockfiles and transitive dependencies are not covered."
+      ],
+      "checks": {
+        "license": "MIT",
+        "last_push": "2026-12-04T14:58:20Z",
+        "archived": false,
+        "stars": 11,
+        "root_files": 22,
+        "security_policy_root": false,
+        "dependency_manifests": [
+          "pyproject.toml"
+        ],
+        "install_script_names": [],
+        "exact_pins_found": 0,
+        "unresolved_entries": 0,
+        "pins_checked": 0,
+        "known_advisory_matches": null
+      },
+      "errors": []
+    },
+    {
+      "repo": "korengast/angelia",
+      "url": "https://github.com/korengast/angelia",
+      "checked": "2026-12-04T15:01:05.115253+00:00",
+      "status": "Review required",
+      "notes": [
+        "Review installer scripts before running them.",
+        "npm install lifecycle hooks are declared; inspect before installation.",
+        "No exact dependency versions checked; lockfiles and transitive dependencies are not covered.",
+        "Some dependency entries were outside the supported or bounded review."
+      ],
+      "checks": {
+        "license": "MIT",
+        "last_push": "2026-12-04T15:01:02Z",
+        "archived": false,
+        "stars": 25,
+        "root_files": 25,
+        "security_policy_root": true,
+        "dependency_manifests": [
+          "package-lock.json",
+          "package.json"
+        ],
+        "install_script_names": [
+          "install.sh"
+        ],
+        "npm_lifecycle_hooks": [
+          "prepare"
+        ],
+        "exact_pins_found": 0,
+        "unresolved_entries": 12,
+        "pins_checked": 0,
+        "known_advisory_matches": null
+      },
+      "errors": []
+    },
+    {
+      "repo": "nodo-labs-uk/attention-queue",
+      "url": "https://github.com/nodo-labs-uk/attention-queue",
+      "checked": "2026-12-04T15:01:05.115253+00:00",
+      "status": "Review required",
+      "notes": [
+        "No exact dependency versions checked; lockfiles and transitive dependencies are not covered."
+      ],
+      "checks": {
+        "license": "MIT",
+        "last_push": "2026-12-04T14:56:36Z",
+        "archived": false,
+        "stars": 15,
+        "root_files": 15,
+        "security_policy_root": false,
+        "dependency_manifests": [
+          "Cargo.lock",
+          "Cargo.toml"
+        ],
+        "install_script_names": [],
+        "exact_pins_found": 0,
+        "unresolved_entries": 0,
+        "pins_checked": 0,
+        "known_advisory_matches": null
+      },
+      "errors": []
+    },
+    {
+      "repo": "MoonshotAI/kimi-code",
+      "url": "https://github.com/MoonshotAI/kimi-code",
+      "checked": "2026-12-04T15:01:05.115253+00:00",
+      "status": "Review required",
+      "notes": [
+        "npm install lifecycle hooks are declared; inspect before installation.",
+        "Published advisories match one or more checked dependency versions; review upgrades before use.",
+        "Some dependency entries were outside the supported or bounded review."
+      ],
+      "checks": {
+        "license": "MIT",
+        "last_push": "2026-12-04T14:59:23Z",
+        "archived": false,
+        "stars": 8360,
+        "root_files": 43,
+        "security_policy_root": true,
+        "dependency_manifests": [
+          "package.json",
+          "pnpm-lock.yaml"
+        ],
+        "install_script_names": [],
+        "npm_lifecycle_hooks": [
+          "prepare"
+        ],
+        "exact_pins_found": 20,
+        "unresolved_entries": 9,
+        "pins_checked": 20,
+        "known_advisory_matches": 1
+      },
+      "errors": []
+    },
+    {
+      "repo": "Daijunfan/Aexus-Bot",
+      "url": "https://github.com/Daijunfan/Aexus-Bot",
+      "checked": "2026-12-04T15:01:05.115253+00:00",
+      "status": "Review required",
+      "notes": [
+        "Published advisories match one or more checked dependency versions; review upgrades before use.",
+        "Some dependency entries were outside the supported or bounded review."
+      ],
+      "checks": {
+        "license": "GPL-3.0",
+        "last_push": "2026-12-04T14:58:20Z",
+        "archived": false,
+        "stars": 32,
+        "root_files": 42,
+        "security_policy_root": true,
+        "dependency_manifests": [
+          "package-lock.json",
+          "package.json"
+        ],
+        "install_script_names": [],
+        "npm_lifecycle_hooks": [],
+        "exact_pins_found": 42,
+        "unresolved_entries": 33,
+        "pins_checked": 40,
+        "known_advisory_matches": 2
+      },
+      "errors": []
+    },
+    {
+      "repo": "noambrand/Launchpad-CLI",
+      "url": "https://github.com/noambrand/Launchpad-CLI",
+      "checked": "2026-12-04T15:01:05.115253+00:00",
+      "status": "Review required",
+      "notes": [
+        "License needs manual review.",
+        "No exact dependency versions checked; lockfiles and transitive dependencies are not covered."
+      ],
+      "checks": {
+        "license": "NOASSERTION",
+        "last_push": "2026-12-04T14:52:05Z",
+        "archived": false,
+        "stars": 25,
+        "root_files": 18,
+        "security_policy_root": true,
+        "dependency_manifests": [],
+        "install_script_names": [],
+        "exact_pins_found": 0,
+        "unresolved_entries": 0,
+        "pins_checked": 0,
+        "known_advisory_matches": null
+      },
+      "errors": []
+    },
+    {
+      "repo": "pierreprudh/KLIDE",
+      "url": "https://github.com/pierreprudh/KLIDE",
+      "checked": "2026-12-04T15:01:05.115253+00:00",
+      "status": "Review required",
+      "notes": [
+        "Some dependency entries were outside the supported or bounded review."
+      ],
+      "checks": {
+        "license": "MIT",
+        "last_push": "2026-12-04T14:52:56Z",
+        "archived": false,
+        "stars": 8,
+        "root_files": 29,
+        "security_policy_root": false,
+        "dependency_manifests": [
+          "package-lock.json",
+          "package.json"
+        ],
+        "install_script_names": [],
+        "npm_lifecycle_hooks": [],
+        "exact_pins_found": 4,
+        "unresolved_entries": 26,
+        "pins_checked": 4,
+        "known_advisory_matches": 0
+      },
+      "errors": []
+    },
+    {
+      "repo": "openBitFun/OpenBitFun",
+      "url": "https://github.com/openBitFun/OpenBitFun",
+      "checked": "2026-12-04T15:01:05.115253+00:00",
+      "status": "Review required",
+      "notes": [
+        "npm install lifecycle hooks are declared; inspect before installation.",
+        "Some dependency entries were outside the supported or bounded review."
+      ],
+      "checks": {
+        "license": "MIT",
+        "last_push": "2026-12-04T14:57:08Z",
+        "archived": false,
+        "stars": 4690,
+        "root_files": 42,
+        "security_policy_root": true,
+        "dependency_manifests": [
+          "Cargo.lock",
+          "Cargo.toml",
+          "package.json",
+          "pnpm-lock.yaml"
+        ],
+        "install_script_names": [],
+        "npm_lifecycle_hooks": [
+          "postinstall"
+        ],
+        "exact_pins_found": 2,
+        "unresolved_entries": 12,
+        "pins_checked": 2,
+        "known_advisory_matches": 0
+      },
+      "errors": []
+    },
+    {
+      "repo": "mcpHQ/awesome-mcp-servers",
+      "url": "https://github.com/mcpHQ/awesome-mcp-servers",
+      "checked": "2026-12-04T15:01:05.115253+00:00",
+      "status": "Review required",
+      "notes": [
+        "npm install lifecycle hooks are declared; inspect before installation.",
+        "No exact dependency versions checked; lockfiles and transitive dependencies are not covered."
+      ],
+      "checks": {
+        "license": "MIT",
+        "last_push": "2026-12-04T15:00:45Z",
+        "archived": false,
+        "stars": 127,
+        "root_files": 16,
+        "security_policy_root": false,
+        "dependency_manifests": [
+          "package-lock.json",
+          "package.json"
+        ],
+        "install_script_names": [],
+        "npm_lifecycle_hooks": [
+          "prepare"
+        ],
+        "exact_pins_found": 0,
+        "unresolved_entries": 0,
+        "pins_checked": 0,
+        "known_advisory_matches": null
+      },
+      "errors": []
+    },
+    {
+      "repo": "salesforce/zana",
+      "url": "https://github.com/salesforce/zana",
+      "checked": "2026-12-04T15:01:05.115253+00:00",
+      "status": "Review required",
+      "notes": [
+        "npm install lifecycle hooks are declared; inspect before installation.",
+        "Some dependency entries were outside the supported or bounded review."
+      ],
+      "checks": {
+        "license": "MIT",
+        "last_push": "2026-12-04T14:52:42Z",
+        "archived": false,
+        "stars": 73,
+        "root_files": 50,
+        "security_policy_root": true,
+        "dependency_manifests": [
+          "package.json",
+          "pnpm-lock.yaml"
+        ],
+        "install_script_names": [],
+        "npm_lifecycle_hooks": [
+          "prepare"
+        ],
+        "exact_pins_found": 6,
+        "unresolved_entries": 36,
+        "pins_checked": 6,
+        "known_advisory_matches": 0
+      },
+      "errors": []
+    },
+    {
+      "repo": "dreamference/ragon",
+      "url": "https://github.com/dreamference/ragon",
+      "checked": "2026-12-04T15:01:05.115253+00:00",
+      "status": "Review required",
+      "notes": [
+        "Review installer scripts before running them.",
+        "No exact dependency versions checked; lockfiles and transitive dependencies are not covered."
+      ],
+      "checks": {
+        "license": "AGPL-3.0",
+        "last_push": "2026-12-04T15:00:07Z",
+        "archived": false,
+        "stars": 41,
+        "root_files": 45,
+        "security_policy_root": true,
+        "dependency_manifests": [
+          "pyproject.toml"
+        ],
+        "install_script_names": [
+          "install.ps1",
+          "install.sh",
+          "setup.py"
+        ],
         "exact_pins_found": 0,
         "unresolved_entries": 0,
         "pins_checked": 0,
