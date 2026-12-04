@@ -1,6 +1,6 @@
 {
-  "updated": "2026-12-03T02:37:22.905728+00:00",
-  "eligible": 199,
+  "updated": "2026-12-04T04:31:00.255694+00:00",
+  "eligible": 197,
   "audits": [
     {
       "repo": "CodebuffAI/freebuff",
@@ -302,16 +302,16 @@
     {
       "repo": "jordan-gibbs/hyperresearch",
       "url": "https://github.com/jordan-gibbs/hyperresearch",
-      "checked": "2026-11-22T11:25:22.229707+00:00",
+      "checked": "2026-12-04T04:31:00.255694+00:00",
       "status": "Review required",
       "notes": [
         "No exact dependency versions checked; lockfiles and transitive dependencies are not covered."
       ],
       "checks": {
         "license": "MIT",
-        "last_push": "2026-11-21T21:29:51Z",
+        "last_push": "2026-12-03T18:56:13Z",
         "archived": false,
-        "stars": 4989,
+        "stars": 5236,
         "root_files": 17,
         "security_policy_root": false,
         "dependency_manifests": [
@@ -328,16 +328,16 @@
     {
       "repo": "mvalentsev/awesome-free-ai-coding",
       "url": "https://github.com/mvalentsev/awesome-free-ai-coding",
-      "checked": "2026-11-22T11:25:22.229707+00:00",
+      "checked": "2026-12-04T04:31:00.255694+00:00",
       "status": "Review required",
       "notes": [
         "No exact dependency versions checked; lockfiles and transitive dependencies are not covered."
       ],
       "checks": {
         "license": "MIT",
-        "last_push": "2026-11-21T19:38:10Z",
+        "last_push": "2026-12-03T18:54:21Z",
         "archived": false,
-        "stars": 259,
+        "stars": 304,
         "root_files": 32,
         "security_policy_root": false,
         "dependency_manifests": [
@@ -8842,6 +8842,282 @@
         "unresolved_entries": 4,
         "pins_checked": 22,
         "known_advisory_matches": 0
+      },
+      "errors": []
+    },
+    {
+      "repo": "sandbox-quantum/switch",
+      "url": "https://github.com/sandbox-quantum/switch",
+      "checked": "2026-12-04T04:31:00.255694+00:00",
+      "status": "Review required",
+      "notes": [
+        "License needs manual review.",
+        "No exact dependency versions checked; lockfiles and transitive dependencies are not covered."
+      ],
+      "checks": {
+        "license": "NOASSERTION",
+        "last_push": "2026-12-04T04:26:42Z",
+        "archived": false,
+        "stars": 5103,
+        "root_files": 35,
+        "security_policy_root": true,
+        "dependency_manifests": [],
+        "install_script_names": [],
+        "exact_pins_found": 0,
+        "unresolved_entries": 0,
+        "pins_checked": 0,
+        "known_advisory_matches": null
+      },
+      "errors": []
+    },
+    {
+      "repo": "KenKaiii/gg-framework",
+      "url": "https://github.com/KenKaiii/gg-framework",
+      "checked": "2026-12-04T04:31:00.255694+00:00",
+      "status": "Review required",
+      "notes": [
+        "No exact dependency versions checked; lockfiles and transitive dependencies are not covered.",
+        "Some dependency entries were outside the supported or bounded review."
+      ],
+      "checks": {
+        "license": "AGPL-3.0",
+        "last_push": "2026-12-04T04:30:01Z",
+        "archived": false,
+        "stars": 321,
+        "root_files": 32,
+        "security_policy_root": true,
+        "dependency_manifests": [
+          "package.json",
+          "pnpm-lock.yaml"
+        ],
+        "install_script_names": [],
+        "npm_lifecycle_hooks": [],
+        "exact_pins_found": 0,
+        "unresolved_entries": 7,
+        "pins_checked": 0,
+        "known_advisory_matches": null
+      },
+      "errors": []
+    },
+    {
+      "repo": "Sma1lboy/rove",
+      "url": "https://github.com/Sma1lboy/rove",
+      "checked": "2026-12-04T04:31:00.255694+00:00",
+      "status": "Review required",
+      "notes": [
+        "npm install lifecycle hooks are declared; inspect before installation.",
+        "Some dependency entries were outside the supported or bounded review."
+      ],
+      "checks": {
+        "license": "MIT",
+        "last_push": "2026-12-04T04:26:27Z",
+        "archived": false,
+        "stars": 192,
+        "root_files": 25,
+        "security_policy_root": false,
+        "dependency_manifests": [
+          "package.json"
+        ],
+        "install_script_names": [],
+        "npm_lifecycle_hooks": [
+          "postinstall"
+        ],
+        "exact_pins_found": 1,
+        "unresolved_entries": 3,
+        "pins_checked": 1,
+        "known_advisory_matches": 0
+      },
+      "errors": []
+    },
+    {
+      "repo": "seira-bot/seira",
+      "url": "https://github.com/seira-bot/seira",
+      "checked": "2026-12-04T04:31:00.255694+00:00",
+      "status": "Review required",
+      "notes": [
+        "npm install lifecycle hooks are declared; inspect before installation.",
+        "Some dependency entries were outside the supported or bounded review."
+      ],
+      "checks": {
+        "license": "Apache-2.0",
+        "last_push": "2026-12-04T04:25:37Z",
+        "archived": false,
+        "stars": 94,
+        "root_files": 64,
+        "security_policy_root": true,
+        "dependency_manifests": [
+          "package.json",
+          "pnpm-lock.yaml"
+        ],
+        "install_script_names": [],
+        "npm_lifecycle_hooks": [
+          "prepare"
+        ],
+        "exact_pins_found": 47,
+        "unresolved_entries": 36,
+        "pins_checked": 40,
+        "known_advisory_matches": 0
+      },
+      "errors": []
+    },
+    {
+      "repo": "SilentMesh-Systems/Lure",
+      "url": "https://github.com/SilentMesh-Systems/Lure",
+      "checked": "2026-12-04T04:31:00.255694+00:00",
+      "status": "Review required",
+      "notes": [
+        "No exact dependency versions checked; lockfiles and transitive dependencies are not covered."
+      ],
+      "checks": {
+        "license": "Apache-2.0",
+        "last_push": "2026-12-04T04:30:54Z",
+        "archived": false,
+        "stars": 9,
+        "root_files": 18,
+        "security_policy_root": true,
+        "dependency_manifests": [
+          "pyproject.toml"
+        ],
+        "install_script_names": [],
+        "exact_pins_found": 0,
+        "unresolved_entries": 0,
+        "pins_checked": 0,
+        "known_advisory_matches": null
+      },
+      "errors": []
+    },
+    {
+      "repo": "sheprd-labs/sheprd",
+      "url": "https://github.com/sheprd-labs/sheprd",
+      "checked": "2026-12-04T04:31:00.255694+00:00",
+      "status": "Review required",
+      "notes": [
+        "Review installer scripts before running them.",
+        "No exact dependency versions checked; lockfiles and transitive dependencies are not covered."
+      ],
+      "checks": {
+        "license": "Apache-2.0",
+        "last_push": "2026-12-04T04:23:40Z",
+        "archived": false,
+        "stars": 2413,
+        "root_files": 43,
+        "security_policy_root": true,
+        "dependency_manifests": [
+          "Cargo.lock",
+          "Cargo.toml"
+        ],
+        "install_script_names": [
+          "setup.sh"
+        ],
+        "exact_pins_found": 0,
+        "unresolved_entries": 0,
+        "pins_checked": 0,
+        "known_advisory_matches": null
+      },
+      "errors": []
+    },
+    {
+      "repo": "nace-ai/kapitsa",
+      "url": "https://github.com/nace-ai/kapitsa",
+      "checked": "2026-12-04T04:31:00.255694+00:00",
+      "status": "Review required",
+      "notes": [
+        "Review installer scripts before running them.",
+        "No exact dependency versions checked; lockfiles and transitive dependencies are not covered."
+      ],
+      "checks": {
+        "license": "Apache-2.0",
+        "last_push": "2026-12-04T04:28:53Z",
+        "archived": false,
+        "stars": 940,
+        "root_files": 28,
+        "security_policy_root": true,
+        "dependency_manifests": [],
+        "install_script_names": [
+          "install.sh"
+        ],
+        "exact_pins_found": 0,
+        "unresolved_entries": 0,
+        "pins_checked": 0,
+        "known_advisory_matches": null
+      },
+      "errors": []
+    },
+    {
+      "repo": "ForceCarpenterHearth/freellmapi-hub",
+      "url": "https://github.com/ForceCarpenterHearth/freellmapi-hub",
+      "checked": "2026-12-04T04:31:00.255694+00:00",
+      "status": "Review required",
+      "notes": [
+        "License needs manual review.",
+        "No exact dependency versions checked; lockfiles and transitive dependencies are not covered."
+      ],
+      "checks": {
+        "license": "Not detected",
+        "last_push": "2026-12-04T00:57:03Z",
+        "archived": false,
+        "stars": 211,
+        "root_files": 1,
+        "security_policy_root": false,
+        "dependency_manifests": [],
+        "install_script_names": [],
+        "exact_pins_found": 0,
+        "unresolved_entries": 0,
+        "pins_checked": 0,
+        "known_advisory_matches": null
+      },
+      "errors": []
+    },
+    {
+      "repo": "using-system/otelyssey",
+      "url": "https://github.com/using-system/otelyssey",
+      "checked": "2026-12-04T04:31:00.255694+00:00",
+      "status": "Review required",
+      "notes": [
+        "No exact dependency versions checked; lockfiles and transitive dependencies are not covered."
+      ],
+      "checks": {
+        "license": "MIT",
+        "last_push": "2026-12-04T04:24:51Z",
+        "archived": false,
+        "stars": 155,
+        "root_files": 22,
+        "security_policy_root": true,
+        "dependency_manifests": [
+          "pyproject.toml",
+          "uv.lock"
+        ],
+        "install_script_names": [],
+        "exact_pins_found": 0,
+        "unresolved_entries": 0,
+        "pins_checked": 0,
+        "known_advisory_matches": null
+      },
+      "errors": []
+    },
+    {
+      "repo": "Krittof/SynapseVault",
+      "url": "https://github.com/Krittof/SynapseVault",
+      "checked": "2026-12-04T04:31:00.255694+00:00",
+      "status": "Review required",
+      "notes": [
+        "No exact dependency versions checked; lockfiles and transitive dependencies are not covered."
+      ],
+      "checks": {
+        "license": "MIT",
+        "last_push": "2026-12-04T04:26:56Z",
+        "archived": false,
+        "stars": 22,
+        "root_files": 23,
+        "security_policy_root": true,
+        "dependency_manifests": [
+          "pyproject.toml"
+        ],
+        "install_script_names": [],
+        "exact_pins_found": 0,
+        "unresolved_entries": 0,
+        "pins_checked": 0,
+        "known_advisory_matches": null
       },
       "errors": []
     }
