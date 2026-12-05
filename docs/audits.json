@@ -1,6 +1,6 @@
 {
-  "updated": "2026-12-05T07:59:50.600150+00:00",
-  "eligible": 191,
+  "updated": "2026-12-05T18:09:03.599481+00:00",
+  "eligible": 189,
   "audits": [
     {
       "repo": "CodebuffAI/freebuff",
@@ -10117,6 +10117,337 @@
           "go.mod",
           "go.sum"
         ],
+        "install_script_names": [],
+        "exact_pins_found": 0,
+        "unresolved_entries": 0,
+        "pins_checked": 0,
+        "known_advisory_matches": null
+      },
+      "errors": []
+    },
+    {
+      "repo": "wlsdks/ontology-atlas",
+      "url": "https://github.com/wlsdks/ontology-atlas",
+      "checked": "2026-12-05T18:09:03.599481+00:00",
+      "status": "Review required",
+      "notes": [
+        "npm install lifecycle hooks are declared; inspect before installation.",
+        "Some dependency entries were outside the supported or bounded review."
+      ],
+      "checks": {
+        "license": "MIT",
+        "last_push": "2026-12-05T18:08:55Z",
+        "archived": false,
+        "stars": 177,
+        "root_files": 52,
+        "security_policy_root": true,
+        "dependency_manifests": [
+          "package.json",
+          "pnpm-lock.yaml"
+        ],
+        "install_script_names": [],
+        "npm_lifecycle_hooks": [
+          "prepare"
+        ],
+        "exact_pins_found": 12,
+        "unresolved_entries": 47,
+        "pins_checked": 12,
+        "known_advisory_matches": 0
+      },
+      "errors": []
+    },
+    {
+      "repo": "koda-ai-studio/agent-bom",
+      "url": "https://github.com/koda-ai-studio/agent-bom",
+      "checked": "2026-12-05T18:09:03.599481+00:00",
+      "status": "Review required",
+      "notes": [
+        "No exact dependency versions checked; lockfiles and transitive dependencies are not covered."
+      ],
+      "checks": {
+        "license": "Apache-2.0",
+        "last_push": "2026-12-05T18:08:51Z",
+        "archived": false,
+        "stars": 39,
+        "root_files": 54,
+        "security_policy_root": true,
+        "dependency_manifests": [
+          "pyproject.toml",
+          "uv.lock"
+        ],
+        "install_script_names": [],
+        "exact_pins_found": 0,
+        "unresolved_entries": 0,
+        "pins_checked": 0,
+        "known_advisory_matches": null
+      },
+      "errors": []
+    },
+    {
+      "repo": "777genius/universal-agent-plugins",
+      "url": "https://github.com/777genius/universal-agent-plugins",
+      "checked": "2026-12-05T18:09:03.599481+00:00",
+      "status": "Review required",
+      "notes": [
+        "Review installer scripts before running them.",
+        "No exact dependency versions checked; lockfiles and transitive dependencies are not covered."
+      ],
+      "checks": {
+        "license": "Apache-2.0",
+        "last_push": "2026-12-05T18:08:29Z",
+        "archived": false,
+        "stars": 18,
+        "root_files": 47,
+        "security_policy_root": true,
+        "dependency_manifests": [
+          "go.mod",
+          "go.sum"
+        ],
+        "install_script_names": [
+          "install.ps1",
+          "install.sh"
+        ],
+        "exact_pins_found": 0,
+        "unresolved_entries": 0,
+        "pins_checked": 0,
+        "known_advisory_matches": null
+      },
+      "errors": []
+    },
+    {
+      "repo": "Siddhant-K-code/LLMTraceFX",
+      "url": "https://github.com/Siddhant-K-code/LLMTraceFX",
+      "checked": "2026-12-05T18:09:03.599481+00:00",
+      "status": "Review required",
+      "notes": [
+        "No exact dependency versions checked; lockfiles and transitive dependencies are not covered."
+      ],
+      "checks": {
+        "license": "Apache-2.0",
+        "last_push": "2026-12-05T18:08:01Z",
+        "archived": false,
+        "stars": 16,
+        "root_files": 25,
+        "security_policy_root": false,
+        "dependency_manifests": [
+          "pyproject.toml",
+          "uv.lock"
+        ],
+        "install_script_names": [],
+        "exact_pins_found": 0,
+        "unresolved_entries": 0,
+        "pins_checked": 0,
+        "known_advisory_matches": null
+      },
+      "errors": []
+    },
+    {
+      "repo": "devararishivian/annorex",
+      "url": "https://github.com/devararishivian/annorex",
+      "checked": "2026-12-05T18:09:03.599481+00:00",
+      "status": "Review required",
+      "notes": [
+        "No exact dependency versions checked; lockfiles and transitive dependencies are not covered."
+      ],
+      "checks": {
+        "license": "MIT",
+        "last_push": "2026-12-05T18:06:29Z",
+        "archived": false,
+        "stars": 13,
+        "root_files": 20,
+        "security_policy_root": true,
+        "dependency_manifests": [
+          "Cargo.lock",
+          "Cargo.toml"
+        ],
+        "install_script_names": [],
+        "exact_pins_found": 0,
+        "unresolved_entries": 0,
+        "pins_checked": 0,
+        "known_advisory_matches": null
+      },
+      "errors": []
+    },
+    {
+      "repo": "specular-org/Specular",
+      "url": "https://github.com/specular-org/Specular",
+      "checked": "2026-12-05T18:09:03.599481+00:00",
+      "status": "Review required",
+      "notes": [
+        "No exact dependency versions checked; lockfiles and transitive dependencies are not covered."
+      ],
+      "checks": {
+        "license": "Apache-2.0",
+        "last_push": "2026-12-05T18:07:17Z",
+        "archived": false,
+        "stars": 748,
+        "root_files": 20,
+        "security_policy_root": false,
+        "dependency_manifests": [
+          "pyproject.toml",
+          "uv.lock"
+        ],
+        "install_script_names": [],
+        "exact_pins_found": 0,
+        "unresolved_entries": 0,
+        "pins_checked": 0,
+        "known_advisory_matches": null
+      },
+      "errors": []
+    },
+    {
+      "repo": "theBGuy/GitDesktop",
+      "url": "https://github.com/theBGuy/GitDesktop",
+      "checked": "2026-12-05T18:09:03.599481+00:00",
+      "status": "Review required",
+      "notes": [
+        "Some dependency entries were outside the supported or bounded review."
+      ],
+      "checks": {
+        "license": "Apache-2.0",
+        "last_push": "2026-12-05T18:08:39Z",
+        "archived": false,
+        "stars": 258,
+        "root_files": 51,
+        "security_policy_root": true,
+        "dependency_manifests": [
+          "package.json",
+          "pnpm-lock.yaml"
+        ],
+        "install_script_names": [],
+        "npm_lifecycle_hooks": [],
+        "exact_pins_found": 2,
+        "unresolved_entries": 72,
+        "pins_checked": 2,
+        "known_advisory_matches": 0
+      },
+      "errors": []
+    },
+    {
+      "repo": "AlmogBaku/visual-plan",
+      "url": "https://github.com/AlmogBaku/visual-plan",
+      "checked": "2026-12-05T18:09:03.599481+00:00",
+      "status": "Review required",
+      "notes": [
+        "No exact dependency versions checked; lockfiles and transitive dependencies are not covered."
+      ],
+      "checks": {
+        "license": "Apache-2.0",
+        "last_push": "2026-12-05T18:05:27Z",
+        "archived": false,
+        "stars": 43,
+        "root_files": 9,
+        "security_policy_root": false,
+        "dependency_manifests": [],
+        "install_script_names": [],
+        "exact_pins_found": 0,
+        "unresolved_entries": 0,
+        "pins_checked": 0,
+        "known_advisory_matches": null
+      },
+      "errors": []
+    },
+    {
+      "repo": "NormB/sipnab",
+      "url": "https://github.com/NormB/sipnab",
+      "checked": "2026-12-05T18:09:03.599481+00:00",
+      "status": "Review required",
+      "notes": [
+        "No exact dependency versions checked; lockfiles and transitive dependencies are not covered."
+      ],
+      "checks": {
+        "license": "Apache-2.0",
+        "last_push": "2026-12-05T18:08:09Z",
+        "archived": false,
+        "stars": 41,
+        "root_files": 61,
+        "security_policy_root": true,
+        "dependency_manifests": [
+          "Cargo.lock",
+          "Cargo.toml"
+        ],
+        "install_script_names": [],
+        "exact_pins_found": 0,
+        "unresolved_entries": 0,
+        "pins_checked": 0,
+        "known_advisory_matches": null
+      },
+      "errors": []
+    },
+    {
+      "repo": "NakileSolutions/Steno",
+      "url": "https://github.com/NakileSolutions/Steno",
+      "checked": "2026-12-05T18:09:03.599481+00:00",
+      "status": "Review required",
+      "notes": [
+        "No exact dependency versions checked; lockfiles and transitive dependencies are not covered."
+      ],
+      "checks": {
+        "license": "MIT",
+        "last_push": "2026-12-05T18:08:57Z",
+        "archived": false,
+        "stars": 11,
+        "root_files": 30,
+        "security_policy_root": true,
+        "dependency_manifests": [
+          "Cargo.lock",
+          "Cargo.toml"
+        ],
+        "install_script_names": [],
+        "exact_pins_found": 0,
+        "unresolved_entries": 0,
+        "pins_checked": 0,
+        "known_advisory_matches": null
+      },
+      "errors": []
+    },
+    {
+      "repo": "cnygaard/glq",
+      "url": "https://github.com/cnygaard/glq",
+      "checked": "2026-12-05T18:09:03.599481+00:00",
+      "status": "Review required",
+      "notes": [
+        "Review installer scripts before running them.",
+        "No exact dependency versions checked; lockfiles and transitive dependencies are not covered."
+      ],
+      "checks": {
+        "license": "GPL-3.0",
+        "last_push": "2026-12-05T18:07:55Z",
+        "archived": false,
+        "stars": 8,
+        "root_files": 22,
+        "security_policy_root": false,
+        "dependency_manifests": [
+          "pyproject.toml"
+        ],
+        "install_script_names": [
+          "install.sh",
+          "setup.py"
+        ],
+        "exact_pins_found": 0,
+        "unresolved_entries": 0,
+        "pins_checked": 0,
+        "known_advisory_matches": null
+      },
+      "errors": []
+    },
+    {
+      "repo": "wnsdy95/cxthub",
+      "url": "https://github.com/wnsdy95/cxthub",
+      "checked": "2026-12-05T18:09:03.599481+00:00",
+      "status": "Review required",
+      "notes": [
+        "License needs manual review.",
+        "No exact dependency versions checked; lockfiles and transitive dependencies are not covered."
+      ],
+      "checks": {
+        "license": "NOASSERTION",
+        "last_push": "2026-12-05T18:08:40Z",
+        "archived": false,
+        "stars": 6,
+        "root_files": 30,
+        "security_policy_root": true,
+        "dependency_manifests": [],
         "install_script_names": [],
         "exact_pins_found": 0,
         "unresolved_entries": 0,
