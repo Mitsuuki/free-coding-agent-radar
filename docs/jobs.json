@@ -1,9 +1,51 @@
 {
-  "updated": "2026-12-04T22:35:44.896471+00:00",
+  "updated": "2026-12-05T07:59:54.411016+00:00",
   "feeds": {
     "Remote OK": {
-      "last_attempt": "2026-12-04T22:35:44.896471+00:00",
+      "last_attempt": "2026-12-05T07:59:54.411016+00:00",
       "jobs": [
+        {
+          "title": "Infrastructure Engineer",
+          "company": "Maximum Technologies, Inc.",
+          "url": "https://remoteOK.com/remote-jobs/remote-infrastructure-engineer-maximum-technologies-inc-1138532",
+          "source": "Remote OK",
+          "location": "Toronto",
+          "eligibility": "Check region",
+          "categories": [
+            "Virtual assistant"
+          ],
+          "posted": "2026-12-04T00:00:30+00:00",
+          "salary": "Not stated",
+          "kind": ""
+        },
+        {
+          "title": "Technical Consultant Business Central Mid Market",
+          "company": "Ramp",
+          "url": "https://remoteOK.com/remote-jobs/remote-technical-consultant-business-central-mid-market-ramp-1138530",
+          "source": "Remote OK",
+          "location": "Not stated",
+          "eligibility": "Location unclear",
+          "categories": [
+            "Virtual assistant"
+          ],
+          "posted": "2026-12-04T00:00:16+00:00",
+          "salary": "151000\u2013231000 (units per listing)",
+          "kind": ""
+        },
+        {
+          "title": "Technical Consultant S 4HANA Enterprise",
+          "company": "Ramp",
+          "url": "https://remoteOK.com/remote-jobs/remote-technical-consultant-s-4hana-enterprise-ramp-1138529",
+          "source": "Remote OK",
+          "location": "Not stated",
+          "eligibility": "Location unclear",
+          "categories": [
+            "Virtual assistant"
+          ],
+          "posted": "2026-12-04T00:00:09+00:00",
+          "salary": "217000\u2013220000 (units per listing)",
+          "kind": ""
+        },
         {
           "title": "Underground Transmission Engineer - U.S. Remote",
           "company": "AECOM",
@@ -88,55 +130,13 @@
           "posted": "2026-12-01T23:20:59+00:00",
           "salary": "Not stated",
           "kind": ""
-        },
-        {
-          "title": "Customer Support Specialist (Bilingual/Spanish)",
-          "company": "Super Dispatch",
-          "url": "https://remoteOK.com/remote-jobs/remote-customer-support-specialist-bilingual-spanish-super-dispatch-1138416",
-          "source": "Remote OK",
-          "location": "US Only",
-          "eligibility": "Check region",
-          "categories": [
-            "Virtual assistant"
-          ],
-          "posted": "2026-12-01T20:21:08+00:00",
-          "salary": "45000\u201350000 (units per listing)",
-          "kind": ""
-        },
-        {
-          "title": "Support Engineer",
-          "company": "EULER",
-          "url": "https://remoteOK.com/remote-jobs/remote-support-engineer-euler-1138415",
-          "source": "Remote OK",
-          "location": "Worldwide",
-          "eligibility": "Potential PH match",
-          "categories": [
-            "Virtual assistant"
-          ],
-          "posted": "2026-12-01T20:00:58+00:00",
-          "salary": "Not stated",
-          "kind": ""
-        },
-        {
-          "title": "L2 NOC Network Engineer",
-          "company": "Anovia",
-          "url": "https://remoteOK.com/remote-jobs/remote-l2-noc-network-engineer-anovia-1138412",
-          "source": "Remote OK",
-          "location": "Asia",
-          "eligibility": "Potential PH match",
-          "categories": [
-            "Virtual assistant"
-          ],
-          "posted": "2026-12-01T18:41:10+00:00",
-          "salary": "Not stated",
-          "kind": ""
         }
       ],
-      "last_success": "2026-12-04T22:35:44.896471+00:00",
+      "last_success": "2026-12-05T07:59:54.411016+00:00",
       "error": null
     },
     "Remotive": {
-      "last_attempt": "2026-12-04T22:35:44.896471+00:00",
+      "last_attempt": "2026-12-05T07:59:54.411016+00:00",
       "jobs": [
         {
           "title": "Freelance Copywriter",
@@ -209,7 +209,7 @@
           "kind": "full_time"
         }
       ],
-      "last_success": "2026-12-04T22:35:44.896471+00:00",
+      "last_success": "2026-12-05T07:59:54.411016+00:00",
       "error": null
     }
   },
@@ -243,34 +243,6 @@
       "kind": ""
     },
     {
-      "title": "Support Engineer",
-      "company": "EULER",
-      "url": "https://remoteOK.com/remote-jobs/remote-support-engineer-euler-1138415",
-      "source": "Remote OK",
-      "location": "Worldwide",
-      "eligibility": "Potential PH match",
-      "categories": [
-        "Virtual assistant"
-      ],
-      "posted": "2026-12-01T20:00:58+00:00",
-      "salary": "Not stated",
-      "kind": ""
-    },
-    {
-      "title": "L2 NOC Network Engineer",
-      "company": "Anovia",
-      "url": "https://remoteOK.com/remote-jobs/remote-l2-noc-network-engineer-anovia-1138412",
-      "source": "Remote OK",
-      "location": "Asia",
-      "eligibility": "Potential PH match",
-      "categories": [
-        "Virtual assistant"
-      ],
-      "posted": "2026-12-01T18:41:10+00:00",
-      "salary": "Not stated",
-      "kind": ""
-    },
-    {
       "title": "Remote Office Assistant",
       "company": "Coalition Technologies ",
       "url": "https://remotive.com/remote-jobs/marketing/remote-office-assistant-1680495",
@@ -285,6 +257,34 @@
       "kind": "full_time"
     },
     {
+      "title": "Technical Consultant Business Central Mid Market",
+      "company": "Ramp",
+      "url": "https://remoteOK.com/remote-jobs/remote-technical-consultant-business-central-mid-market-ramp-1138530",
+      "source": "Remote OK",
+      "location": "Not stated",
+      "eligibility": "Location unclear",
+      "categories": [
+        "Virtual assistant"
+      ],
+      "posted": "2026-12-04T00:00:16+00:00",
+      "salary": "151000\u2013231000 (units per listing)",
+      "kind": ""
+    },
+    {
+      "title": "Technical Consultant S 4HANA Enterprise",
+      "company": "Ramp",
+      "url": "https://remoteOK.com/remote-jobs/remote-technical-consultant-s-4hana-enterprise-ramp-1138529",
+      "source": "Remote OK",
+      "location": "Not stated",
+      "eligibility": "Location unclear",
+      "categories": [
+        "Virtual assistant"
+      ],
+      "posted": "2026-12-04T00:00:09+00:00",
+      "salary": "217000\u2013220000 (units per listing)",
+      "kind": ""
+    },
+    {
       "title": "Cyber Support Analyst",
       "company": "Spirit Omega Inc.",
       "url": "https://remoteOK.com/remote-jobs/remote-cyber-support-analyst-spirit-omega-inc-1138429",
@@ -295,6 +295,20 @@
         "Virtual assistant"
       ],
       "posted": "2026-12-02T00:00:33+00:00",
+      "salary": "Not stated",
+      "kind": ""
+    },
+    {
+      "title": "Infrastructure Engineer",
+      "company": "Maximum Technologies, Inc.",
+      "url": "https://remoteOK.com/remote-jobs/remote-infrastructure-engineer-maximum-technologies-inc-1138532",
+      "source": "Remote OK",
+      "location": "Toronto",
+      "eligibility": "Check region",
+      "categories": [
+        "Virtual assistant"
+      ],
+      "posted": "2026-12-04T00:00:30+00:00",
       "salary": "Not stated",
       "kind": ""
     },
@@ -353,20 +367,6 @@
       ],
       "posted": "2026-12-02T00:00:20+00:00",
       "salary": "Not stated",
-      "kind": ""
-    },
-    {
-      "title": "Customer Support Specialist (Bilingual/Spanish)",
-      "company": "Super Dispatch",
-      "url": "https://remoteOK.com/remote-jobs/remote-customer-support-specialist-bilingual-spanish-super-dispatch-1138416",
-      "source": "Remote OK",
-      "location": "US Only",
-      "eligibility": "Check region",
-      "categories": [
-        "Virtual assistant"
-      ],
-      "posted": "2026-12-01T20:21:08+00:00",
-      "salary": "45000\u201350000 (units per listing)",
       "kind": ""
     },
     {
