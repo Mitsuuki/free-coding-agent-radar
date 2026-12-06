@@ -1,6 +1,6 @@
 {
-  "updated": "2026-12-06T00:14:25.362859+00:00",
-  "eligible": 196,
+  "updated": "2026-12-06T07:46:47.556600+00:00",
+  "eligible": 200,
   "audits": [
     {
       "repo": "CodebuffAI/freebuff",
@@ -380,7 +380,7 @@
     {
       "repo": "cporter202/agentic-ai-apis",
       "url": "https://github.com/cporter202/agentic-ai-apis",
-      "checked": "2026-11-22T11:31:10.709652+00:00",
+      "checked": "2026-12-06T07:46:47.556600+00:00",
       "status": "Review required",
       "notes": [
         "License needs manual review.",
@@ -388,9 +388,9 @@
       ],
       "checks": {
         "license": "Not detected",
-        "last_push": "2026-11-21T20:55:40Z",
+        "last_push": "2026-12-05T22:41:35Z",
         "archived": false,
-        "stars": 833,
+        "stars": 859,
         "root_files": 9,
         "security_policy_root": false,
         "dependency_manifests": [],
@@ -405,7 +405,7 @@
     {
       "repo": "V-Groups-Foundations/freetoken",
       "url": "https://github.com/V-Groups-Foundations/freetoken",
-      "checked": "2026-11-22T11:31:10.709652+00:00",
+      "checked": "2026-12-06T07:46:47.556600+00:00",
       "status": "Review required",
       "notes": [
         "Review installer scripts before running them.",
@@ -416,7 +416,7 @@
         "license": "MIT",
         "last_push": "2026-11-13T01:02:02Z",
         "archived": false,
-        "stars": 11,
+        "stars": 14,
         "root_files": 27,
         "security_policy_root": true,
         "dependency_manifests": [
@@ -501,16 +501,16 @@
     {
       "repo": "open-free-llm-api/awesome-freellm-apis",
       "url": "https://github.com/open-free-llm-api/awesome-freellm-apis",
-      "checked": "2026-11-22T11:31:10.709652+00:00",
+      "checked": "2026-12-06T07:46:47.556600+00:00",
       "status": "Review required",
       "notes": [
         "No exact dependency versions checked; lockfiles and transitive dependencies are not covered."
       ],
       "checks": {
         "license": "MIT",
-        "last_push": "2026-11-21T11:35:55Z",
+        "last_push": "2026-12-05T17:39:06Z",
         "archived": false,
-        "stars": 5921,
+        "stars": 6491,
         "root_files": 12,
         "security_policy_root": false,
         "dependency_manifests": [],
@@ -525,18 +525,18 @@
     {
       "repo": "nejib1/Free-LLM",
       "url": "https://github.com/nejib1/Free-LLM",
-      "checked": "2026-11-22T11:31:10.709652+00:00",
+      "checked": "2026-12-06T07:46:47.556600+00:00",
       "status": "Review required",
       "notes": [
         "No exact dependency versions checked; lockfiles and transitive dependencies are not covered."
       ],
       "checks": {
         "license": "MIT",
-        "last_push": "2026-11-22T03:00:05Z",
+        "last_push": "2026-12-06T03:00:08Z",
         "archived": false,
-        "stars": 1084,
-        "root_files": 14,
-        "security_policy_root": false,
+        "stars": 1249,
+        "root_files": 27,
+        "security_policy_root": true,
         "dependency_manifests": [
           "package.json"
         ],
@@ -580,7 +580,7 @@
     {
       "repo": "hakilee/oh-my-free-models",
       "url": "https://github.com/hakilee/oh-my-free-models",
-      "checked": "2026-11-22T11:31:10.709652+00:00",
+      "checked": "2026-12-06T07:46:47.556600+00:00",
       "status": "Review required",
       "notes": [
         "No exact dependency versions checked; lockfiles and transitive dependencies are not covered.",
@@ -588,7 +588,7 @@
       ],
       "checks": {
         "license": "MIT",
-        "last_push": "2026-11-21T11:14:26Z",
+        "last_push": "2026-12-05T12:06:17Z",
         "archived": false,
         "stars": 67,
         "root_files": 15,
@@ -665,7 +665,7 @@
     {
       "repo": "tashfeenahmed/freellmapi",
       "url": "https://github.com/tashfeenahmed/freellmapi",
-      "checked": "2026-11-22T11:31:10.709652+00:00",
+      "checked": "2026-12-06T07:46:47.556600+00:00",
       "status": "Review required",
       "notes": [
         "No exact dependency versions checked; lockfiles and transitive dependencies are not covered.",
@@ -673,10 +673,10 @@
       ],
       "checks": {
         "license": "MIT",
-        "last_push": "2026-11-22T01:02:03Z",
+        "last_push": "2026-12-05T20:36:53Z",
         "archived": false,
-        "stars": 56435,
-        "root_files": 35,
+        "stars": 62728,
+        "root_files": 36,
         "security_policy_root": true,
         "dependency_manifests": [
           "package-lock.json",
@@ -747,7 +747,7 @@
     {
       "repo": "ClawLabsAI/free-ai-models",
       "url": "https://github.com/ClawLabsAI/free-ai-models",
-      "checked": "2026-11-22T11:33:07.482905+00:00",
+      "checked": "2026-12-06T07:46:47.556600+00:00",
       "status": "Review required",
       "notes": [
         "No exact dependency versions checked; lockfiles and transitive dependencies are not covered.",
@@ -755,9 +755,9 @@
       ],
       "checks": {
         "license": "MIT",
-        "last_push": "2026-11-21T12:17:02Z",
+        "last_push": "2026-12-05T13:03:15Z",
         "archived": false,
-        "stars": 284,
+        "stars": 308,
         "root_files": 12,
         "security_policy_root": false,
         "dependency_manifests": [
@@ -800,16 +800,16 @@
     {
       "repo": "amardeeplakshkar/awesome-free-llm-apis",
       "url": "https://github.com/amardeeplakshkar/awesome-free-llm-apis",
-      "checked": "2026-11-22T11:33:07.482905+00:00",
+      "checked": "2026-12-06T07:46:47.556600+00:00",
       "status": "Review required",
       "notes": [
         "No exact dependency versions checked; lockfiles and transitive dependencies are not covered."
       ],
       "checks": {
         "license": "CC0-1.0",
-        "last_push": "2026-11-17T16:55:06Z",
+        "last_push": "2026-12-04T06:45:18Z",
         "archived": false,
-        "stars": 222,
+        "stars": 238,
         "root_files": 3,
         "security_policy_root": false,
         "dependency_manifests": [],
@@ -962,7 +962,7 @@
     {
       "repo": "meta/astryx",
       "url": "https://github.com/meta/astryx",
-      "checked": "2026-11-22T11:33:07.482905+00:00",
+      "checked": "2026-12-06T07:46:47.556600+00:00",
       "status": "Review required",
       "notes": [
         "npm install lifecycle hooks are declared; inspect before installation.",
@@ -970,9 +970,9 @@
       ],
       "checks": {
         "license": "MIT",
-        "last_push": "2026-11-22T11:32:12Z",
+        "last_push": "2026-12-06T07:45:09Z",
         "archived": false,
-        "stars": 32001,
+        "stars": 35110,
         "root_files": 37,
         "security_policy_root": true,
         "dependency_manifests": [
@@ -983,9 +983,9 @@
         "npm_lifecycle_hooks": [
           "prepare"
         ],
-        "exact_pins_found": 1,
+        "exact_pins_found": 3,
         "unresolved_entries": 41,
-        "pins_checked": 1,
+        "pins_checked": 3,
         "known_advisory_matches": 0
       },
       "errors": []
@@ -10801,6 +10801,91 @@
         "exact_pins_found": 16,
         "unresolved_entries": 2,
         "pins_checked": 16,
+        "known_advisory_matches": 0
+      },
+      "errors": []
+    },
+    {
+      "repo": "PawanOsman/OpenCursor",
+      "url": "https://github.com/PawanOsman/OpenCursor",
+      "checked": "2026-12-06T07:46:47.556600+00:00",
+      "status": "Review required",
+      "notes": [
+        "No exact dependency versions checked; lockfiles and transitive dependencies are not covered."
+      ],
+      "checks": {
+        "license": "MIT",
+        "last_push": "2026-12-06T07:44:09Z",
+        "archived": false,
+        "stars": 6050,
+        "root_files": 13,
+        "security_policy_root": false,
+        "dependency_manifests": [
+          "package.json",
+          "pnpm-lock.yaml"
+        ],
+        "install_script_names": [],
+        "npm_lifecycle_hooks": [],
+        "exact_pins_found": 0,
+        "unresolved_entries": 0,
+        "pins_checked": 0,
+        "known_advisory_matches": null
+      },
+      "errors": []
+    },
+    {
+      "repo": "sigee-min/ashfox",
+      "url": "https://github.com/sigee-min/ashfox",
+      "checked": "2026-12-06T07:46:47.556600+00:00",
+      "status": "Review required",
+      "notes": [
+        "No exact dependency versions checked; lockfiles and transitive dependencies are not covered.",
+        "Some dependency entries were outside the supported or bounded review."
+      ],
+      "checks": {
+        "license": "MIT",
+        "last_push": "2026-12-06T07:46:15Z",
+        "archived": false,
+        "stars": 35,
+        "root_files": 20,
+        "security_policy_root": false,
+        "dependency_manifests": [
+          "package-lock.json",
+          "package.json"
+        ],
+        "install_script_names": [],
+        "npm_lifecycle_hooks": [],
+        "exact_pins_found": 0,
+        "unresolved_entries": 10,
+        "pins_checked": 0,
+        "known_advisory_matches": null
+      },
+      "errors": []
+    },
+    {
+      "repo": "Aletheore/Aletheore",
+      "url": "https://github.com/Aletheore/Aletheore",
+      "checked": "2026-12-06T07:46:47.556600+00:00",
+      "status": "Review required",
+      "notes": [
+        "Some dependency entries were outside the supported or bounded review."
+      ],
+      "checks": {
+        "license": "AGPL-3.0",
+        "last_push": "2026-12-06T07:37:42Z",
+        "archived": false,
+        "stars": 763,
+        "root_files": 37,
+        "security_policy_root": true,
+        "dependency_manifests": [
+          "package-lock.json",
+          "package.json"
+        ],
+        "install_script_names": [],
+        "npm_lifecycle_hooks": [],
+        "exact_pins_found": 2,
+        "unresolved_entries": 1,
+        "pins_checked": 2,
         "known_advisory_matches": 0
       },
       "errors": []

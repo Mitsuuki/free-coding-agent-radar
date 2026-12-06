@@ -1,8 +1,8 @@
 {
-  "updated": "2026-12-06T00:14:29.669081+00:00",
+  "updated": "2026-12-06T07:46:50.798861+00:00",
   "feeds": {
     "Remote OK": {
-      "last_attempt": "2026-12-06T00:14:29.669081+00:00",
+      "last_attempt": "2026-12-06T07:46:50.798861+00:00",
       "jobs": [
         {
           "title": "Infrastructure Engineer",
@@ -59,27 +59,13 @@
           "posted": "2026-12-03T14:40:13+00:00",
           "salary": "101481\u2013140000 (units per listing)",
           "kind": ""
-        },
-        {
-          "title": "Customer Success Engineer, Northeast",
-          "company": "Cribl",
-          "url": "https://remoteOK.com/remote-jobs/remote-customer-success-engineer-northeast-cribl-1138461",
-          "source": "Remote OK",
-          "location": "US Only",
-          "eligibility": "Check region",
-          "categories": [
-            "Virtual assistant"
-          ],
-          "posted": "2026-12-02T15:40:18+00:00",
-          "salary": "Not stated",
-          "kind": ""
         }
       ],
-      "last_success": "2026-12-06T00:14:29.669081+00:00",
+      "last_success": "2026-12-06T07:46:50.798861+00:00",
       "error": null
     },
     "Remotive": {
-      "last_attempt": "2026-12-06T00:14:29.669081+00:00",
+      "last_attempt": "2026-12-06T07:46:50.798861+00:00",
       "jobs": [
         {
           "title": "Freelance Copywriter",
@@ -152,7 +138,7 @@
           "kind": "full_time"
         }
       ],
-      "last_success": "2026-12-06T00:14:29.669081+00:00",
+      "last_success": "2026-12-06T07:46:50.798861+00:00",
       "error": null
     }
   },
@@ -239,20 +225,6 @@
       ],
       "posted": "2026-12-03T14:40:13+00:00",
       "salary": "101481\u2013140000 (units per listing)",
-      "kind": ""
-    },
-    {
-      "title": "Customer Success Engineer, Northeast",
-      "company": "Cribl",
-      "url": "https://remoteOK.com/remote-jobs/remote-customer-success-engineer-northeast-cribl-1138461",
-      "source": "Remote OK",
-      "location": "US Only",
-      "eligibility": "Check region",
-      "categories": [
-        "Virtual assistant"
-      ],
-      "posted": "2026-12-02T15:40:18+00:00",
-      "salary": "Not stated",
       "kind": ""
     },
     {
