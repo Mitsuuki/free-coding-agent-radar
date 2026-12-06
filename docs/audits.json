@@ -1,6 +1,6 @@
 {
-  "updated": "2026-12-06T07:46:47.556600+00:00",
-  "eligible": 200,
+  "updated": "2026-12-06T17:58:43.558721+00:00",
+  "eligible": 205,
   "audits": [
     {
       "repo": "CodebuffAI/freebuff",
@@ -776,7 +776,7 @@
     {
       "repo": "peter123023/awesome-free-llm-api",
       "url": "https://github.com/peter123023/awesome-free-llm-api",
-      "checked": "2026-11-22T11:33:07.482905+00:00",
+      "checked": "2026-12-06T17:58:43.558721+00:00",
       "status": "Review required",
       "notes": [
         "No exact dependency versions checked; lockfiles and transitive dependencies are not covered."
@@ -785,7 +785,7 @@
         "license": "MIT",
         "last_push": "2026-11-13T18:31:42Z",
         "archived": false,
-        "stars": 229,
+        "stars": 237,
         "root_files": 6,
         "security_policy_root": false,
         "dependency_manifests": [],
@@ -933,17 +933,17 @@
     {
       "repo": "pbakaus/impeccable",
       "url": "https://github.com/pbakaus/impeccable",
-      "checked": "2026-11-22T11:33:07.482905+00:00",
+      "checked": "2026-12-06T17:58:43.558721+00:00",
       "status": "Review required",
       "notes": [
         "Some dependency entries were outside the supported or bounded review."
       ],
       "checks": {
         "license": "Apache-2.0",
-        "last_push": "2026-11-22T11:25:15Z",
+        "last_push": "2026-12-06T12:32:18Z",
         "archived": false,
-        "stars": 114749,
-        "root_files": 57,
+        "stars": 122902,
+        "root_files": 58,
         "security_policy_root": false,
         "dependency_manifests": [
           "Cargo.lock",
@@ -993,17 +993,17 @@
     {
       "repo": "mnfst/awesome-free-llm-apis",
       "url": "https://github.com/mnfst/awesome-free-llm-apis",
-      "checked": "2026-11-22T11:33:07.482905+00:00",
+      "checked": "2026-12-06T17:58:43.558721+00:00",
       "status": "Review required",
       "notes": [
         "No exact dependency versions checked; lockfiles and transitive dependencies are not covered."
       ],
       "checks": {
         "license": "CC0-1.0",
-        "last_push": "2026-11-21T14:09:32Z",
+        "last_push": "2026-12-06T14:59:45Z",
         "archived": false,
-        "stars": 13949,
-        "root_files": 16,
+        "stars": 14788,
+        "root_files": 17,
         "security_policy_root": false,
         "dependency_manifests": [
           "package.json"
@@ -10887,6 +10887,253 @@
         "unresolved_entries": 1,
         "pins_checked": 2,
         "known_advisory_matches": 0
+      },
+      "errors": []
+    },
+    {
+      "repo": "datamodel-code-generator/datamodel-code-generator",
+      "url": "https://github.com/datamodel-code-generator/datamodel-code-generator",
+      "checked": "2026-12-06T17:58:43.558721+00:00",
+      "status": "Review required",
+      "notes": [
+        "No exact dependency versions checked; lockfiles and transitive dependencies are not covered."
+      ],
+      "checks": {
+        "license": "MIT",
+        "last_push": "2026-12-06T17:55:41Z",
+        "archived": false,
+        "stars": 4070,
+        "root_files": 29,
+        "security_policy_root": true,
+        "dependency_manifests": [
+          "pyproject.toml",
+          "uv.lock"
+        ],
+        "install_script_names": [],
+        "exact_pins_found": 0,
+        "unresolved_entries": 0,
+        "pins_checked": 0,
+        "known_advisory_matches": null
+      },
+      "errors": []
+    },
+    {
+      "repo": "boggspa/TaskWraith",
+      "url": "https://github.com/boggspa/TaskWraith",
+      "checked": "2026-12-06T17:58:43.558721+00:00",
+      "status": "Review required",
+      "notes": [
+        "npm install lifecycle hooks are declared; inspect before installation.",
+        "Some dependency entries were outside the supported or bounded review."
+      ],
+      "checks": {
+        "license": "Apache-2.0",
+        "last_push": "2026-12-06T17:53:07Z",
+        "archived": false,
+        "stars": 15,
+        "root_files": 39,
+        "security_policy_root": true,
+        "dependency_manifests": [
+          "package-lock.json",
+          "package.json"
+        ],
+        "install_script_names": [],
+        "npm_lifecycle_hooks": [
+          "postinstall"
+        ],
+        "exact_pins_found": 3,
+        "unresolved_entries": 56,
+        "pins_checked": 3,
+        "known_advisory_matches": 0
+      },
+      "errors": []
+    },
+    {
+      "repo": "wrong-nebula/forma",
+      "url": "https://github.com/wrong-nebula/forma",
+      "checked": "2026-12-06T17:58:43.558721+00:00",
+      "status": "Review required",
+      "notes": [
+        "No exact dependency versions checked; lockfiles and transitive dependencies are not covered."
+      ],
+      "checks": {
+        "license": "GPL-3.0",
+        "last_push": "2026-12-06T17:53:54Z",
+        "archived": false,
+        "stars": 10967,
+        "root_files": 29,
+        "security_policy_root": false,
+        "dependency_manifests": [
+          "Cargo.lock",
+          "Cargo.toml",
+          "package.json"
+        ],
+        "install_script_names": [],
+        "npm_lifecycle_hooks": [],
+        "exact_pins_found": 0,
+        "unresolved_entries": 0,
+        "pins_checked": 0,
+        "known_advisory_matches": null
+      },
+      "errors": []
+    },
+    {
+      "repo": "mrclrchtr/supi",
+      "url": "https://github.com/mrclrchtr/supi",
+      "checked": "2026-12-06T17:58:43.558721+00:00",
+      "status": "Review required",
+      "notes": [
+        "Some dependency entries were outside the supported or bounded review."
+      ],
+      "checks": {
+        "license": "MIT",
+        "last_push": "2026-12-06T17:58:16Z",
+        "archived": false,
+        "stars": 108,
+        "root_files": 34,
+        "security_policy_root": false,
+        "dependency_manifests": [
+          "package.json",
+          "pnpm-lock.yaml"
+        ],
+        "install_script_names": [],
+        "npm_lifecycle_hooks": [],
+        "exact_pins_found": 16,
+        "unresolved_entries": 2,
+        "pins_checked": 16,
+        "known_advisory_matches": 0
+      },
+      "errors": []
+    },
+    {
+      "repo": "zoolok17/agenttalk",
+      "url": "https://github.com/zoolok17/agenttalk",
+      "checked": "2026-12-06T17:58:43.558721+00:00",
+      "status": "Review required",
+      "notes": [
+        "No exact dependency versions checked; lockfiles and transitive dependencies are not covered."
+      ],
+      "checks": {
+        "license": "MIT",
+        "last_push": "2026-12-06T17:53:50Z",
+        "archived": false,
+        "stars": 12,
+        "root_files": 23,
+        "security_policy_root": true,
+        "dependency_manifests": [
+          "pyproject.toml"
+        ],
+        "install_script_names": [],
+        "exact_pins_found": 0,
+        "unresolved_entries": 0,
+        "pins_checked": 0,
+        "known_advisory_matches": null
+      },
+      "errors": []
+    },
+    {
+      "repo": "JustVugg/colibri",
+      "url": "https://github.com/JustVugg/colibri",
+      "checked": "2026-12-06T17:58:43.558721+00:00",
+      "status": "Review required",
+      "notes": [
+        "No exact dependency versions checked; lockfiles and transitive dependencies are not covered."
+      ],
+      "checks": {
+        "license": "Apache-2.0",
+        "last_push": "2026-12-06T17:52:51Z",
+        "archived": false,
+        "stars": 55066,
+        "root_files": 39,
+        "security_policy_root": false,
+        "dependency_manifests": [
+          "pyproject.toml"
+        ],
+        "install_script_names": [],
+        "exact_pins_found": 0,
+        "unresolved_entries": 0,
+        "pins_checked": 0,
+        "known_advisory_matches": null
+      },
+      "errors": []
+    },
+    {
+      "repo": "escoffier-labs/brigadestack",
+      "url": "https://github.com/escoffier-labs/brigadestack",
+      "checked": "2026-12-06T17:58:43.558721+00:00",
+      "status": "Review required",
+      "notes": [
+        "No exact dependency versions checked; lockfiles and transitive dependencies are not covered."
+      ],
+      "checks": {
+        "license": "MIT",
+        "last_push": "2026-12-06T17:55:25Z",
+        "archived": false,
+        "stars": 85,
+        "root_files": 45,
+        "security_policy_root": true,
+        "dependency_manifests": [
+          "pyproject.toml"
+        ],
+        "install_script_names": [],
+        "exact_pins_found": 0,
+        "unresolved_entries": 0,
+        "pins_checked": 0,
+        "known_advisory_matches": null
+      },
+      "errors": []
+    },
+    {
+      "repo": "talayash/agentrium",
+      "url": "https://github.com/talayash/agentrium",
+      "checked": "2026-12-06T17:58:43.558721+00:00",
+      "status": "Review required",
+      "notes": [
+        "No exact dependency versions checked; lockfiles and transitive dependencies are not covered.",
+        "Some dependency entries were outside the supported or bounded review."
+      ],
+      "checks": {
+        "license": "MIT",
+        "last_push": "2026-12-06T17:55:07Z",
+        "archived": false,
+        "stars": 52,
+        "root_files": 27,
+        "security_policy_root": false,
+        "dependency_manifests": [
+          "package-lock.json",
+          "package.json"
+        ],
+        "install_script_names": [],
+        "npm_lifecycle_hooks": [],
+        "exact_pins_found": 0,
+        "unresolved_entries": 39,
+        "pins_checked": 0,
+        "known_advisory_matches": null
+      },
+      "errors": []
+    },
+    {
+      "repo": "stefan-jansen/coding-agent-plugins",
+      "url": "https://github.com/stefan-jansen/coding-agent-plugins",
+      "checked": "2026-12-06T17:58:43.558721+00:00",
+      "status": "Review required",
+      "notes": [
+        "License needs manual review.",
+        "No exact dependency versions checked; lockfiles and transitive dependencies are not covered."
+      ],
+      "checks": {
+        "license": "Not detected",
+        "last_push": "2026-12-06T17:57:20Z",
+        "archived": false,
+        "stars": 9,
+        "root_files": 18,
+        "security_policy_root": false,
+        "dependency_manifests": [],
+        "install_script_names": [],
+        "exact_pins_found": 0,
+        "unresolved_entries": 0,
+        "pins_checked": 0,
+        "known_advisory_matches": null
       },
       "errors": []
     }

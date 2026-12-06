@@ -1,8 +1,8 @@
 {
-  "updated": "2026-12-06T07:46:50.798861+00:00",
+  "updated": "2026-12-06T17:58:46.735443+00:00",
   "feeds": {
     "Remote OK": {
-      "last_attempt": "2026-12-06T07:46:50.798861+00:00",
+      "last_attempt": "2026-12-06T17:58:46.735443+00:00",
       "jobs": [
         {
           "title": "Infrastructure Engineer",
@@ -61,11 +61,11 @@
           "kind": ""
         }
       ],
-      "last_success": "2026-12-06T07:46:50.798861+00:00",
+      "last_success": "2026-12-06T17:58:46.735443+00:00",
       "error": null
     },
     "Remotive": {
-      "last_attempt": "2026-12-06T07:46:50.798861+00:00",
+      "last_attempt": "2026-12-06T17:58:46.735443+00:00",
       "jobs": [
         {
           "title": "Freelance Copywriter",
@@ -122,23 +122,9 @@
           "posted": "2026-11-11T09:11:58",
           "salary": "$14 - $20/hour",
           "kind": "contract"
-        },
-        {
-          "title": "US Remote Patient Care Advocate (Customer Service)",
-          "company": "VXI Global Solutions",
-          "url": "https://remotive.com/remote-jobs/customer-service/us-remote-patient-care-advocate-customer-service-2091168",
-          "source": "Remotive",
-          "location": "USA",
-          "eligibility": "Check region",
-          "categories": [
-            "Virtual assistant"
-          ],
-          "posted": "2026-11-06T08:51:01",
-          "salary": "$25k - $35k",
-          "kind": "full_time"
         }
       ],
-      "last_success": "2026-12-06T07:46:50.798861+00:00",
+      "last_success": "2026-12-06T17:58:46.735443+00:00",
       "error": null
     }
   },
@@ -254,20 +240,6 @@
       "posted": "2026-11-11T09:11:58",
       "salary": "$14 - $20/hour",
       "kind": "contract"
-    },
-    {
-      "title": "US Remote Patient Care Advocate (Customer Service)",
-      "company": "VXI Global Solutions",
-      "url": "https://remotive.com/remote-jobs/customer-service/us-remote-patient-care-advocate-customer-service-2091168",
-      "source": "Remotive",
-      "location": "USA",
-      "eligibility": "Check region",
-      "categories": [
-        "Virtual assistant"
-      ],
-      "posted": "2026-11-06T08:51:01",
-      "salary": "$25k - $35k",
-      "kind": "full_time"
     }
   ]
 }
