@@ -1,6 +1,6 @@
 {
-  "updated": "2026-12-07T08:37:36.522727+00:00",
-  "eligible": 213,
+  "updated": "2026-12-07T22:59:53.851450+00:00",
+  "eligible": 205,
   "audits": [
     {
       "repo": "CodebuffAI/freebuff",
@@ -11643,6 +11643,351 @@
         "npm_lifecycle_hooks": [],
         "exact_pins_found": 0,
         "unresolved_entries": 1,
+        "pins_checked": 0,
+        "known_advisory_matches": null
+      },
+      "errors": []
+    },
+    {
+      "repo": "open-free-llm-api/lapwing",
+      "url": "https://github.com/open-free-llm-api/lapwing",
+      "checked": "2026-12-07T22:59:53.851450+00:00",
+      "status": "Review required",
+      "notes": [
+        "No exact dependency versions checked; lockfiles and transitive dependencies are not covered."
+      ],
+      "checks": {
+        "license": "MIT",
+        "last_push": "2026-12-07T19:14:31Z",
+        "archived": false,
+        "stars": 11,
+        "root_files": 23,
+        "security_policy_root": true,
+        "dependency_manifests": [
+          "go.mod",
+          "go.sum"
+        ],
+        "install_script_names": [],
+        "exact_pins_found": 0,
+        "unresolved_entries": 0,
+        "pins_checked": 0,
+        "known_advisory_matches": null
+      },
+      "errors": []
+    },
+    {
+      "repo": "shihabshahrier/freelm",
+      "url": "https://github.com/shihabshahrier/freelm",
+      "checked": "2026-12-07T22:59:53.851450+00:00",
+      "status": "Review required",
+      "notes": [
+        "No exact dependency versions checked; lockfiles and transitive dependencies are not covered."
+      ],
+      "checks": {
+        "license": "MIT",
+        "last_push": "2026-12-07T22:56:27Z",
+        "archived": false,
+        "stars": 28,
+        "root_files": 19,
+        "security_policy_root": true,
+        "dependency_manifests": [
+          "pyproject.toml"
+        ],
+        "install_script_names": [],
+        "exact_pins_found": 0,
+        "unresolved_entries": 0,
+        "pins_checked": 0,
+        "known_advisory_matches": null
+      },
+      "errors": []
+    },
+    {
+      "repo": "kunalgoesbyken/gostman",
+      "url": "https://github.com/kunalgoesbyken/gostman",
+      "checked": "2026-12-07T22:59:53.851450+00:00",
+      "status": "Review required",
+      "notes": [
+        "No exact dependency versions checked; lockfiles and transitive dependencies are not covered."
+      ],
+      "checks": {
+        "license": "MIT",
+        "last_push": "2026-12-07T22:55:56Z",
+        "archived": false,
+        "stars": 103,
+        "root_files": 57,
+        "security_policy_root": true,
+        "dependency_manifests": [
+          "go.mod",
+          "go.sum",
+          "package-lock.json",
+          "package.json"
+        ],
+        "install_script_names": [],
+        "npm_lifecycle_hooks": [],
+        "exact_pins_found": 0,
+        "unresolved_entries": 0,
+        "pins_checked": 0,
+        "known_advisory_matches": null
+      },
+      "errors": []
+    },
+    {
+      "repo": "keirioriawy1989/freelane",
+      "url": "https://github.com/keirioriawy1989/freelane",
+      "checked": "2026-12-07T22:59:53.851450+00:00",
+      "status": "Review required",
+      "notes": [
+        "No exact dependency versions checked; lockfiles and transitive dependencies are not covered."
+      ],
+      "checks": {
+        "license": "MIT",
+        "last_push": "2026-12-07T22:59:29Z",
+        "archived": false,
+        "stars": 67,
+        "root_files": 3,
+        "security_policy_root": false,
+        "dependency_manifests": [],
+        "install_script_names": [],
+        "exact_pins_found": 0,
+        "unresolved_entries": 0,
+        "pins_checked": 0,
+        "known_advisory_matches": null
+      },
+      "errors": []
+    },
+    {
+      "repo": "ermoluk/mcp-warden",
+      "url": "https://github.com/ermoluk/mcp-warden",
+      "checked": "2026-12-07T22:59:53.851450+00:00",
+      "status": "Review required",
+      "notes": [
+        "Review installer scripts before running them.",
+        "No exact dependency versions checked; lockfiles and transitive dependencies are not covered."
+      ],
+      "checks": {
+        "license": "Apache-2.0",
+        "last_push": "2026-12-07T22:55:39Z",
+        "archived": false,
+        "stars": 16,
+        "root_files": 25,
+        "security_policy_root": true,
+        "dependency_manifests": [
+          "Cargo.lock",
+          "Cargo.toml"
+        ],
+        "install_script_names": [
+          "install.ps1",
+          "install.sh"
+        ],
+        "exact_pins_found": 0,
+        "unresolved_entries": 0,
+        "pins_checked": 0,
+        "known_advisory_matches": null
+      },
+      "errors": []
+    },
+    {
+      "repo": "openinterpreter/openinterpreter",
+      "url": "https://github.com/openinterpreter/openinterpreter",
+      "checked": "2026-12-07T22:59:53.851450+00:00",
+      "status": "Review required",
+      "notes": [
+        "No exact dependency versions checked; lockfiles and transitive dependencies are not covered.",
+        "Some dependency entries were outside the supported or bounded review."
+      ],
+      "checks": {
+        "license": "Apache-2.0",
+        "last_push": "2026-12-07T22:54:32Z",
+        "archived": false,
+        "stars": 69040,
+        "root_files": 46,
+        "security_policy_root": true,
+        "dependency_manifests": [
+          "package.json",
+          "pnpm-lock.yaml"
+        ],
+        "install_script_names": [],
+        "npm_lifecycle_hooks": [],
+        "exact_pins_found": 0,
+        "unresolved_entries": 1,
+        "pins_checked": 0,
+        "known_advisory_matches": null
+      },
+      "errors": []
+    },
+    {
+      "repo": "dyoshikawa/rulesync",
+      "url": "https://github.com/dyoshikawa/rulesync",
+      "checked": "2026-12-07T22:59:53.851450+00:00",
+      "status": "Review required",
+      "notes": [
+        "Review installer scripts before running them.",
+        "npm install lifecycle hooks are declared; inspect before installation.",
+        "Some dependency entries were outside the supported or bounded review."
+      ],
+      "checks": {
+        "license": "MIT",
+        "last_push": "2026-12-07T22:56:53Z",
+        "archived": false,
+        "stars": 1696,
+        "root_files": 41,
+        "security_policy_root": true,
+        "dependency_manifests": [
+          "package.json",
+          "pnpm-lock.yaml"
+        ],
+        "install_script_names": [
+          "install.sh"
+        ],
+        "npm_lifecycle_hooks": [
+          "prepare"
+        ],
+        "exact_pins_found": 31,
+        "unresolved_entries": 7,
+        "pins_checked": 31,
+        "known_advisory_matches": 0
+      },
+      "errors": []
+    },
+    {
+      "repo": "phuryn/product-engineering",
+      "url": "https://github.com/phuryn/product-engineering",
+      "checked": "2026-12-07T22:59:53.851450+00:00",
+      "status": "Review required",
+      "notes": [
+        "No exact dependency versions checked; lockfiles and transitive dependencies are not covered."
+      ],
+      "checks": {
+        "license": "MIT",
+        "last_push": "2026-12-07T22:58:51Z",
+        "archived": false,
+        "stars": 982,
+        "root_files": 20,
+        "security_policy_root": false,
+        "dependency_manifests": [],
+        "install_script_names": [],
+        "exact_pins_found": 0,
+        "unresolved_entries": 0,
+        "pins_checked": 0,
+        "known_advisory_matches": null
+      },
+      "errors": []
+    },
+    {
+      "repo": "Kilo-Org/kilo-desktop",
+      "url": "https://github.com/Kilo-Org/kilo-desktop",
+      "checked": "2026-12-07T22:59:53.851450+00:00",
+      "status": "Review required",
+      "notes": [
+        "License needs manual review.",
+        "npm install lifecycle hooks are declared; inspect before installation.",
+        "Some dependency entries were outside the supported or bounded review."
+      ],
+      "checks": {
+        "license": "NOASSERTION",
+        "last_push": "2026-12-07T22:57:03Z",
+        "archived": false,
+        "stars": 23,
+        "root_files": 34,
+        "security_policy_root": true,
+        "dependency_manifests": [
+          "package.json",
+          "pnpm-lock.yaml"
+        ],
+        "install_script_names": [],
+        "npm_lifecycle_hooks": [
+          "postinstall",
+          "prepare"
+        ],
+        "exact_pins_found": 2,
+        "unresolved_entries": 20,
+        "pins_checked": 2,
+        "known_advisory_matches": 0
+      },
+      "errors": []
+    },
+    {
+      "repo": "openclaw/acpx",
+      "url": "https://github.com/openclaw/acpx",
+      "checked": "2026-12-07T22:59:53.851450+00:00",
+      "status": "Review required",
+      "notes": [
+        "npm install lifecycle hooks are declared; inspect before installation.",
+        "Some dependency entries were outside the supported or bounded review."
+      ],
+      "checks": {
+        "license": "MIT",
+        "last_push": "2026-12-07T22:58:35Z",
+        "archived": false,
+        "stars": 3513,
+        "root_files": 39,
+        "security_policy_root": true,
+        "dependency_manifests": [
+          "package.json",
+          "pnpm-lock.yaml"
+        ],
+        "install_script_names": [],
+        "npm_lifecycle_hooks": [
+          "prepare"
+        ],
+        "exact_pins_found": 2,
+        "unresolved_entries": 29,
+        "pins_checked": 2,
+        "known_advisory_matches": 0
+      },
+      "errors": []
+    },
+    {
+      "repo": "hope0719/token-fbi",
+      "url": "https://github.com/hope0719/token-fbi",
+      "checked": "2026-12-07T22:59:53.851450+00:00",
+      "status": "Review required",
+      "notes": [
+        "License needs manual review.",
+        "No exact dependency versions checked; lockfiles and transitive dependencies are not covered."
+      ],
+      "checks": {
+        "license": "Not detected",
+        "last_push": "2026-12-07T09:28:45Z",
+        "archived": false,
+        "stars": 139,
+        "root_files": 24,
+        "security_policy_root": false,
+        "dependency_manifests": [
+          "package.json"
+        ],
+        "install_script_names": [],
+        "npm_lifecycle_hooks": [],
+        "exact_pins_found": 0,
+        "unresolved_entries": 0,
+        "pins_checked": 0,
+        "known_advisory_matches": null
+      },
+      "errors": []
+    },
+    {
+      "repo": "gtapps/hermitd",
+      "url": "https://github.com/gtapps/hermitd",
+      "checked": "2026-12-07T22:59:53.851450+00:00",
+      "status": "Review required",
+      "notes": [
+        "No exact dependency versions checked; lockfiles and transitive dependencies are not covered.",
+        "Some dependency entries were outside the supported or bounded review."
+      ],
+      "checks": {
+        "license": "MIT",
+        "last_push": "2026-12-07T22:58:02Z",
+        "archived": false,
+        "stars": 88,
+        "root_files": 23,
+        "security_policy_root": false,
+        "dependency_manifests": [
+          "package.json"
+        ],
+        "install_script_names": [],
+        "npm_lifecycle_hooks": [],
+        "exact_pins_found": 0,
+        "unresolved_entries": 3,
         "pins_checked": 0,
         "known_advisory_matches": null
       },
