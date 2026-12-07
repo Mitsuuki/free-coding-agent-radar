@@ -1,9 +1,23 @@
 {
-  "updated": "2026-12-07T00:21:57.679226+00:00",
+  "updated": "2026-12-07T08:37:40.421286+00:00",
   "feeds": {
     "Remote OK": {
-      "last_attempt": "2026-12-07T00:21:57.679226+00:00",
+      "last_attempt": "2026-12-07T08:37:40.421286+00:00",
       "jobs": [
+        {
+          "title": "VP of Business Development and Admissions",
+          "company": "MeBe",
+          "url": "https://remoteOK.com/remote-jobs/remote-vp-of-business-development-and-admissions-mebe-1138656",
+          "source": "Remote OK",
+          "location": "Fresno",
+          "eligibility": "Check region",
+          "categories": [
+            "Virtual assistant"
+          ],
+          "posted": "2026-12-06T08:00:05+00:00",
+          "salary": "150000\u2013165000 (units per listing)",
+          "kind": ""
+        },
         {
           "title": "Infrastructure Engineer",
           "company": "Maximum Technologies, Inc.",
@@ -61,11 +75,11 @@
           "kind": ""
         }
       ],
-      "last_success": "2026-12-07T00:21:57.679226+00:00",
+      "last_success": "2026-12-07T08:37:40.421286+00:00",
       "error": null
     },
     "Remotive": {
-      "last_attempt": "2026-12-07T00:21:57.679226+00:00",
+      "last_attempt": "2026-12-07T08:37:40.421286+00:00",
       "jobs": [
         {
           "title": "Freelance Copywriter",
@@ -124,7 +138,7 @@
           "kind": "contract"
         }
       ],
-      "last_success": "2026-12-07T00:21:57.679226+00:00",
+      "last_success": "2026-12-07T08:37:40.421286+00:00",
       "error": null
     }
   },
@@ -183,6 +197,20 @@
       ],
       "posted": "2026-12-04T00:00:09+00:00",
       "salary": "217000\u2013220000 (units per listing)",
+      "kind": ""
+    },
+    {
+      "title": "VP of Business Development and Admissions",
+      "company": "MeBe",
+      "url": "https://remoteOK.com/remote-jobs/remote-vp-of-business-development-and-admissions-mebe-1138656",
+      "source": "Remote OK",
+      "location": "Fresno",
+      "eligibility": "Check region",
+      "categories": [
+        "Virtual assistant"
+      ],
+      "posted": "2026-12-06T08:00:05+00:00",
+      "salary": "150000\u2013165000 (units per listing)",
       "kind": ""
     },
     {
