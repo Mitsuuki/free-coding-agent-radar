@@ -1,6 +1,6 @@
 {
-  "updated": "2026-12-06T17:58:43.558721+00:00",
-  "eligible": 205,
+  "updated": "2026-12-07T00:21:55.522311+00:00",
+  "eligible": 211,
   "audits": [
     {
       "repo": "CodebuffAI/freebuff",
@@ -873,14 +873,14 @@
     {
       "repo": "kitepon/aiterm-mcp",
       "url": "https://github.com/kitepon/aiterm-mcp",
-      "checked": "2026-11-22T11:33:07.482905+00:00",
+      "checked": "2026-12-07T00:21:55.522311+00:00",
       "status": "Review required",
       "notes": [
         "Some dependency entries were outside the supported or bounded review."
       ],
       "checks": {
         "license": "MIT",
-        "last_push": "2026-11-22T11:27:57Z",
+        "last_push": "2026-12-06T02:20:23Z",
         "archived": false,
         "stars": 6,
         "root_files": 31,
@@ -892,7 +892,7 @@
         "install_script_names": [],
         "npm_lifecycle_hooks": [],
         "exact_pins_found": 3,
-        "unresolved_entries": 10,
+        "unresolved_entries": 11,
         "pins_checked": 3,
         "known_advisory_matches": 0
       },
@@ -1223,7 +1223,7 @@
     {
       "repo": "for-the-zero/Free-LLM-Collection",
       "url": "https://github.com/for-the-zero/Free-LLM-Collection",
-      "checked": "2026-11-22T11:51:20.394524+00:00",
+      "checked": "2026-12-07T00:21:55.522311+00:00",
       "status": "Review required",
       "notes": [
         "License needs manual review.",
@@ -1231,10 +1231,10 @@
       ],
       "checks": {
         "license": "Not detected",
-        "last_push": "2026-11-14T18:37:39Z",
+        "last_push": "2026-11-28T16:07:09Z",
         "archived": false,
-        "stars": 702,
-        "root_files": 6,
+        "stars": 750,
+        "root_files": 7,
         "security_policy_root": false,
         "dependency_manifests": [],
         "install_script_names": [],
@@ -1275,16 +1275,16 @@
     {
       "repo": "AIPMAndy/FreeToken",
       "url": "https://github.com/AIPMAndy/FreeToken",
-      "checked": "2026-11-22T11:51:20.394524+00:00",
+      "checked": "2026-12-07T00:21:55.522311+00:00",
       "status": "Review required",
       "notes": [
         "No exact dependency versions checked; lockfiles and transitive dependencies are not covered."
       ],
       "checks": {
         "license": "MIT",
-        "last_push": "2026-11-19T23:11:27Z",
+        "last_push": "2026-11-29T06:29:49Z",
         "archived": false,
-        "stars": 184,
+        "stars": 215,
         "root_files": 19,
         "security_policy_root": false,
         "dependency_manifests": [],
@@ -1299,7 +1299,7 @@
     {
       "repo": "0xzr/freellmpool",
       "url": "https://github.com/0xzr/freellmpool",
-      "checked": "2026-11-22T11:51:20.394524+00:00",
+      "checked": "2026-12-07T00:21:55.522311+00:00",
       "status": "Review required",
       "notes": [
         "No exact dependency versions checked; lockfiles and transitive dependencies are not covered."
@@ -1308,7 +1308,7 @@
         "license": "MIT",
         "last_push": "2026-11-20T19:04:38Z",
         "archived": false,
-        "stars": 154,
+        "stars": 162,
         "root_files": 29,
         "security_policy_root": true,
         "dependency_manifests": [
@@ -11129,6 +11129,231 @@
         "root_files": 18,
         "security_policy_root": false,
         "dependency_manifests": [],
+        "install_script_names": [],
+        "exact_pins_found": 0,
+        "unresolved_entries": 0,
+        "pins_checked": 0,
+        "known_advisory_matches": null
+      },
+      "errors": []
+    },
+    {
+      "repo": "fishfinger44/MatteDesk",
+      "url": "https://github.com/fishfinger44/MatteDesk",
+      "checked": "2026-12-07T00:21:55.522311+00:00",
+      "status": "Review required",
+      "notes": [
+        "No exact dependency versions checked; lockfiles and transitive dependencies are not covered.",
+        "Some dependency entries were outside the supported or bounded review."
+      ],
+      "checks": {
+        "license": "GPL-3.0",
+        "last_push": "2026-12-07T00:18:05Z",
+        "archived": false,
+        "stars": 53,
+        "root_files": 29,
+        "security_policy_root": false,
+        "dependency_manifests": [
+          "pyproject.toml",
+          "requirements.txt"
+        ],
+        "install_script_names": [],
+        "exact_pins_found": 0,
+        "unresolved_entries": 12,
+        "pins_checked": 0,
+        "known_advisory_matches": null
+      },
+      "errors": []
+    },
+    {
+      "repo": "gosuda/dalgona",
+      "url": "https://github.com/gosuda/dalgona",
+      "checked": "2026-12-07T00:21:55.522311+00:00",
+      "status": "Review required",
+      "notes": [
+        "License needs manual review.",
+        "No exact dependency versions checked; lockfiles and transitive dependencies are not covered."
+      ],
+      "checks": {
+        "license": "NOASSERTION",
+        "last_push": "2026-12-07T00:16:46Z",
+        "archived": false,
+        "stars": 32,
+        "root_files": 23,
+        "security_policy_root": false,
+        "dependency_manifests": [
+          "go.mod",
+          "go.sum"
+        ],
+        "install_script_names": [],
+        "exact_pins_found": 0,
+        "unresolved_entries": 0,
+        "pins_checked": 0,
+        "known_advisory_matches": null
+      },
+      "errors": []
+    },
+    {
+      "repo": "rohitg00/agentmemory",
+      "url": "https://github.com/rohitg00/agentmemory",
+      "checked": "2026-12-07T00:21:55.522311+00:00",
+      "status": "Review required",
+      "notes": [
+        "Some dependency entries were outside the supported or bounded review."
+      ],
+      "checks": {
+        "license": "Apache-2.0",
+        "last_push": "2026-12-07T00:21:47Z",
+        "archived": false,
+        "stars": 30794,
+        "root_files": 42,
+        "security_policy_root": true,
+        "dependency_manifests": [
+          "package.json"
+        ],
+        "install_script_names": [],
+        "npm_lifecycle_hooks": [],
+        "exact_pins_found": 4,
+        "unresolved_entries": 18,
+        "pins_checked": 4,
+        "known_advisory_matches": 0
+      },
+      "errors": []
+    },
+    {
+      "repo": "Parcha-ai/agentrun",
+      "url": "https://github.com/Parcha-ai/agentrun",
+      "checked": "2026-12-07T00:21:55.522311+00:00",
+      "status": "Review required",
+      "notes": [
+        "Some dependency entries were outside the supported or bounded review."
+      ],
+      "checks": {
+        "license": "Apache-2.0",
+        "last_push": "2026-12-07T00:19:51Z",
+        "archived": false,
+        "stars": 1372,
+        "root_files": 34,
+        "security_policy_root": true,
+        "dependency_manifests": [
+          "package.json",
+          "pnpm-lock.yaml"
+        ],
+        "install_script_names": [],
+        "npm_lifecycle_hooks": [],
+        "exact_pins_found": 10,
+        "unresolved_entries": 3,
+        "pins_checked": 10,
+        "known_advisory_matches": 0
+      },
+      "errors": []
+    },
+    {
+      "repo": "gotempsh/temps",
+      "url": "https://github.com/gotempsh/temps",
+      "checked": "2026-12-07T00:21:55.522311+00:00",
+      "status": "Review required",
+      "notes": [
+        "No exact dependency versions checked; lockfiles and transitive dependencies are not covered."
+      ],
+      "checks": {
+        "license": "Apache-2.0",
+        "last_push": "2026-12-07T00:19:52Z",
+        "archived": false,
+        "stars": 972,
+        "root_files": 56,
+        "security_policy_root": true,
+        "dependency_manifests": [
+          "Cargo.lock",
+          "Cargo.toml"
+        ],
+        "install_script_names": [],
+        "exact_pins_found": 0,
+        "unresolved_entries": 0,
+        "pins_checked": 0,
+        "known_advisory_matches": null
+      },
+      "errors": []
+    },
+    {
+      "repo": "aic0d3r/local-ai-harness",
+      "url": "https://github.com/aic0d3r/local-ai-harness",
+      "checked": "2026-12-07T00:21:55.522311+00:00",
+      "status": "Review required",
+      "notes": [
+        "Review installer scripts before running them.",
+        "No exact dependency versions checked; lockfiles and transitive dependencies are not covered."
+      ],
+      "checks": {
+        "license": "MIT",
+        "last_push": "2026-12-07T00:20:56Z",
+        "archived": false,
+        "stars": 40,
+        "root_files": 21,
+        "security_policy_root": true,
+        "dependency_manifests": [],
+        "install_script_names": [
+          "setup.ps1",
+          "setup.sh"
+        ],
+        "exact_pins_found": 0,
+        "unresolved_entries": 0,
+        "pins_checked": 0,
+        "known_advisory_matches": null
+      },
+      "errors": []
+    },
+    {
+      "repo": "riverai-org/river-pilot",
+      "url": "https://github.com/riverai-org/river-pilot",
+      "checked": "2026-12-07T00:21:55.522311+00:00",
+      "status": "Review required",
+      "notes": [
+        "Review installer scripts before running them.",
+        "No exact dependency versions checked; lockfiles and transitive dependencies are not covered."
+      ],
+      "checks": {
+        "license": "Apache-2.0",
+        "last_push": "2026-12-07T00:14:59Z",
+        "archived": false,
+        "stars": 22,
+        "root_files": 29,
+        "security_policy_root": true,
+        "dependency_manifests": [
+          "Cargo.lock",
+          "Cargo.toml"
+        ],
+        "install_script_names": [
+          "install.ps1",
+          "install.sh"
+        ],
+        "exact_pins_found": 0,
+        "unresolved_entries": 0,
+        "pins_checked": 0,
+        "known_advisory_matches": null
+      },
+      "errors": []
+    },
+    {
+      "repo": "teng-lin/patina-iptv",
+      "url": "https://github.com/teng-lin/patina-iptv",
+      "checked": "2026-12-07T00:21:55.522311+00:00",
+      "status": "Review required",
+      "notes": [
+        "No exact dependency versions checked; lockfiles and transitive dependencies are not covered."
+      ],
+      "checks": {
+        "license": "AGPL-3.0",
+        "last_push": "2026-12-07T00:18:48Z",
+        "archived": false,
+        "stars": 10,
+        "root_files": 24,
+        "security_policy_root": true,
+        "dependency_manifests": [
+          "Cargo.lock",
+          "Cargo.toml",
+          "pyproject.toml"
+        ],
         "install_script_names": [],
         "exact_pins_found": 0,
         "unresolved_entries": 0,
