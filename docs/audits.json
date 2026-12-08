@@ -1,6 +1,6 @@
 {
-  "updated": "2026-12-07T22:59:53.851450+00:00",
-  "eligible": 205,
+  "updated": "2026-12-08T11:00:04.271185+00:00",
+  "eligible": 208,
   "audits": [
     {
       "repo": "CodebuffAI/freebuff",
@@ -1048,7 +1048,7 @@
     {
       "repo": "yonatangross/orchestkit",
       "url": "https://github.com/yonatangross/orchestkit",
-      "checked": "2026-11-22T11:51:20.394524+00:00",
+      "checked": "2026-12-08T11:00:04.271185+00:00",
       "status": "Review required",
       "notes": [
         "npm install lifecycle hooks are declared; inspect before installation.",
@@ -1056,9 +1056,9 @@
       ],
       "checks": {
         "license": "MIT",
-        "last_push": "2026-11-22T11:44:28Z",
+        "last_push": "2026-12-08T10:04:42Z",
         "archived": false,
-        "stars": 305,
+        "stars": 318,
         "root_files": 64,
         "security_policy_root": true,
         "dependency_manifests": [
@@ -11988,6 +11988,324 @@
         "npm_lifecycle_hooks": [],
         "exact_pins_found": 0,
         "unresolved_entries": 3,
+        "pins_checked": 0,
+        "known_advisory_matches": null
+      },
+      "errors": []
+    },
+    {
+      "repo": "tadshino/free-model-rotation-skill-for-ai-agents",
+      "url": "https://github.com/tadshino/free-model-rotation-skill-for-ai-agents",
+      "checked": "2026-12-08T11:00:04.271185+00:00",
+      "status": "Review required",
+      "notes": [
+        "No exact dependency versions checked; lockfiles and transitive dependencies are not covered."
+      ],
+      "checks": {
+        "license": "MIT",
+        "last_push": "2026-12-06T09:36:50Z",
+        "archived": false,
+        "stars": 11,
+        "root_files": 6,
+        "security_policy_root": false,
+        "dependency_manifests": [],
+        "install_script_names": [],
+        "exact_pins_found": 0,
+        "unresolved_entries": 0,
+        "pins_checked": 0,
+        "known_advisory_matches": null
+      },
+      "errors": []
+    },
+    {
+      "repo": "PyModel/antigravity-mcp",
+      "url": "https://github.com/PyModel/antigravity-mcp",
+      "checked": "2026-12-08T11:00:04.271185+00:00",
+      "status": "Review required",
+      "notes": [
+        "npm install lifecycle hooks are declared; inspect before installation.",
+        "No exact dependency versions checked; lockfiles and transitive dependencies are not covered.",
+        "Some dependency entries were outside the supported or bounded review."
+      ],
+      "checks": {
+        "license": "MIT",
+        "last_push": "2026-12-08T10:59:28Z",
+        "archived": false,
+        "stars": 44,
+        "root_files": 30,
+        "security_policy_root": true,
+        "dependency_manifests": [
+          "package-lock.json",
+          "package.json"
+        ],
+        "install_script_names": [],
+        "npm_lifecycle_hooks": [
+          "prepare"
+        ],
+        "exact_pins_found": 0,
+        "unresolved_entries": 12,
+        "pins_checked": 0,
+        "known_advisory_matches": null
+      },
+      "errors": []
+    },
+    {
+      "repo": "kanap-hq/KANAP",
+      "url": "https://github.com/kanap-hq/KANAP",
+      "checked": "2026-12-08T11:00:04.271185+00:00",
+      "status": "Review required",
+      "notes": [
+        "No exact dependency versions checked; lockfiles and transitive dependencies are not covered."
+      ],
+      "checks": {
+        "license": "AGPL-3.0",
+        "last_push": "2026-12-08T10:52:51Z",
+        "archived": false,
+        "stars": 8,
+        "root_files": 19,
+        "security_policy_root": true,
+        "dependency_manifests": [],
+        "install_script_names": [],
+        "exact_pins_found": 0,
+        "unresolved_entries": 0,
+        "pins_checked": 0,
+        "known_advisory_matches": null
+      },
+      "errors": []
+    },
+    {
+      "repo": "spree/spree",
+      "url": "https://github.com/spree/spree",
+      "checked": "2026-12-08T11:00:04.271185+00:00",
+      "status": "Review required",
+      "notes": [
+        "npm install lifecycle hooks are declared; inspect before installation.",
+        "No exact dependency versions checked; lockfiles and transitive dependencies are not covered.",
+        "Some dependency entries were outside the supported or bounded review."
+      ],
+      "checks": {
+        "license": "BSD-3-Clause",
+        "last_push": "2026-12-08T10:58:24Z",
+        "archived": false,
+        "stars": 15879,
+        "root_files": 31,
+        "security_policy_root": false,
+        "dependency_manifests": [
+          "package.json",
+          "pnpm-lock.yaml"
+        ],
+        "install_script_names": [],
+        "npm_lifecycle_hooks": [
+          "postinstall",
+          "preinstall"
+        ],
+        "exact_pins_found": 0,
+        "unresolved_entries": 8,
+        "pins_checked": 0,
+        "known_advisory_matches": null
+      },
+      "errors": []
+    },
+    {
+      "repo": "gymcoach-app/gymcoach",
+      "url": "https://github.com/gymcoach-app/gymcoach",
+      "checked": "2026-12-08T11:00:04.271185+00:00",
+      "status": "Review required",
+      "notes": [
+        "npm install lifecycle hooks are declared; inspect before installation.",
+        "Published advisories match one or more checked dependency versions; review upgrades before use.",
+        "Some dependency entries were outside the supported or bounded review."
+      ],
+      "checks": {
+        "license": "MIT",
+        "last_push": "2026-12-08T10:57:13Z",
+        "archived": false,
+        "stars": 207,
+        "root_files": 48,
+        "security_policy_root": true,
+        "dependency_manifests": [
+          "package-lock.json",
+          "package.json"
+        ],
+        "install_script_names": [],
+        "npm_lifecycle_hooks": [
+          "postinstall"
+        ],
+        "exact_pins_found": 3,
+        "unresolved_entries": 59,
+        "pins_checked": 3,
+        "known_advisory_matches": 2
+      },
+      "errors": []
+    },
+    {
+      "repo": "midagedev/bloomery",
+      "url": "https://github.com/midagedev/bloomery",
+      "checked": "2026-12-08T11:00:04.271185+00:00",
+      "status": "Review required",
+      "notes": [
+        "No exact dependency versions checked; lockfiles and transitive dependencies are not covered."
+      ],
+      "checks": {
+        "license": "MIT",
+        "last_push": "2026-12-08T10:56:34Z",
+        "archived": false,
+        "stars": 83,
+        "root_files": 26,
+        "security_policy_root": false,
+        "dependency_manifests": [
+          "Cargo.lock",
+          "Cargo.toml"
+        ],
+        "install_script_names": [],
+        "exact_pins_found": 0,
+        "unresolved_entries": 0,
+        "pins_checked": 0,
+        "known_advisory_matches": null
+      },
+      "errors": []
+    },
+    {
+      "repo": "anthony-chaudhary/fak",
+      "url": "https://github.com/anthony-chaudhary/fak",
+      "checked": "2026-12-08T11:00:04.271185+00:00",
+      "status": "Review required",
+      "notes": [
+        "Review installer scripts before running them.",
+        "No exact dependency versions checked; lockfiles and transitive dependencies are not covered."
+      ],
+      "checks": {
+        "license": "Apache-2.0",
+        "last_push": "2026-12-08T10:46:20Z",
+        "archived": false,
+        "stars": 51,
+        "root_files": 93,
+        "security_policy_root": true,
+        "dependency_manifests": [
+          "go.mod",
+          "go.sum"
+        ],
+        "install_script_names": [
+          "INSTALL.md",
+          "install.sh"
+        ],
+        "exact_pins_found": 0,
+        "unresolved_entries": 0,
+        "pins_checked": 0,
+        "known_advisory_matches": null
+      },
+      "errors": []
+    },
+    {
+      "repo": "intel/dokimi",
+      "url": "https://github.com/intel/dokimi",
+      "checked": "2026-12-08T11:00:04.271185+00:00",
+      "status": "Review required",
+      "notes": [
+        "No exact dependency versions checked; lockfiles and transitive dependencies are not covered."
+      ],
+      "checks": {
+        "license": "Apache-2.0",
+        "last_push": "2026-12-08T08:09:00Z",
+        "archived": false,
+        "stars": 49,
+        "root_files": 18,
+        "security_policy_root": true,
+        "dependency_manifests": [],
+        "install_script_names": [],
+        "exact_pins_found": 0,
+        "unresolved_entries": 0,
+        "pins_checked": 0,
+        "known_advisory_matches": null
+      },
+      "errors": []
+    },
+    {
+      "repo": "neomjs/neo-agent-skills",
+      "url": "https://github.com/neomjs/neo-agent-skills",
+      "checked": "2026-12-08T11:00:04.271185+00:00",
+      "status": "Review required",
+      "notes": [
+        "No exact dependency versions checked; lockfiles and transitive dependencies are not covered.",
+        "Some dependency entries were outside the supported or bounded review."
+      ],
+      "checks": {
+        "license": "MIT",
+        "last_push": "2026-12-07T22:56:10Z",
+        "archived": false,
+        "stars": 12,
+        "root_files": 12,
+        "security_policy_root": false,
+        "dependency_manifests": [
+          "package-lock.json",
+          "package.json"
+        ],
+        "install_script_names": [],
+        "npm_lifecycle_hooks": [],
+        "exact_pins_found": 0,
+        "unresolved_entries": 2,
+        "pins_checked": 0,
+        "known_advisory_matches": null
+      },
+      "errors": []
+    },
+    {
+      "repo": "taskdeskdev/taskdesk",
+      "url": "https://github.com/taskdeskdev/taskdesk",
+      "checked": "2026-12-08T11:00:04.271185+00:00",
+      "status": "Review required",
+      "notes": [
+        "Review installer scripts before running them.",
+        "npm install lifecycle hooks are declared; inspect before installation.",
+        "Some dependency entries were outside the supported or bounded review."
+      ],
+      "checks": {
+        "license": "MIT",
+        "last_push": "2026-12-08T10:50:30Z",
+        "archived": false,
+        "stars": 11,
+        "root_files": 37,
+        "security_policy_root": true,
+        "dependency_manifests": [
+          "package.json",
+          "pnpm-lock.yaml"
+        ],
+        "install_script_names": [
+          "SETUP.md"
+        ],
+        "npm_lifecycle_hooks": [
+          "postinstall",
+          "prepare"
+        ],
+        "exact_pins_found": 12,
+        "unresolved_entries": 24,
+        "pins_checked": 12,
+        "known_advisory_matches": 0
+      },
+      "errors": []
+    },
+    {
+      "repo": "selim163/reel-lens-mcp",
+      "url": "https://github.com/selim163/reel-lens-mcp",
+      "checked": "2026-12-08T11:00:04.271185+00:00",
+      "status": "Review required",
+      "notes": [
+        "No exact dependency versions checked; lockfiles and transitive dependencies are not covered."
+      ],
+      "checks": {
+        "license": "MIT",
+        "last_push": "2026-12-08T10:59:23Z",
+        "archived": false,
+        "stars": 6,
+        "root_files": 38,
+        "security_policy_root": true,
+        "dependency_manifests": [
+          "pyproject.toml",
+          "uv.lock"
+        ],
+        "install_script_names": [],
+        "exact_pins_found": 0,
+        "unresolved_entries": 0,
         "pins_checked": 0,
         "known_advisory_matches": null
       },

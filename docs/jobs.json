@@ -1,8 +1,8 @@
 {
-  "updated": "2026-12-07T22:59:58.293595+00:00",
+  "updated": "2026-12-08T11:00:09.339525+00:00",
   "feeds": {
     "Remote OK": {
-      "last_attempt": "2026-12-07T22:59:58.293595+00:00",
+      "last_attempt": "2026-12-08T11:00:09.339525+00:00",
       "jobs": [
         {
           "title": "Software Engineer",
@@ -31,55 +31,13 @@
           "posted": "2026-12-06T08:00:05+00:00",
           "salary": "150000\u2013165000 (units per listing)",
           "kind": ""
-        },
-        {
-          "title": "Infrastructure Engineer",
-          "company": "Maximum Technologies, Inc.",
-          "url": "https://remoteOK.com/remote-jobs/remote-infrastructure-engineer-maximum-technologies-inc-1138532",
-          "source": "Remote OK",
-          "location": "Toronto",
-          "eligibility": "Check region",
-          "categories": [
-            "Virtual assistant"
-          ],
-          "posted": "2026-12-04T00:00:30+00:00",
-          "salary": "Not stated",
-          "kind": ""
-        },
-        {
-          "title": "Technical Consultant Business Central Mid Market",
-          "company": "Ramp",
-          "url": "https://remoteOK.com/remote-jobs/remote-technical-consultant-business-central-mid-market-ramp-1138530",
-          "source": "Remote OK",
-          "location": "Not stated",
-          "eligibility": "Location unclear",
-          "categories": [
-            "Virtual assistant"
-          ],
-          "posted": "2026-12-04T00:00:16+00:00",
-          "salary": "151000\u2013231000 (units per listing)",
-          "kind": ""
-        },
-        {
-          "title": "Technical Consultant S 4HANA Enterprise",
-          "company": "Ramp",
-          "url": "https://remoteOK.com/remote-jobs/remote-technical-consultant-s-4hana-enterprise-ramp-1138529",
-          "source": "Remote OK",
-          "location": "Not stated",
-          "eligibility": "Location unclear",
-          "categories": [
-            "Virtual assistant"
-          ],
-          "posted": "2026-12-04T00:00:09+00:00",
-          "salary": "217000\u2013220000 (units per listing)",
-          "kind": ""
         }
       ],
-      "last_success": "2026-12-07T22:59:58.293595+00:00",
+      "last_success": "2026-12-08T11:00:09.339525+00:00",
       "error": null
     },
     "Remotive": {
-      "last_attempt": "2026-12-07T22:59:58.293595+00:00",
+      "last_attempt": "2026-12-08T11:00:09.339525+00:00",
       "jobs": [
         {
           "title": "US Remote Patient Care Advocate (Customer Service)",
@@ -152,7 +110,7 @@
           "kind": "contract"
         }
       ],
-      "last_success": "2026-12-07T22:59:58.293595+00:00",
+      "last_success": "2026-12-08T11:00:09.339525+00:00",
       "error": null
     }
   },
@@ -184,34 +142,6 @@
       "posted": "2026-11-11T20:17:48",
       "salary": "$35,3k- $52k",
       "kind": "full_time"
-    },
-    {
-      "title": "Technical Consultant Business Central Mid Market",
-      "company": "Ramp",
-      "url": "https://remoteOK.com/remote-jobs/remote-technical-consultant-business-central-mid-market-ramp-1138530",
-      "source": "Remote OK",
-      "location": "Not stated",
-      "eligibility": "Location unclear",
-      "categories": [
-        "Virtual assistant"
-      ],
-      "posted": "2026-12-04T00:00:16+00:00",
-      "salary": "151000\u2013231000 (units per listing)",
-      "kind": ""
-    },
-    {
-      "title": "Technical Consultant S 4HANA Enterprise",
-      "company": "Ramp",
-      "url": "https://remoteOK.com/remote-jobs/remote-technical-consultant-s-4hana-enterprise-ramp-1138529",
-      "source": "Remote OK",
-      "location": "Not stated",
-      "eligibility": "Location unclear",
-      "categories": [
-        "Virtual assistant"
-      ],
-      "posted": "2026-12-04T00:00:09+00:00",
-      "salary": "217000\u2013220000 (units per listing)",
-      "kind": ""
     },
     {
       "title": "Software Engineer",
@@ -254,20 +184,6 @@
       "posted": "2026-12-05T15:00:35",
       "salary": "$25k - $35k",
       "kind": "full_time"
-    },
-    {
-      "title": "Infrastructure Engineer",
-      "company": "Maximum Technologies, Inc.",
-      "url": "https://remoteOK.com/remote-jobs/remote-infrastructure-engineer-maximum-technologies-inc-1138532",
-      "source": "Remote OK",
-      "location": "Toronto",
-      "eligibility": "Check region",
-      "categories": [
-        "Virtual assistant"
-      ],
-      "posted": "2026-12-04T00:00:30+00:00",
-      "salary": "Not stated",
-      "kind": ""
     },
     {
       "title": "WordPress Theme & Plugin Developer",
