@@ -1,5 +1,5 @@
 {
-  "updated": "2026-12-08T11:00:04.271185+00:00",
+  "updated": "2026-12-08T23:37:22.613815+00:00",
   "eligible": 208,
   "audits": [
     {
@@ -1417,15 +1417,15 @@
     {
       "repo": "OrchestratorInc/agent-orchestrator",
       "url": "https://github.com/OrchestratorInc/agent-orchestrator",
-      "checked": "2026-11-22T19:49:02.856006+00:00",
+      "checked": "2026-12-08T23:37:22.613815+00:00",
       "status": "Limited checks completed",
       "notes": [],
       "checks": {
         "license": "Apache-2.0",
-        "last_push": "2026-11-22T19:48:19Z",
+        "last_push": "2026-12-08T23:35:37Z",
         "archived": false,
-        "stars": 15019,
-        "root_files": 33,
+        "stars": 15607,
+        "root_files": 35,
         "security_policy_root": false,
         "dependency_manifests": [
           "package-lock.json",
@@ -1527,7 +1527,7 @@
     {
       "repo": "CYBIRD-D/FREE-LLM-API-Provider",
       "url": "https://github.com/CYBIRD-D/FREE-LLM-API-Provider",
-      "checked": "2026-11-22T19:49:02.856006+00:00",
+      "checked": "2026-12-08T23:37:22.613815+00:00",
       "status": "Review required",
       "notes": [
         "License needs manual review.",
@@ -1535,9 +1535,9 @@
       ],
       "checks": {
         "license": "Not detected",
-        "last_push": "2026-11-17T22:52:39Z",
+        "last_push": "2026-12-07T03:16:17Z",
         "archived": false,
-        "stars": 126,
+        "stars": 128,
         "root_files": 6,
         "security_policy_root": false,
         "dependency_manifests": [],
@@ -12302,6 +12302,283 @@
         "dependency_manifests": [
           "pyproject.toml",
           "uv.lock"
+        ],
+        "install_script_names": [],
+        "exact_pins_found": 0,
+        "unresolved_entries": 0,
+        "pins_checked": 0,
+        "known_advisory_matches": null
+      },
+      "errors": []
+    },
+    {
+      "repo": "michaelrubloff/splat-walkthrough",
+      "url": "https://github.com/michaelrubloff/splat-walkthrough",
+      "checked": "2026-12-08T23:37:22.613815+00:00",
+      "status": "Review required",
+      "notes": [
+        "No exact dependency versions checked; lockfiles and transitive dependencies are not covered.",
+        "Some dependency entries were outside the supported or bounded review."
+      ],
+      "checks": {
+        "license": "Apache-2.0",
+        "last_push": "2026-12-08T23:36:05Z",
+        "archived": false,
+        "stars": 124,
+        "root_files": 27,
+        "security_policy_root": false,
+        "dependency_manifests": [
+          "requirements.txt"
+        ],
+        "install_script_names": [],
+        "exact_pins_found": 0,
+        "unresolved_entries": 4,
+        "pins_checked": 0,
+        "known_advisory_matches": null
+      },
+      "errors": []
+    },
+    {
+      "repo": "yeisonrestrepo/code-conductor",
+      "url": "https://github.com/yeisonrestrepo/code-conductor",
+      "checked": "2026-12-08T23:37:22.613815+00:00",
+      "status": "Review required",
+      "notes": [
+        "No exact dependency versions checked; lockfiles and transitive dependencies are not covered.",
+        "Some dependency entries were outside the supported or bounded review."
+      ],
+      "checks": {
+        "license": "MIT",
+        "last_push": "2026-12-08T23:36:32Z",
+        "archived": false,
+        "stars": 22,
+        "root_files": 28,
+        "security_policy_root": true,
+        "dependency_manifests": [
+          "package-lock.json",
+          "package.json"
+        ],
+        "install_script_names": [],
+        "npm_lifecycle_hooks": [],
+        "exact_pins_found": 0,
+        "unresolved_entries": 2,
+        "pins_checked": 0,
+        "known_advisory_matches": null
+      },
+      "errors": []
+    },
+    {
+      "repo": "Speicherstadt/abgeholt",
+      "url": "https://github.com/Speicherstadt/abgeholt",
+      "checked": "2026-12-08T23:37:22.613815+00:00",
+      "status": "Review required",
+      "notes": [
+        "Some dependency entries were outside the supported or bounded review."
+      ],
+      "checks": {
+        "license": "AGPL-3.0",
+        "last_push": "2026-12-08T23:34:34Z",
+        "archived": false,
+        "stars": 16,
+        "root_files": 38,
+        "security_policy_root": true,
+        "dependency_manifests": [
+          "package.json"
+        ],
+        "install_script_names": [],
+        "npm_lifecycle_hooks": [],
+        "exact_pins_found": 6,
+        "unresolved_entries": 21,
+        "pins_checked": 6,
+        "known_advisory_matches": 0
+      },
+      "errors": []
+    },
+    {
+      "repo": "GoogleCloudPlatform/knowledge-compiler",
+      "url": "https://github.com/GoogleCloudPlatform/knowledge-compiler",
+      "checked": "2026-12-08T23:37:22.613815+00:00",
+      "status": "Review required",
+      "notes": [
+        "No exact dependency versions checked; lockfiles and transitive dependencies are not covered."
+      ],
+      "checks": {
+        "license": "Apache-2.0",
+        "last_push": "2026-12-08T23:32:06Z",
+        "archived": false,
+        "stars": 230,
+        "root_files": 21,
+        "security_policy_root": true,
+        "dependency_manifests": [
+          "pyproject.toml"
+        ],
+        "install_script_names": [],
+        "exact_pins_found": 0,
+        "unresolved_entries": 0,
+        "pins_checked": 0,
+        "known_advisory_matches": null
+      },
+      "errors": []
+    },
+    {
+      "repo": "mintdotgg/mint-threejs-skills",
+      "url": "https://github.com/mintdotgg/mint-threejs-skills",
+      "checked": "2026-12-08T23:37:22.613815+00:00",
+      "status": "Review required",
+      "notes": [
+        "No exact dependency versions checked; lockfiles and transitive dependencies are not covered."
+      ],
+      "checks": {
+        "license": "MIT",
+        "last_push": "2026-12-08T23:31:31Z",
+        "archived": false,
+        "stars": 128,
+        "root_files": 4,
+        "security_policy_root": false,
+        "dependency_manifests": [],
+        "install_script_names": [],
+        "exact_pins_found": 0,
+        "unresolved_entries": 0,
+        "pins_checked": 0,
+        "known_advisory_matches": null
+      },
+      "errors": []
+    },
+    {
+      "repo": "openfabriq/openfabriq",
+      "url": "https://github.com/openfabriq/openfabriq",
+      "checked": "2026-12-08T23:37:22.613815+00:00",
+      "status": "Review required",
+      "notes": [
+        "Some dependency entries were outside the supported or bounded review."
+      ],
+      "checks": {
+        "license": "Apache-2.0",
+        "last_push": "2026-12-08T23:34:08Z",
+        "archived": false,
+        "stars": 55,
+        "root_files": 30,
+        "security_policy_root": true,
+        "dependency_manifests": [
+          "package.json",
+          "pnpm-lock.yaml"
+        ],
+        "install_script_names": [],
+        "npm_lifecycle_hooks": [],
+        "exact_pins_found": 8,
+        "unresolved_entries": 1,
+        "pins_checked": 8,
+        "known_advisory_matches": 0
+      },
+      "errors": []
+    },
+    {
+      "repo": "digitaldrywood/detent",
+      "url": "https://github.com/digitaldrywood/detent",
+      "checked": "2026-12-08T23:37:22.613815+00:00",
+      "status": "Review required",
+      "notes": [
+        "License needs manual review.",
+        "Review installer scripts before running them.",
+        "Some dependency entries were outside the supported or bounded review."
+      ],
+      "checks": {
+        "license": "NOASSERTION",
+        "last_push": "2026-12-08T23:29:59Z",
+        "archived": false,
+        "stars": 20,
+        "root_files": 44,
+        "security_policy_root": false,
+        "dependency_manifests": [
+          "go.mod",
+          "go.sum",
+          "package-lock.json",
+          "package.json"
+        ],
+        "install_script_names": [
+          "install.ps1",
+          "install.sh"
+        ],
+        "npm_lifecycle_hooks": [],
+        "exact_pins_found": 3,
+        "unresolved_entries": 2,
+        "pins_checked": 3,
+        "known_advisory_matches": 0
+      },
+      "errors": []
+    },
+    {
+      "repo": "stackhawk/agent-skills",
+      "url": "https://github.com/stackhawk/agent-skills",
+      "checked": "2026-12-08T23:37:22.613815+00:00",
+      "status": "Review required",
+      "notes": [
+        "No exact dependency versions checked; lockfiles and transitive dependencies are not covered."
+      ],
+      "checks": {
+        "license": "MIT",
+        "last_push": "2026-12-08T23:37:01Z",
+        "archived": false,
+        "stars": 17,
+        "root_files": 29,
+        "security_policy_root": true,
+        "dependency_manifests": [
+          "pyproject.toml",
+          "uv.lock"
+        ],
+        "install_script_names": [],
+        "exact_pins_found": 0,
+        "unresolved_entries": 0,
+        "pins_checked": 0,
+        "known_advisory_matches": null
+      },
+      "errors": []
+    },
+    {
+      "repo": "KeckuJp/musubi",
+      "url": "https://github.com/KeckuJp/musubi",
+      "checked": "2026-12-08T23:37:22.613815+00:00",
+      "status": "Review required",
+      "notes": [
+        "No exact dependency versions checked; lockfiles and transitive dependencies are not covered."
+      ],
+      "checks": {
+        "license": "Apache-2.0",
+        "last_push": "2026-12-08T23:36:13Z",
+        "archived": false,
+        "stars": 15,
+        "root_files": 27,
+        "security_policy_root": true,
+        "dependency_manifests": [
+          "Cargo.lock",
+          "Cargo.toml"
+        ],
+        "install_script_names": [],
+        "exact_pins_found": 0,
+        "unresolved_entries": 0,
+        "pins_checked": 0,
+        "known_advisory_matches": null
+      },
+      "errors": []
+    },
+    {
+      "repo": "localixai/localix-twin",
+      "url": "https://github.com/localixai/localix-twin",
+      "checked": "2026-12-08T23:37:22.613815+00:00",
+      "status": "Review required",
+      "notes": [
+        "No exact dependency versions checked; lockfiles and transitive dependencies are not covered."
+      ],
+      "checks": {
+        "license": "MIT",
+        "last_push": "2026-12-08T23:32:20Z",
+        "archived": false,
+        "stars": 6,
+        "root_files": 29,
+        "security_policy_root": true,
+        "dependency_manifests": [
+          "Cargo.lock",
+          "Cargo.toml"
         ],
         "install_script_names": [],
         "exact_pins_found": 0,
