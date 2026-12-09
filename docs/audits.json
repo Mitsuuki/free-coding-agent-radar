@@ -1,6 +1,6 @@
 {
-  "updated": "2026-12-08T23:37:22.613815+00:00",
-  "eligible": 208,
+  "updated": "2026-12-09T11:40:02.087941+00:00",
+  "eligible": 213,
   "audits": [
     {
       "repo": "CodebuffAI/freebuff",
@@ -1385,7 +1385,7 @@
     {
       "repo": "QwenLM/qwen-code",
       "url": "https://github.com/QwenLM/qwen-code",
-      "checked": "2026-11-22T19:49:02.856006+00:00",
+      "checked": "2026-12-09T11:40:02.087941+00:00",
       "status": "Review required",
       "notes": [
         "npm install lifecycle hooks are declared; inspect before installation.",
@@ -1393,9 +1393,9 @@
       ],
       "checks": {
         "license": "Apache-2.0",
-        "last_push": "2026-11-22T19:44:27Z",
+        "last_push": "2026-12-09T11:34:40Z",
         "archived": false,
-        "stars": 30869,
+        "stars": 31237,
         "root_files": 42,
         "security_policy_root": true,
         "dependency_manifests": [
@@ -1408,7 +1408,7 @@
           "prepare"
         ],
         "exact_pins_found": 14,
-        "unresolved_entries": 55,
+        "unresolved_entries": 58,
         "pins_checked": 14,
         "known_advisory_matches": 0
       },
@@ -1552,19 +1552,18 @@
     {
       "repo": "XuexGao/free-llm-router",
       "url": "https://github.com/XuexGao/free-llm-router",
-      "checked": "2026-11-22T19:49:02.856006+00:00",
+      "checked": "2026-12-09T11:40:02.087941+00:00",
       "status": "Review required",
       "notes": [
-        "License needs manual review.",
         "No exact dependency versions checked; lockfiles and transitive dependencies are not covered.",
         "Some dependency entries were outside the supported or bounded review."
       ],
       "checks": {
-        "license": "Not detected",
-        "last_push": "2026-11-21T03:50:11Z",
+        "license": "MIT",
+        "last_push": "2026-12-09T11:25:03Z",
         "archived": false,
-        "stars": 75,
-        "root_files": 13,
+        "stars": 81,
+        "root_files": 14,
         "security_policy_root": false,
         "dependency_manifests": [
           "package-lock.json",
@@ -1613,16 +1612,16 @@
     {
       "repo": "precis1onz/tokenation",
       "url": "https://github.com/precis1onz/tokenation",
-      "checked": "2026-11-22T19:49:02.856006+00:00",
+      "checked": "2026-12-09T11:40:02.087941+00:00",
       "status": "Review required",
       "notes": [
         "No exact dependency versions checked; lockfiles and transitive dependencies are not covered."
       ],
       "checks": {
         "license": "MIT",
-        "last_push": "2026-11-22T19:47:56Z",
+        "last_push": "2026-12-08T20:14:08Z",
         "archived": false,
-        "stars": 54,
+        "stars": 55,
         "root_files": 4,
         "security_policy_root": false,
         "dependency_manifests": [],
@@ -12585,6 +12584,259 @@
         "unresolved_entries": 0,
         "pins_checked": 0,
         "known_advisory_matches": null
+      },
+      "errors": []
+    },
+    {
+      "repo": "dongnguyenvie/BashCut",
+      "url": "https://github.com/dongnguyenvie/BashCut",
+      "checked": "2026-12-09T11:40:02.087941+00:00",
+      "status": "Review required",
+      "notes": [
+        "No exact dependency versions checked; lockfiles and transitive dependencies are not covered."
+      ],
+      "checks": {
+        "license": "MIT",
+        "last_push": "2026-12-09T11:39:49Z",
+        "archived": false,
+        "stars": 80,
+        "root_files": 30,
+        "security_policy_root": false,
+        "dependency_manifests": [],
+        "install_script_names": [],
+        "exact_pins_found": 0,
+        "unresolved_entries": 0,
+        "pins_checked": 0,
+        "known_advisory_matches": null
+      },
+      "errors": []
+    },
+    {
+      "repo": "sturlabragason/fleet",
+      "url": "https://github.com/sturlabragason/fleet",
+      "checked": "2026-12-09T11:40:02.087941+00:00",
+      "status": "Review required",
+      "notes": [
+        "Review installer scripts before running them.",
+        "No exact dependency versions checked; lockfiles and transitive dependencies are not covered."
+      ],
+      "checks": {
+        "license": "MIT",
+        "last_push": "2026-12-09T11:38:46Z",
+        "archived": false,
+        "stars": 8,
+        "root_files": 30,
+        "security_policy_root": true,
+        "dependency_manifests": [
+          "go.mod",
+          "go.sum"
+        ],
+        "install_script_names": [
+          "install.ps1",
+          "install.sh"
+        ],
+        "exact_pins_found": 0,
+        "unresolved_entries": 0,
+        "pins_checked": 0,
+        "known_advisory_matches": null
+      },
+      "errors": []
+    },
+    {
+      "repo": "fallow-rs/fallow",
+      "url": "https://github.com/fallow-rs/fallow",
+      "checked": "2026-12-09T11:40:02.087941+00:00",
+      "status": "Limited checks completed",
+      "notes": [],
+      "checks": {
+        "license": "MIT",
+        "last_push": "2026-12-09T11:39:13Z",
+        "archived": false,
+        "stars": 5481,
+        "root_files": 65,
+        "security_policy_root": true,
+        "dependency_manifests": [
+          "Cargo.lock",
+          "Cargo.toml",
+          "package.json",
+          "pnpm-lock.yaml"
+        ],
+        "install_script_names": [],
+        "npm_lifecycle_hooks": [],
+        "exact_pins_found": 10,
+        "unresolved_entries": 0,
+        "pins_checked": 10,
+        "known_advisory_matches": 0
+      },
+      "errors": []
+    },
+    {
+      "repo": "slothflowlabs/duckle",
+      "url": "https://github.com/slothflowlabs/duckle",
+      "checked": "2026-12-09T11:40:02.087941+00:00",
+      "status": "Review required",
+      "notes": [
+        "No exact dependency versions checked; lockfiles and transitive dependencies are not covered."
+      ],
+      "checks": {
+        "license": "Apache-2.0",
+        "last_push": "2026-12-09T11:34:00Z",
+        "archived": false,
+        "stars": 1579,
+        "root_files": 37,
+        "security_policy_root": true,
+        "dependency_manifests": [
+          "Cargo.lock",
+          "Cargo.toml"
+        ],
+        "install_script_names": [],
+        "exact_pins_found": 0,
+        "unresolved_entries": 0,
+        "pins_checked": 0,
+        "known_advisory_matches": null
+      },
+      "errors": []
+    },
+    {
+      "repo": "crow-hq/llm-wiki-v2",
+      "url": "https://github.com/crow-hq/llm-wiki-v2",
+      "checked": "2026-12-09T11:40:02.087941+00:00",
+      "status": "Review required",
+      "notes": [
+        "No exact dependency versions checked; lockfiles and transitive dependencies are not covered."
+      ],
+      "checks": {
+        "license": "AGPL-3.0",
+        "last_push": "2026-12-09T11:36:12Z",
+        "archived": false,
+        "stars": 355,
+        "root_files": 28,
+        "security_policy_root": true,
+        "dependency_manifests": [
+          "pyproject.toml",
+          "uv.lock"
+        ],
+        "install_script_names": [],
+        "exact_pins_found": 0,
+        "unresolved_entries": 0,
+        "pins_checked": 0,
+        "known_advisory_matches": null
+      },
+      "errors": []
+    },
+    {
+      "repo": "mgifford/ACCESSIBILITY.md",
+      "url": "https://github.com/mgifford/ACCESSIBILITY.md",
+      "checked": "2026-12-09T11:40:02.087941+00:00",
+      "status": "Review required",
+      "notes": [
+        "Review installer scripts before running them.",
+        "No exact dependency versions checked; lockfiles and transitive dependencies are not covered."
+      ],
+      "checks": {
+        "license": "MIT",
+        "last_push": "2026-12-09T11:38:33Z",
+        "archived": false,
+        "stars": 86,
+        "root_files": 29,
+        "security_policy_root": false,
+        "dependency_manifests": [],
+        "install_script_names": [
+          "INSTALL.txt"
+        ],
+        "exact_pins_found": 0,
+        "unresolved_entries": 0,
+        "pins_checked": 0,
+        "known_advisory_matches": null
+      },
+      "errors": []
+    },
+    {
+      "repo": "sqwishai/ippon",
+      "url": "https://github.com/sqwishai/ippon",
+      "checked": "2026-12-09T11:40:02.087941+00:00",
+      "status": "Review required",
+      "notes": [
+        "Review installer scripts before running them.",
+        "No exact dependency versions checked; lockfiles and transitive dependencies are not covered."
+      ],
+      "checks": {
+        "license": "Apache-2.0",
+        "last_push": "2026-12-09T11:37:38Z",
+        "archived": false,
+        "stars": 74,
+        "root_files": 25,
+        "security_policy_root": true,
+        "dependency_manifests": [
+          "pyproject.toml",
+          "uv.lock"
+        ],
+        "install_script_names": [
+          "install.sh"
+        ],
+        "exact_pins_found": 0,
+        "unresolved_entries": 0,
+        "pins_checked": 0,
+        "known_advisory_matches": null
+      },
+      "errors": []
+    },
+    {
+      "repo": "gitlabhq/orbit-knowledge-graph",
+      "url": "https://github.com/gitlabhq/orbit-knowledge-graph",
+      "checked": "2026-12-09T11:40:02.087941+00:00",
+      "status": "Review required",
+      "notes": [
+        "License needs manual review.",
+        "Review installer scripts before running them."
+      ],
+      "checks": {
+        "license": "NOASSERTION",
+        "last_push": "2026-12-09T11:34:54Z",
+        "archived": false,
+        "stars": 68,
+        "root_files": 57,
+        "security_policy_root": false,
+        "dependency_manifests": [
+          "Cargo.lock",
+          "Cargo.toml",
+          "package.json"
+        ],
+        "install_script_names": [
+          "install.ps1",
+          "install.sh"
+        ],
+        "npm_lifecycle_hooks": [],
+        "exact_pins_found": 13,
+        "unresolved_entries": 0,
+        "pins_checked": 13,
+        "known_advisory_matches": 0
+      },
+      "errors": []
+    },
+    {
+      "repo": "lunchpaillola/pipa",
+      "url": "https://github.com/lunchpaillola/pipa",
+      "checked": "2026-12-09T11:40:02.087941+00:00",
+      "status": "Limited checks completed",
+      "notes": [],
+      "checks": {
+        "license": "Apache-2.0",
+        "last_push": "2026-12-09T11:39:12Z",
+        "archived": false,
+        "stars": 8,
+        "root_files": 18,
+        "security_policy_root": true,
+        "dependency_manifests": [
+          "package-lock.json",
+          "package.json"
+        ],
+        "install_script_names": [],
+        "npm_lifecycle_hooks": [],
+        "exact_pins_found": 21,
+        "unresolved_entries": 0,
+        "pins_checked": 21,
+        "known_advisory_matches": 0
       },
       "errors": []
     }

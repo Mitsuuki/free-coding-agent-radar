@@ -1,9 +1,38 @@
 {
-  "updated": "2026-12-08T23:37:25.888201+00:00",
+  "updated": "2026-12-09T11:40:07.120662+00:00",
   "feeds": {
     "Remote OK": {
-      "last_attempt": "2026-12-08T23:37:25.888201+00:00",
+      "last_attempt": "2026-12-09T11:40:07.120662+00:00",
       "jobs": [
+        {
+          "title": "Sr. Financial Analyst",
+          "company": "Lyra Health",
+          "url": "https://remoteOK.com/remote-jobs/remote-sr-financial-analyst-lyra-health-1138734",
+          "source": "Remote OK",
+          "location": "US Only",
+          "eligibility": "Check region",
+          "categories": [
+            "Virtual assistant"
+          ],
+          "posted": "2026-12-08T00:20:07+00:00",
+          "salary": "95000\u2013131000 (units per listing)",
+          "kind": ""
+        },
+        {
+          "title": "Technical Support Expert 2",
+          "company": "Twilio",
+          "url": "https://remoteOK.com/remote-jobs/remote-technical-support-expert-2-twilio-1138732",
+          "source": "Remote OK",
+          "location": "Latin America",
+          "eligibility": "Check region",
+          "categories": [
+            "Virtual assistant",
+            "Web & tech"
+          ],
+          "posted": "2026-12-08T00:00:10+00:00",
+          "salary": "Not stated",
+          "kind": ""
+        },
         {
           "title": "Implementation Specialist",
           "company": "BusRight",
@@ -61,11 +90,11 @@
           "kind": ""
         }
       ],
-      "last_success": "2026-12-08T23:37:25.888201+00:00",
+      "last_success": "2026-12-09T11:40:07.120662+00:00",
       "error": null
     },
     "Remotive": {
-      "last_attempt": "2026-12-08T23:37:25.888201+00:00",
+      "last_attempt": "2026-12-09T11:40:07.120662+00:00",
       "jobs": [
         {
           "title": "US Remote Patient Care Advocate (Customer Service)",
@@ -138,7 +167,7 @@
           "kind": "contract"
         }
       ],
-      "last_success": "2026-12-08T23:37:25.888201+00:00",
+      "last_success": "2026-12-09T11:40:07.120662+00:00",
       "error": null
     }
   },
@@ -182,6 +211,35 @@
         "Virtual assistant"
       ],
       "posted": "2026-12-07T16:00:06+00:00",
+      "salary": "Not stated",
+      "kind": ""
+    },
+    {
+      "title": "Sr. Financial Analyst",
+      "company": "Lyra Health",
+      "url": "https://remoteOK.com/remote-jobs/remote-sr-financial-analyst-lyra-health-1138734",
+      "source": "Remote OK",
+      "location": "US Only",
+      "eligibility": "Check region",
+      "categories": [
+        "Virtual assistant"
+      ],
+      "posted": "2026-12-08T00:20:07+00:00",
+      "salary": "95000\u2013131000 (units per listing)",
+      "kind": ""
+    },
+    {
+      "title": "Technical Support Expert 2",
+      "company": "Twilio",
+      "url": "https://remoteOK.com/remote-jobs/remote-technical-support-expert-2-twilio-1138732",
+      "source": "Remote OK",
+      "location": "Latin America",
+      "eligibility": "Check region",
+      "categories": [
+        "Virtual assistant",
+        "Web & tech"
+      ],
+      "posted": "2026-12-08T00:00:10+00:00",
       "salary": "Not stated",
       "kind": ""
     },
