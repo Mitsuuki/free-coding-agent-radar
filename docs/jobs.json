@@ -1,21 +1,49 @@
 {
-  "updated": "2026-12-09T11:40:07.120662+00:00",
+  "updated": "2026-12-10T03:19:12.234599+00:00",
   "feeds": {
     "Remote OK": {
-      "last_attempt": "2026-12-09T11:40:07.120662+00:00",
+      "last_attempt": "2026-12-10T03:19:12.234599+00:00",
       "jobs": [
         {
-          "title": "Sr. Financial Analyst",
-          "company": "Lyra Health",
-          "url": "https://remoteOK.com/remote-jobs/remote-sr-financial-analyst-lyra-health-1138734",
+          "title": "Transformation Analyst",
+          "company": "Onit",
+          "url": "https://remoteOK.com/remote-jobs/remote-transformation-analyst-onit-1138790",
           "source": "Remote OK",
           "location": "US Only",
           "eligibility": "Check region",
           "categories": [
             "Virtual assistant"
           ],
-          "posted": "2026-12-08T00:20:07+00:00",
-          "salary": "95000\u2013131000 (units per listing)",
+          "posted": "2026-12-09T00:40:18+00:00",
+          "salary": "93000\u2013120000 (units per listing)",
+          "kind": ""
+        },
+        {
+          "title": "People & Organizational Researcher",
+          "company": "Veeva Systems",
+          "url": "https://remoteOK.com/remote-jobs/remote-people-organizational-researcher-veeva-systems-1138787",
+          "source": "Remote OK",
+          "location": "US Only",
+          "eligibility": "Check region",
+          "categories": [
+            "Virtual assistant"
+          ],
+          "posted": "2026-12-09T00:00:21+00:00",
+          "salary": "Not stated",
+          "kind": ""
+        },
+        {
+          "title": "Player Experience Coordinator",
+          "company": "TransPerfect",
+          "url": "https://remoteOK.com/remote-jobs/remote-player-experience-coordinator-transperfect-1138776",
+          "source": "Remote OK",
+          "location": "US Only",
+          "eligibility": "Check region",
+          "categories": [
+            "Virtual assistant"
+          ],
+          "posted": "2026-12-08T17:00:24+00:00",
+          "salary": "Not stated",
           "kind": ""
         },
         {
@@ -90,11 +118,11 @@
           "kind": ""
         }
       ],
-      "last_success": "2026-12-09T11:40:07.120662+00:00",
+      "last_success": "2026-12-10T03:19:12.234599+00:00",
       "error": null
     },
     "Remotive": {
-      "last_attempt": "2026-12-09T11:40:07.120662+00:00",
+      "last_attempt": "2026-12-10T03:19:12.234599+00:00",
       "jobs": [
         {
           "title": "US Remote Patient Care Advocate (Customer Service)",
@@ -167,7 +195,7 @@
           "kind": "contract"
         }
       ],
-      "last_success": "2026-12-09T11:40:07.120662+00:00",
+      "last_success": "2026-12-10T03:19:12.234599+00:00",
       "error": null
     }
   },
@@ -215,17 +243,45 @@
       "kind": ""
     },
     {
-      "title": "Sr. Financial Analyst",
-      "company": "Lyra Health",
-      "url": "https://remoteOK.com/remote-jobs/remote-sr-financial-analyst-lyra-health-1138734",
+      "title": "Transformation Analyst",
+      "company": "Onit",
+      "url": "https://remoteOK.com/remote-jobs/remote-transformation-analyst-onit-1138790",
       "source": "Remote OK",
       "location": "US Only",
       "eligibility": "Check region",
       "categories": [
         "Virtual assistant"
       ],
-      "posted": "2026-12-08T00:20:07+00:00",
-      "salary": "95000\u2013131000 (units per listing)",
+      "posted": "2026-12-09T00:40:18+00:00",
+      "salary": "93000\u2013120000 (units per listing)",
+      "kind": ""
+    },
+    {
+      "title": "People & Organizational Researcher",
+      "company": "Veeva Systems",
+      "url": "https://remoteOK.com/remote-jobs/remote-people-organizational-researcher-veeva-systems-1138787",
+      "source": "Remote OK",
+      "location": "US Only",
+      "eligibility": "Check region",
+      "categories": [
+        "Virtual assistant"
+      ],
+      "posted": "2026-12-09T00:00:21+00:00",
+      "salary": "Not stated",
+      "kind": ""
+    },
+    {
+      "title": "Player Experience Coordinator",
+      "company": "TransPerfect",
+      "url": "https://remoteOK.com/remote-jobs/remote-player-experience-coordinator-transperfect-1138776",
+      "source": "Remote OK",
+      "location": "US Only",
+      "eligibility": "Check region",
+      "categories": [
+        "Virtual assistant"
+      ],
+      "posted": "2026-12-08T17:00:24+00:00",
+      "salary": "Not stated",
       "kind": ""
     },
     {

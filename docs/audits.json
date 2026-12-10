@@ -1,6 +1,6 @@
 {
-  "updated": "2026-12-09T11:40:02.087941+00:00",
-  "eligible": 213,
+  "updated": "2026-12-10T03:19:08.229178+00:00",
+  "eligible": 209,
   "audits": [
     {
       "repo": "CodebuffAI/freebuff",
@@ -1353,7 +1353,7 @@
     {
       "repo": "devswha/ovis",
       "url": "https://github.com/devswha/ovis",
-      "checked": "2026-11-22T19:49:02.856006+00:00",
+      "checked": "2026-12-10T03:19:08.229178+00:00",
       "status": "Review required",
       "notes": [
         "Review installer scripts before running them.",
@@ -1361,9 +1361,9 @@
       ],
       "checks": {
         "license": "MIT",
-        "last_push": "2026-11-22T19:45:15Z",
+        "last_push": "2026-12-10T03:18:57Z",
         "archived": false,
-        "stars": 2180,
+        "stars": 2379,
         "root_files": 48,
         "security_policy_root": true,
         "dependency_manifests": [
@@ -1375,9 +1375,9 @@
           "install.sh"
         ],
         "npm_lifecycle_hooks": [],
-        "exact_pins_found": 17,
+        "exact_pins_found": 16,
         "unresolved_entries": 19,
-        "pins_checked": 17,
+        "pins_checked": 16,
         "known_advisory_matches": 0
       },
       "errors": []
@@ -1719,17 +1719,17 @@
     {
       "repo": "ParadevAI/Paradev",
       "url": "https://github.com/ParadevAI/Paradev",
-      "checked": "2026-11-23T01:49:19.898505+00:00",
+      "checked": "2026-12-10T03:19:08.229178+00:00",
       "status": "Review required",
       "notes": [
         "npm install lifecycle hooks are declared; inspect before installation."
       ],
       "checks": {
         "license": "MIT",
-        "last_push": "2026-11-23T01:37:02Z",
+        "last_push": "2026-12-10T03:15:40Z",
         "archived": false,
-        "stars": 16489,
-        "root_files": 45,
+        "stars": 17333,
+        "root_files": 42,
         "security_policy_root": true,
         "dependency_manifests": [
           "package.json"
@@ -1780,7 +1780,7 @@
     {
       "repo": "heygen-com/hyperframes",
       "url": "https://github.com/heygen-com/hyperframes",
-      "checked": "2026-11-23T01:49:19.898505+00:00",
+      "checked": "2026-12-10T03:19:08.229178+00:00",
       "status": "Review required",
       "notes": [
         "npm install lifecycle hooks are declared; inspect before installation.",
@@ -1789,10 +1789,10 @@
       ],
       "checks": {
         "license": "Apache-2.0",
-        "last_push": "2026-11-23T01:48:52Z",
+        "last_push": "2026-12-10T03:15:10Z",
         "archived": false,
-        "stars": 88301,
-        "root_files": 50,
+        "stars": 98028,
+        "root_files": 49,
         "security_policy_root": true,
         "dependency_manifests": [
           "package.json"
@@ -1838,7 +1838,7 @@
     {
       "repo": "getpaseo/paseo",
       "url": "https://github.com/getpaseo/paseo",
-      "checked": "2026-11-23T01:49:19.898505+00:00",
+      "checked": "2026-12-10T03:19:08.229178+00:00",
       "status": "Review required",
       "notes": [
         "License needs manual review.",
@@ -1848,10 +1848,10 @@
       ],
       "checks": {
         "license": "NOASSERTION",
-        "last_push": "2026-11-23T01:46:01Z",
+        "last_push": "2026-12-10T03:19:08Z",
         "archived": false,
-        "stars": 24712,
-        "root_files": 43,
+        "stars": 27674,
+        "root_files": 44,
         "security_policy_root": true,
         "dependency_manifests": [
           "package-lock.json",
@@ -1862,9 +1862,9 @@
           "postinstall",
           "prepare"
         ],
-        "exact_pins_found": 6,
+        "exact_pins_found": 7,
         "unresolved_entries": 14,
-        "pins_checked": 6,
+        "pins_checked": 7,
         "known_advisory_matches": 1
       },
       "errors": []
@@ -1903,7 +1903,7 @@
     {
       "repo": "wh000wh000/awesome-jev-live",
       "url": "https://github.com/wh000wh000/awesome-jev-live",
-      "checked": "2026-11-23T01:49:19.898505+00:00",
+      "checked": "2026-12-10T03:19:08.229178+00:00",
       "status": "Review required",
       "notes": [
         "License needs manual review.",
@@ -1911,9 +1911,9 @@
       ],
       "checks": {
         "license": "NOASSERTION",
-        "last_push": "2026-11-23T01:47:53Z",
+        "last_push": "2026-12-10T03:03:13Z",
         "archived": false,
-        "stars": 380,
+        "stars": 381,
         "root_files": 12,
         "security_policy_root": false,
         "dependency_manifests": [],
@@ -1928,7 +1928,7 @@
     {
       "repo": "jaredfreellm/FREELLM_INSTALL",
       "url": "https://github.com/jaredfreellm/FREELLM_INSTALL",
-      "checked": "2026-11-23T01:49:19.898505+00:00",
+      "checked": "2026-12-10T03:19:08.229178+00:00",
       "status": "Review required",
       "notes": [
         "No exact dependency versions checked; lockfiles and transitive dependencies are not covered."
@@ -1937,7 +1937,7 @@
         "license": "MIT",
         "last_push": "2026-11-22T20:13:06Z",
         "archived": false,
-        "stars": 250,
+        "stars": 254,
         "root_files": 2,
         "security_policy_root": false,
         "dependency_manifests": [],
@@ -12837,6 +12837,165 @@
         "unresolved_entries": 0,
         "pins_checked": 21,
         "known_advisory_matches": 0
+      },
+      "errors": []
+    },
+    {
+      "repo": "Luisotee/agent-mesh",
+      "url": "https://github.com/Luisotee/agent-mesh",
+      "checked": "2026-12-10T03:19:08.229178+00:00",
+      "status": "Review required",
+      "notes": [
+        "Review installer scripts before running them.",
+        "No exact dependency versions checked; lockfiles and transitive dependencies are not covered."
+      ],
+      "checks": {
+        "license": "Apache-2.0",
+        "last_push": "2026-12-10T03:13:55Z",
+        "archived": false,
+        "stars": 6,
+        "root_files": 24,
+        "security_policy_root": true,
+        "dependency_manifests": [],
+        "install_script_names": [
+          "install.sh"
+        ],
+        "exact_pins_found": 0,
+        "unresolved_entries": 0,
+        "pins_checked": 0,
+        "known_advisory_matches": null
+      },
+      "errors": []
+    },
+    {
+      "repo": "brycewang-stanford/StatsPAI",
+      "url": "https://github.com/brycewang-stanford/StatsPAI",
+      "checked": "2026-12-10T03:19:08.229178+00:00",
+      "status": "Review required",
+      "notes": [
+        "No exact dependency versions checked; lockfiles and transitive dependencies are not covered."
+      ],
+      "checks": {
+        "license": "MIT",
+        "last_push": "2026-12-10T03:14:30Z",
+        "archived": false,
+        "stars": 398,
+        "root_files": 47,
+        "security_policy_root": true,
+        "dependency_manifests": [
+          "pyproject.toml"
+        ],
+        "install_script_names": [],
+        "exact_pins_found": 0,
+        "unresolved_entries": 0,
+        "pins_checked": 0,
+        "known_advisory_matches": null
+      },
+      "errors": []
+    },
+    {
+      "repo": "NekoCCN/ImagenCli",
+      "url": "https://github.com/NekoCCN/ImagenCli",
+      "checked": "2026-12-10T03:19:08.229178+00:00",
+      "status": "Review required",
+      "notes": [
+        "No exact dependency versions checked; lockfiles and transitive dependencies are not covered."
+      ],
+      "checks": {
+        "license": "MIT",
+        "last_push": "2026-12-10T03:15:07Z",
+        "archived": false,
+        "stars": 28,
+        "root_files": 16,
+        "security_policy_root": false,
+        "dependency_manifests": [
+          "pyproject.toml",
+          "uv.lock"
+        ],
+        "install_script_names": [],
+        "exact_pins_found": 0,
+        "unresolved_entries": 0,
+        "pins_checked": 0,
+        "known_advisory_matches": null
+      },
+      "errors": []
+    },
+    {
+      "repo": "HA2345567/awesome-autonomus-ai-agents",
+      "url": "https://github.com/HA2345567/awesome-autonomus-ai-agents",
+      "checked": "2026-12-10T03:19:08.229178+00:00",
+      "status": "Review required",
+      "notes": [
+        "License needs manual review.",
+        "No exact dependency versions checked; lockfiles and transitive dependencies are not covered."
+      ],
+      "checks": {
+        "license": "NOASSERTION",
+        "last_push": "2026-12-10T03:15:21Z",
+        "archived": false,
+        "stars": 16,
+        "root_files": 2,
+        "security_policy_root": false,
+        "dependency_manifests": [],
+        "install_script_names": [],
+        "exact_pins_found": 0,
+        "unresolved_entries": 0,
+        "pins_checked": 0,
+        "known_advisory_matches": null
+      },
+      "errors": []
+    },
+    {
+      "repo": "stefanpenner/git-mq",
+      "url": "https://github.com/stefanpenner/git-mq",
+      "checked": "2026-12-10T03:19:08.229178+00:00",
+      "status": "Review required",
+      "notes": [
+        "No exact dependency versions checked; lockfiles and transitive dependencies are not covered."
+      ],
+      "checks": {
+        "license": "MIT",
+        "last_push": "2026-12-10T03:17:23Z",
+        "archived": false,
+        "stars": 57,
+        "root_files": 13,
+        "security_policy_root": false,
+        "dependency_manifests": [
+          "Cargo.toml"
+        ],
+        "install_script_names": [],
+        "exact_pins_found": 0,
+        "unresolved_entries": 0,
+        "pins_checked": 0,
+        "known_advisory_matches": null
+      },
+      "errors": []
+    },
+    {
+      "repo": "Dicklesworthstone/fastmcp_rust",
+      "url": "https://github.com/Dicklesworthstone/fastmcp_rust",
+      "checked": "2026-12-10T03:19:08.229178+00:00",
+      "status": "Review required",
+      "notes": [
+        "License needs manual review.",
+        "No exact dependency versions checked; lockfiles and transitive dependencies are not covered."
+      ],
+      "checks": {
+        "license": "NOASSERTION",
+        "last_push": "2026-12-10T03:17:34Z",
+        "archived": false,
+        "stars": 42,
+        "root_files": 49,
+        "security_policy_root": false,
+        "dependency_manifests": [
+          "Cargo.lock",
+          "Cargo.toml"
+        ],
+        "install_script_names": [],
+        "exact_pins_found": 0,
+        "unresolved_entries": 0,
+        "pins_checked": 0,
+        "known_advisory_matches": null
       },
       "errors": []
     }
