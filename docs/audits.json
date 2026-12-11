@@ -1,6 +1,6 @@
 {
-  "updated": "2026-12-10T18:33:53.090719+00:00",
-  "eligible": 199,
+  "updated": "2026-12-11T10:56:42.032632+00:00",
+  "eligible": 196,
   "audits": [
     {
       "repo": "CodebuffAI/freebuff",
@@ -13158,6 +13158,331 @@
         "install_script_names": [],
         "exact_pins_found": 0,
         "unresolved_entries": 0,
+        "pins_checked": 0,
+        "known_advisory_matches": null
+      },
+      "errors": []
+    },
+    {
+      "repo": "aligndottech/align-cli",
+      "url": "https://github.com/aligndottech/align-cli",
+      "checked": "2026-12-11T10:56:42.032632+00:00",
+      "status": "Review required",
+      "notes": [
+        "Review installer scripts before running them.",
+        "Some dependency entries were outside the supported or bounded review."
+      ],
+      "checks": {
+        "license": "MIT",
+        "last_push": "2026-12-11T10:53:09Z",
+        "archived": false,
+        "stars": 39,
+        "root_files": 30,
+        "security_policy_root": true,
+        "dependency_manifests": [
+          "package-lock.json",
+          "package.json"
+        ],
+        "install_script_names": [
+          "install.sh"
+        ],
+        "npm_lifecycle_hooks": [],
+        "exact_pins_found": 6,
+        "unresolved_entries": 28,
+        "pins_checked": 6,
+        "known_advisory_matches": 0
+      },
+      "errors": []
+    },
+    {
+      "repo": "OpenCognit/OpenCognit",
+      "url": "https://github.com/OpenCognit/OpenCognit",
+      "checked": "2026-12-11T10:56:42.032632+00:00",
+      "status": "Review required",
+      "notes": [
+        "License needs manual review.",
+        "No exact dependency versions checked; lockfiles and transitive dependencies are not covered."
+      ],
+      "checks": {
+        "license": "NOASSERTION",
+        "last_push": "2026-12-11T10:54:29Z",
+        "archived": false,
+        "stars": 160,
+        "root_files": 5,
+        "security_policy_root": false,
+        "dependency_manifests": [],
+        "install_script_names": [],
+        "exact_pins_found": 0,
+        "unresolved_entries": 0,
+        "pins_checked": 0,
+        "known_advisory_matches": null
+      },
+      "errors": []
+    },
+    {
+      "repo": "kyle-ssg/kyde",
+      "url": "https://github.com/kyle-ssg/kyde",
+      "checked": "2026-12-11T10:56:42.032632+00:00",
+      "status": "Review required",
+      "notes": [
+        "No exact dependency versions checked; lockfiles and transitive dependencies are not covered."
+      ],
+      "checks": {
+        "license": "Apache-2.0",
+        "last_push": "2026-12-11T10:49:54Z",
+        "archived": false,
+        "stars": 85,
+        "root_files": 28,
+        "security_policy_root": true,
+        "dependency_manifests": [
+          "Cargo.lock",
+          "Cargo.toml"
+        ],
+        "install_script_names": [],
+        "exact_pins_found": 0,
+        "unresolved_entries": 0,
+        "pins_checked": 0,
+        "known_advisory_matches": null
+      },
+      "errors": []
+    },
+    {
+      "repo": "antonellof/saetta",
+      "url": "https://github.com/antonellof/saetta",
+      "checked": "2026-12-11T10:56:42.032632+00:00",
+      "status": "Review required",
+      "notes": [
+        "License needs manual review.",
+        "No exact dependency versions checked; lockfiles and transitive dependencies are not covered."
+      ],
+      "checks": {
+        "license": "NOASSERTION",
+        "last_push": "2026-12-11T10:52:40Z",
+        "archived": false,
+        "stars": 28,
+        "root_files": 10,
+        "security_policy_root": false,
+        "dependency_manifests": [],
+        "install_script_names": [],
+        "exact_pins_found": 0,
+        "unresolved_entries": 0,
+        "pins_checked": 0,
+        "known_advisory_matches": null
+      },
+      "errors": []
+    },
+    {
+      "repo": "vawe-hq/vawe",
+      "url": "https://github.com/vawe-hq/vawe",
+      "checked": "2026-12-11T10:56:42.032632+00:00",
+      "status": "Review required",
+      "notes": [
+        "npm install lifecycle hooks are declared; inspect before installation."
+      ],
+      "checks": {
+        "license": "Apache-2.0",
+        "last_push": "2026-12-11T10:53:57Z",
+        "archived": false,
+        "stars": 26,
+        "root_files": 54,
+        "security_policy_root": false,
+        "dependency_manifests": [
+          "package-lock.json",
+          "package.json"
+        ],
+        "install_script_names": [],
+        "npm_lifecycle_hooks": [
+          "postinstall"
+        ],
+        "exact_pins_found": 8,
+        "unresolved_entries": 0,
+        "pins_checked": 8,
+        "known_advisory_matches": 0
+      },
+      "errors": []
+    },
+    {
+      "repo": "cyberash-dev/agent-sdd",
+      "url": "https://github.com/cyberash-dev/agent-sdd",
+      "checked": "2026-12-11T10:56:42.032632+00:00",
+      "status": "Review required",
+      "notes": [
+        "npm install lifecycle hooks are declared; inspect before installation.",
+        "Some dependency entries were outside the supported or bounded review."
+      ],
+      "checks": {
+        "license": "Apache-2.0",
+        "last_push": "2026-12-11T10:54:23Z",
+        "archived": false,
+        "stars": 15,
+        "root_files": 27,
+        "security_policy_root": false,
+        "dependency_manifests": [
+          "package-lock.json",
+          "package.json"
+        ],
+        "install_script_names": [],
+        "npm_lifecycle_hooks": [
+          "prepare"
+        ],
+        "exact_pins_found": 7,
+        "unresolved_entries": 1,
+        "pins_checked": 7,
+        "known_advisory_matches": 0
+      },
+      "errors": []
+    },
+    {
+      "repo": "VoltAgent/awesome-agent-skills",
+      "url": "https://github.com/VoltAgent/awesome-agent-skills",
+      "checked": "2026-12-11T10:56:42.032632+00:00",
+      "status": "Review required",
+      "notes": [
+        "No exact dependency versions checked; lockfiles and transitive dependencies are not covered."
+      ],
+      "checks": {
+        "license": "MIT",
+        "last_push": "2026-12-11T10:55:34Z",
+        "archived": false,
+        "stars": 38003,
+        "root_files": 4,
+        "security_policy_root": false,
+        "dependency_manifests": [],
+        "install_script_names": [],
+        "exact_pins_found": 0,
+        "unresolved_entries": 0,
+        "pins_checked": 0,
+        "known_advisory_matches": null
+      },
+      "errors": []
+    },
+    {
+      "repo": "michael-denyer/agent-formal-verify",
+      "url": "https://github.com/michael-denyer/agent-formal-verify",
+      "checked": "2026-12-11T10:56:42.032632+00:00",
+      "status": "Review required",
+      "notes": [
+        "No exact dependency versions checked; lockfiles and transitive dependencies are not covered."
+      ],
+      "checks": {
+        "license": "GPL-3.0",
+        "last_push": "2026-12-11T10:56:10Z",
+        "archived": false,
+        "stars": 71,
+        "root_files": 22,
+        "security_policy_root": false,
+        "dependency_manifests": [
+          "package.json"
+        ],
+        "install_script_names": [],
+        "npm_lifecycle_hooks": [],
+        "exact_pins_found": 0,
+        "unresolved_entries": 0,
+        "pins_checked": 0,
+        "known_advisory_matches": null
+      },
+      "errors": []
+    },
+    {
+      "repo": "surendranb/free-inference",
+      "url": "https://github.com/surendranb/free-inference",
+      "checked": "2026-12-11T10:56:42.032632+00:00",
+      "status": "Review required",
+      "notes": [
+        "No exact dependency versions checked; lockfiles and transitive dependencies are not covered."
+      ],
+      "checks": {
+        "license": "MIT",
+        "last_push": "2026-12-10T19:11:11Z",
+        "archived": false,
+        "stars": 11,
+        "root_files": 16,
+        "security_policy_root": false,
+        "dependency_manifests": [],
+        "install_script_names": [],
+        "exact_pins_found": 0,
+        "unresolved_entries": 0,
+        "pins_checked": 0,
+        "known_advisory_matches": null
+      },
+      "errors": []
+    },
+    {
+      "repo": "QuesmaOrg/awesome-ai-tokenomics",
+      "url": "https://github.com/QuesmaOrg/awesome-ai-tokenomics",
+      "checked": "2026-12-11T10:56:42.032632+00:00",
+      "status": "Review required",
+      "notes": [
+        "No exact dependency versions checked; lockfiles and transitive dependencies are not covered."
+      ],
+      "checks": {
+        "license": "CC0-1.0",
+        "last_push": "2026-12-11T10:50:31Z",
+        "archived": false,
+        "stars": 227,
+        "root_files": 13,
+        "security_policy_root": false,
+        "dependency_manifests": [],
+        "install_script_names": [],
+        "exact_pins_found": 0,
+        "unresolved_entries": 0,
+        "pins_checked": 0,
+        "known_advisory_matches": null
+      },
+      "errors": []
+    },
+    {
+      "repo": "Edward-lyz/codex-mixin",
+      "url": "https://github.com/Edward-lyz/codex-mixin",
+      "checked": "2026-12-11T10:56:42.032632+00:00",
+      "status": "Review required",
+      "notes": [
+        "License needs manual review.",
+        "No exact dependency versions checked; lockfiles and transitive dependencies are not covered."
+      ],
+      "checks": {
+        "license": "NOASSERTION",
+        "last_push": "2026-12-11T10:56:15Z",
+        "archived": false,
+        "stars": 176,
+        "root_files": 31,
+        "security_policy_root": true,
+        "dependency_manifests": [
+          "Cargo.lock",
+          "Cargo.toml"
+        ],
+        "install_script_names": [],
+        "exact_pins_found": 0,
+        "unresolved_entries": 0,
+        "pins_checked": 0,
+        "known_advisory_matches": null
+      },
+      "errors": []
+    },
+    {
+      "repo": "yushui2022/Moltskin-Browser",
+      "url": "https://github.com/yushui2022/Moltskin-Browser",
+      "checked": "2026-12-11T10:56:42.032632+00:00",
+      "status": "Review required",
+      "notes": [
+        "No exact dependency versions checked; lockfiles and transitive dependencies are not covered.",
+        "Some dependency entries were outside the supported or bounded review."
+      ],
+      "checks": {
+        "license": "MIT",
+        "last_push": "2026-12-11T10:49:42Z",
+        "archived": false,
+        "stars": 55,
+        "root_files": 31,
+        "security_policy_root": true,
+        "dependency_manifests": [
+          "pyproject.toml",
+          "requirements.txt",
+          "uv.lock"
+        ],
+        "install_script_names": [],
+        "exact_pins_found": 0,
+        "unresolved_entries": 8,
         "pins_checked": 0,
         "known_advisory_matches": null
       },
