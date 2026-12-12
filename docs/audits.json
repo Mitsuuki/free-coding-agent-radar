@@ -1,6 +1,6 @@
 {
-  "updated": "2026-12-11T10:56:42.032632+00:00",
-  "eligible": 196,
+  "updated": "2026-12-12T05:57:28.837427+00:00",
+  "eligible": 194,
   "audits": [
     {
       "repo": "CodebuffAI/freebuff",
@@ -694,17 +694,17 @@
     {
       "repo": "xerj-org/xerj",
       "url": "https://github.com/xerj-org/xerj",
-      "checked": "2026-11-22T11:33:07.482905+00:00",
+      "checked": "2026-12-12T05:57:28.837427+00:00",
       "status": "Review required",
       "notes": [
         "No exact dependency versions checked; lockfiles and transitive dependencies are not covered."
       ],
       "checks": {
         "license": "Apache-2.0",
-        "last_push": "2026-11-22T11:26:08Z",
+        "last_push": "2026-12-12T04:48:13Z",
         "archived": false,
-        "stars": 19330,
-        "root_files": 47,
+        "stars": 26835,
+        "root_files": 48,
         "security_policy_root": true,
         "dependency_manifests": [],
         "install_script_names": [],
@@ -1872,7 +1872,7 @@
     {
       "repo": "codepawl/crucible",
       "url": "https://github.com/codepawl/crucible",
-      "checked": "2026-11-23T01:49:19.898505+00:00",
+      "checked": "2026-12-12T05:57:28.837427+00:00",
       "status": "Review required",
       "notes": [
         "npm install lifecycle hooks are declared; inspect before installation.",
@@ -1880,10 +1880,10 @@
       ],
       "checks": {
         "license": "MIT",
-        "last_push": "2026-11-23T01:42:01Z",
+        "last_push": "2026-12-12T05:56:16Z",
         "archived": false,
-        "stars": 887,
-        "root_files": 35,
+        "stars": 1174,
+        "root_files": 42,
         "security_policy_root": false,
         "dependency_manifests": [
           "package-lock.json",
@@ -1893,9 +1893,9 @@
         "npm_lifecycle_hooks": [
           "prepare"
         ],
-        "exact_pins_found": 16,
+        "exact_pins_found": 17,
         "unresolved_entries": 6,
-        "pins_checked": 16,
+        "pins_checked": 17,
         "known_advisory_matches": 0
       },
       "errors": []
@@ -2684,17 +2684,17 @@
     {
       "repo": "ohmybahgosh/TiviBro",
       "url": "https://github.com/ohmybahgosh/TiviBro",
-      "checked": "2026-11-24T02:19:04.739650+00:00",
+      "checked": "2026-12-12T05:57:28.837427+00:00",
       "status": "Review required",
       "notes": [
         "Some dependency entries were outside the supported or bounded review."
       ],
       "checks": {
         "license": "MIT",
-        "last_push": "2026-11-24T01:21:03Z",
+        "last_push": "2026-12-12T03:13:48Z",
         "archived": false,
-        "stars": 22,
-        "root_files": 24,
+        "stars": 43,
+        "root_files": 25,
         "security_policy_root": true,
         "dependency_manifests": [
           "package-lock.json",
@@ -13485,6 +13485,251 @@
         "unresolved_entries": 8,
         "pins_checked": 0,
         "known_advisory_matches": null
+      },
+      "errors": []
+    },
+    {
+      "repo": "LuckyOneTwoThree/Qwitch",
+      "url": "https://github.com/LuckyOneTwoThree/Qwitch",
+      "checked": "2026-12-12T05:57:28.837427+00:00",
+      "status": "Review required",
+      "notes": [
+        "No exact dependency versions checked; lockfiles and transitive dependencies are not covered.",
+        "Some dependency entries were outside the supported or bounded review."
+      ],
+      "checks": {
+        "license": "MIT",
+        "last_push": "2026-12-12T05:54:47Z",
+        "archived": false,
+        "stars": 20,
+        "root_files": 20,
+        "security_policy_root": false,
+        "dependency_manifests": [
+          "package-lock.json",
+          "package.json"
+        ],
+        "install_script_names": [],
+        "npm_lifecycle_hooks": [],
+        "exact_pins_found": 0,
+        "unresolved_entries": 25,
+        "pins_checked": 0,
+        "known_advisory_matches": null
+      },
+      "errors": []
+    },
+    {
+      "repo": "pulseaiclub/phi",
+      "url": "https://github.com/pulseaiclub/phi",
+      "checked": "2026-12-12T05:57:28.837427+00:00",
+      "status": "Review required",
+      "notes": [
+        "No exact dependency versions checked; lockfiles and transitive dependencies are not covered."
+      ],
+      "checks": {
+        "license": "MIT",
+        "last_push": "2026-12-12T05:51:39Z",
+        "archived": false,
+        "stars": 1017,
+        "root_files": 29,
+        "security_policy_root": true,
+        "dependency_manifests": [
+          "go.mod",
+          "go.sum"
+        ],
+        "install_script_names": [],
+        "exact_pins_found": 0,
+        "unresolved_entries": 0,
+        "pins_checked": 0,
+        "known_advisory_matches": null
+      },
+      "errors": []
+    },
+    {
+      "repo": "arpitg1304/robotics-agent-skills",
+      "url": "https://github.com/arpitg1304/robotics-agent-skills",
+      "checked": "2026-12-12T05:57:28.837427+00:00",
+      "status": "Review required",
+      "notes": [
+        "Review installer scripts before running them.",
+        "No exact dependency versions checked; lockfiles and transitive dependencies are not covered."
+      ],
+      "checks": {
+        "license": "Apache-2.0",
+        "last_push": "2026-12-12T05:53:40Z",
+        "archived": false,
+        "stars": 453,
+        "root_files": 14,
+        "security_policy_root": false,
+        "dependency_manifests": [],
+        "install_script_names": [
+          "install.sh"
+        ],
+        "exact_pins_found": 0,
+        "unresolved_entries": 0,
+        "pins_checked": 0,
+        "known_advisory_matches": null
+      },
+      "errors": []
+    },
+    {
+      "repo": "heyhuynhgiabuu/openpi",
+      "url": "https://github.com/heyhuynhgiabuu/openpi",
+      "checked": "2026-12-12T05:57:28.837427+00:00",
+      "status": "Review required",
+      "notes": [
+        "npm install lifecycle hooks are declared; inspect before installation.",
+        "Some dependency entries were outside the supported or bounded review."
+      ],
+      "checks": {
+        "license": "MIT",
+        "last_push": "2026-12-12T05:49:27Z",
+        "archived": false,
+        "stars": 225,
+        "root_files": 36,
+        "security_policy_root": false,
+        "dependency_manifests": [
+          "package-lock.json",
+          "package.json"
+        ],
+        "install_script_names": [],
+        "npm_lifecycle_hooks": [
+          "postinstall",
+          "prepare"
+        ],
+        "exact_pins_found": 11,
+        "unresolved_entries": 57,
+        "pins_checked": 11,
+        "known_advisory_matches": 0
+      },
+      "errors": []
+    },
+    {
+      "repo": "yhdmgf/AiVerse",
+      "url": "https://github.com/yhdmgf/AiVerse",
+      "checked": "2026-12-12T05:57:28.837427+00:00",
+      "status": "Review required",
+      "notes": [
+        "No exact dependency versions checked; lockfiles and transitive dependencies are not covered."
+      ],
+      "checks": {
+        "license": "GPL-3.0",
+        "last_push": "2026-12-12T05:51:32Z",
+        "archived": false,
+        "stars": 32,
+        "root_files": 26,
+        "security_policy_root": false,
+        "dependency_manifests": [],
+        "install_script_names": [],
+        "exact_pins_found": 0,
+        "unresolved_entries": 0,
+        "pins_checked": 0,
+        "known_advisory_matches": null
+      },
+      "errors": []
+    },
+    {
+      "repo": "RomeroYang/free-llm-api-deals",
+      "url": "https://github.com/RomeroYang/free-llm-api-deals",
+      "checked": "2026-12-12T05:57:28.837427+00:00",
+      "status": "Review required",
+      "notes": [
+        "No exact dependency versions checked; lockfiles and transitive dependencies are not covered."
+      ],
+      "checks": {
+        "license": "CC-BY-4.0",
+        "last_push": "2026-12-12T04:06:25Z",
+        "archived": false,
+        "stars": 11,
+        "root_files": 6,
+        "security_policy_root": false,
+        "dependency_manifests": [],
+        "install_script_names": [],
+        "exact_pins_found": 0,
+        "unresolved_entries": 0,
+        "pins_checked": 0,
+        "known_advisory_matches": null
+      },
+      "errors": []
+    },
+    {
+      "repo": "abdvlrqhman/DevDash-AgenticOS",
+      "url": "https://github.com/abdvlrqhman/DevDash-AgenticOS",
+      "checked": "2026-12-12T05:57:28.837427+00:00",
+      "status": "Review required",
+      "notes": [
+        "License needs manual review.",
+        "No exact dependency versions checked; lockfiles and transitive dependencies are not covered.",
+        "Some dependency entries were outside the supported or bounded review."
+      ],
+      "checks": {
+        "license": "NOASSERTION",
+        "last_push": "2026-12-12T05:48:14Z",
+        "archived": false,
+        "stars": 8,
+        "root_files": 15,
+        "security_policy_root": true,
+        "dependency_manifests": [
+          "package-lock.json",
+          "package.json"
+        ],
+        "install_script_names": [],
+        "npm_lifecycle_hooks": [],
+        "exact_pins_found": 0,
+        "unresolved_entries": 1,
+        "pins_checked": 0,
+        "known_advisory_matches": null
+      },
+      "errors": []
+    },
+    {
+      "repo": "lvtd-dgtl/agent-history",
+      "url": "https://github.com/lvtd-dgtl/agent-history",
+      "checked": "2026-12-12T05:57:28.837427+00:00",
+      "status": "Review required",
+      "notes": [
+        "No exact dependency versions checked; lockfiles and transitive dependencies are not covered."
+      ],
+      "checks": {
+        "license": "MIT",
+        "last_push": "2026-12-12T05:48:45Z",
+        "archived": false,
+        "stars": 7,
+        "root_files": 15,
+        "security_policy_root": false,
+        "dependency_manifests": [
+          "pyproject.toml",
+          "uv.lock"
+        ],
+        "install_script_names": [],
+        "exact_pins_found": 0,
+        "unresolved_entries": 0,
+        "pins_checked": 0,
+        "known_advisory_matches": null
+      },
+      "errors": []
+    },
+    {
+      "repo": "max-sixty/sparkjoy",
+      "url": "https://github.com/max-sixty/sparkjoy",
+      "checked": "2026-12-12T05:57:28.837427+00:00",
+      "status": "Limited checks completed",
+      "notes": [],
+      "checks": {
+        "license": "MIT",
+        "last_push": "2026-12-12T03:28:03Z",
+        "archived": false,
+        "stars": 6,
+        "root_files": 23,
+        "security_policy_root": false,
+        "dependency_manifests": [
+          "package.json"
+        ],
+        "install_script_names": [],
+        "npm_lifecycle_hooks": [],
+        "exact_pins_found": 7,
+        "unresolved_entries": 0,
+        "pins_checked": 7,
+        "known_advisory_matches": 0
       },
       "errors": []
     }
