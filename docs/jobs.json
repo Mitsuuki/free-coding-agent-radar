@@ -1,9 +1,23 @@
 {
-  "updated": "2026-12-12T05:57:33.364621+00:00",
+  "updated": "2026-12-12T22:27:01.257684+00:00",
   "feeds": {
     "Remote OK": {
-      "last_attempt": "2026-12-12T05:57:33.364621+00:00",
+      "last_attempt": "2026-12-12T22:27:01.257684+00:00",
       "jobs": [
+        {
+          "title": "Executive Business Partner (Executive Assistant)",
+          "company": "The Nielsen Company",
+          "url": "https://remoteOK.com/remote-jobs/remote-executive-business-partner-executive-assistant-the-nielsen-company-1138883",
+          "source": "Remote OK",
+          "location": "US Only",
+          "eligibility": "Check region",
+          "categories": [
+            "Virtual assistant"
+          ],
+          "posted": "2026-12-11T20:40:07+00:00",
+          "salary": "Not stated",
+          "kind": ""
+        },
         {
           "title": "Business Operations & Admin Coordinator",
           "company": "D2B",
@@ -116,29 +130,28 @@
           "posted": "2026-12-08T17:00:24+00:00",
           "salary": "Not stated",
           "kind": ""
-        },
-        {
-          "title": "Technical Support Expert 2",
-          "company": "Twilio",
-          "url": "https://remoteOK.com/remote-jobs/remote-technical-support-expert-2-twilio-1138732",
-          "source": "Remote OK",
-          "location": "Latin America",
-          "eligibility": "Check region",
-          "categories": [
-            "Virtual assistant",
-            "Web & tech"
-          ],
-          "posted": "2026-12-08T00:00:10+00:00",
-          "salary": "Not stated",
-          "kind": ""
         }
       ],
-      "last_success": "2026-12-12T05:57:33.364621+00:00",
+      "last_success": "2026-12-12T22:27:01.257684+00:00",
       "error": null
     },
     "Remotive": {
-      "last_attempt": "2026-12-12T05:57:33.364621+00:00",
+      "last_attempt": "2026-12-12T22:27:01.257684+00:00",
       "jobs": [
+        {
+          "title": "Customer Service Representative",
+          "company": "ShyftOff",
+          "url": "https://remotive.com/remote-jobs/customer-service/customer-service-representative-2091171",
+          "source": "Remotive",
+          "location": "USA",
+          "eligibility": "Check region",
+          "categories": [
+            "Virtual assistant"
+          ],
+          "posted": "2026-12-11T00:45:48",
+          "salary": "$14 - $20/hour",
+          "kind": "contract"
+        },
         {
           "title": "US Remote Patient Care Advocate (Customer Service)",
           "company": "VXI Global Solutions",
@@ -182,7 +195,7 @@
           "kind": "contract"
         }
       ],
-      "last_success": "2026-12-12T05:57:33.364621+00:00",
+      "last_success": "2026-12-12T22:27:01.257684+00:00",
       "error": null
     }
   },
@@ -258,6 +271,34 @@
       "kind": ""
     },
     {
+      "title": "Executive Business Partner (Executive Assistant)",
+      "company": "The Nielsen Company",
+      "url": "https://remoteOK.com/remote-jobs/remote-executive-business-partner-executive-assistant-the-nielsen-company-1138883",
+      "source": "Remote OK",
+      "location": "US Only",
+      "eligibility": "Check region",
+      "categories": [
+        "Virtual assistant"
+      ],
+      "posted": "2026-12-11T20:40:07+00:00",
+      "salary": "Not stated",
+      "kind": ""
+    },
+    {
+      "title": "Customer Service Representative",
+      "company": "ShyftOff",
+      "url": "https://remotive.com/remote-jobs/customer-service/customer-service-representative-2091171",
+      "source": "Remotive",
+      "location": "USA",
+      "eligibility": "Check region",
+      "categories": [
+        "Virtual assistant"
+      ],
+      "posted": "2026-12-11T00:45:48",
+      "salary": "$14 - $20/hour",
+      "kind": "contract"
+    },
+    {
       "title": "Technical Support Engineer Contract",
       "company": "CertifyOS",
       "url": "https://remoteOK.com/remote-jobs/remote-technical-support-engineer-contract-certifyos-1138829",
@@ -311,21 +352,6 @@
         "Virtual assistant"
       ],
       "posted": "2026-12-08T17:00:24+00:00",
-      "salary": "Not stated",
-      "kind": ""
-    },
-    {
-      "title": "Technical Support Expert 2",
-      "company": "Twilio",
-      "url": "https://remoteOK.com/remote-jobs/remote-technical-support-expert-2-twilio-1138732",
-      "source": "Remote OK",
-      "location": "Latin America",
-      "eligibility": "Check region",
-      "categories": [
-        "Virtual assistant",
-        "Web & tech"
-      ],
-      "posted": "2026-12-08T00:00:10+00:00",
       "salary": "Not stated",
       "kind": ""
     },

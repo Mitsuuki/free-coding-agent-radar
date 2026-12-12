@@ -1,6 +1,6 @@
 {
-  "updated": "2026-12-12T05:57:28.837427+00:00",
-  "eligible": 194,
+  "updated": "2026-12-12T22:26:57.697843+00:00",
+  "eligible": 196,
   "audits": [
     {
       "repo": "CodebuffAI/freebuff",
@@ -13729,6 +13729,345 @@
         "exact_pins_found": 7,
         "unresolved_entries": 0,
         "pins_checked": 7,
+        "known_advisory_matches": 0
+      },
+      "errors": []
+    },
+    {
+      "repo": "open-free-llm-api/openlapwing",
+      "url": "https://github.com/open-free-llm-api/openlapwing",
+      "checked": "2026-12-12T22:26:57.697843+00:00",
+      "status": "Review required",
+      "notes": [
+        "No exact dependency versions checked; lockfiles and transitive dependencies are not covered."
+      ],
+      "checks": {
+        "license": "MIT",
+        "last_push": "2026-12-12T17:46:39Z",
+        "archived": false,
+        "stars": 23,
+        "root_files": 23,
+        "security_policy_root": true,
+        "dependency_manifests": [
+          "go.mod",
+          "go.sum"
+        ],
+        "install_script_names": [],
+        "exact_pins_found": 0,
+        "unresolved_entries": 0,
+        "pins_checked": 0,
+        "known_advisory_matches": null
+      },
+      "errors": []
+    },
+    {
+      "repo": "integry/propr",
+      "url": "https://github.com/integry/propr",
+      "checked": "2026-12-12T22:26:57.697843+00:00",
+      "status": "Review required",
+      "notes": [
+        "Some dependency entries were outside the supported or bounded review."
+      ],
+      "checks": {
+        "license": "Apache-2.0",
+        "last_push": "2026-12-12T22:15:20Z",
+        "archived": false,
+        "stars": 53,
+        "root_files": 39,
+        "security_policy_root": false,
+        "dependency_manifests": [
+          "package-lock.json",
+          "package.json"
+        ],
+        "install_script_names": [],
+        "npm_lifecycle_hooks": [],
+        "exact_pins_found": 2,
+        "unresolved_entries": 54,
+        "pins_checked": 2,
+        "known_advisory_matches": 0
+      },
+      "errors": []
+    },
+    {
+      "repo": "Hash-7777/HashCortX",
+      "url": "https://github.com/Hash-7777/HashCortX",
+      "checked": "2026-12-12T22:26:57.697843+00:00",
+      "status": "Review required",
+      "notes": [
+        "No exact dependency versions checked; lockfiles and transitive dependencies are not covered.",
+        "Some dependency entries were outside the supported or bounded review."
+      ],
+      "checks": {
+        "license": "MIT",
+        "last_push": "2026-12-12T22:26:44Z",
+        "archived": false,
+        "stars": 201,
+        "root_files": 17,
+        "security_policy_root": false,
+        "dependency_manifests": [
+          "package-lock.json",
+          "package.json"
+        ],
+        "install_script_names": [],
+        "npm_lifecycle_hooks": [],
+        "exact_pins_found": 0,
+        "unresolved_entries": 1,
+        "pins_checked": 0,
+        "known_advisory_matches": null
+      },
+      "errors": []
+    },
+    {
+      "repo": "Fangyuan025/Chaty",
+      "url": "https://github.com/Fangyuan025/Chaty",
+      "checked": "2026-12-12T22:26:57.697843+00:00",
+      "status": "Review required",
+      "notes": [
+        "No exact dependency versions checked; lockfiles and transitive dependencies are not covered.",
+        "Some dependency entries were outside the supported or bounded review."
+      ],
+      "checks": {
+        "license": "MIT",
+        "last_push": "2026-12-12T22:21:39Z",
+        "archived": false,
+        "stars": 60,
+        "root_files": 28,
+        "security_policy_root": false,
+        "dependency_manifests": [
+          "package-lock.json",
+          "package.json"
+        ],
+        "install_script_names": [],
+        "npm_lifecycle_hooks": [],
+        "exact_pins_found": 0,
+        "unresolved_entries": 30,
+        "pins_checked": 0,
+        "known_advisory_matches": null
+      },
+      "errors": []
+    },
+    {
+      "repo": "spences10/svarness",
+      "url": "https://github.com/spences10/svarness",
+      "checked": "2026-12-12T22:26:57.697843+00:00",
+      "status": "Review required",
+      "notes": [
+        "No exact dependency versions checked; lockfiles and transitive dependencies are not covered.",
+        "Some dependency entries were outside the supported or bounded review."
+      ],
+      "checks": {
+        "license": "MIT",
+        "last_push": "2026-12-12T22:23:40Z",
+        "archived": false,
+        "stars": 14,
+        "root_files": 23,
+        "security_policy_root": false,
+        "dependency_manifests": [
+          "package.json",
+          "pnpm-lock.yaml"
+        ],
+        "install_script_names": [],
+        "npm_lifecycle_hooks": [],
+        "exact_pins_found": 0,
+        "unresolved_entries": 14,
+        "pins_checked": 0,
+        "known_advisory_matches": null
+      },
+      "errors": []
+    },
+    {
+      "repo": "acltabontabon/draft-canvas",
+      "url": "https://github.com/acltabontabon/draft-canvas",
+      "checked": "2026-12-12T22:26:57.697843+00:00",
+      "status": "Review required",
+      "notes": [
+        "Some dependency entries were outside the supported or bounded review."
+      ],
+      "checks": {
+        "license": "Apache-2.0",
+        "last_push": "2026-12-12T22:19:29Z",
+        "archived": false,
+        "stars": 6,
+        "root_files": 42,
+        "security_policy_root": true,
+        "dependency_manifests": [
+          "package-lock.json",
+          "package.json"
+        ],
+        "install_script_names": [],
+        "npm_lifecycle_hooks": [],
+        "exact_pins_found": 4,
+        "unresolved_entries": 35,
+        "pins_checked": 4,
+        "known_advisory_matches": 0
+      },
+      "errors": []
+    },
+    {
+      "repo": "ddalcu/mlx-serve",
+      "url": "https://github.com/ddalcu/mlx-serve",
+      "checked": "2026-12-12T22:26:57.697843+00:00",
+      "status": "Review required",
+      "notes": [
+        "License needs manual review.",
+        "No exact dependency versions checked; lockfiles and transitive dependencies are not covered."
+      ],
+      "checks": {
+        "license": "NOASSERTION",
+        "last_push": "2026-12-12T22:15:00Z",
+        "archived": false,
+        "stars": 2843,
+        "root_files": 42,
+        "security_policy_root": true,
+        "dependency_manifests": [],
+        "install_script_names": [],
+        "exact_pins_found": 0,
+        "unresolved_entries": 0,
+        "pins_checked": 0,
+        "known_advisory_matches": null
+      },
+      "errors": []
+    },
+    {
+      "repo": "coder/xum",
+      "url": "https://github.com/coder/xum",
+      "checked": "2026-12-12T22:26:57.697843+00:00",
+      "status": "Review required",
+      "notes": [
+        "Some dependency entries were outside the supported or bounded review."
+      ],
+      "checks": {
+        "license": "AGPL-3.0",
+        "last_push": "2026-12-12T22:15:34Z",
+        "archived": false,
+        "stars": 2082,
+        "root_files": 65,
+        "security_policy_root": false,
+        "dependency_manifests": [
+          "package.json",
+          "pyproject.toml",
+          "uv.lock"
+        ],
+        "install_script_names": [],
+        "npm_lifecycle_hooks": [],
+        "exact_pins_found": 66,
+        "unresolved_entries": 151,
+        "pins_checked": 40,
+        "known_advisory_matches": 0
+      },
+      "errors": []
+    },
+    {
+      "repo": "billy-enrizky/openbrowser-ai",
+      "url": "https://github.com/billy-enrizky/openbrowser-ai",
+      "checked": "2026-12-12T22:26:57.697843+00:00",
+      "status": "Review required",
+      "notes": [
+        "Review installer scripts before running them.",
+        "No exact dependency versions checked; lockfiles and transitive dependencies are not covered."
+      ],
+      "checks": {
+        "license": "MIT",
+        "last_push": "2026-12-12T22:19:41Z",
+        "archived": false,
+        "stars": 431,
+        "root_files": 38,
+        "security_policy_root": true,
+        "dependency_manifests": [
+          "pyproject.toml",
+          "uv.lock"
+        ],
+        "install_script_names": [
+          "install.ps1",
+          "install.sh"
+        ],
+        "exact_pins_found": 0,
+        "unresolved_entries": 0,
+        "pins_checked": 0,
+        "known_advisory_matches": null
+      },
+      "errors": []
+    },
+    {
+      "repo": "PyModel/verdict",
+      "url": "https://github.com/PyModel/verdict",
+      "checked": "2026-12-12T22:26:57.697843+00:00",
+      "status": "Review required",
+      "notes": [
+        "No exact dependency versions checked; lockfiles and transitive dependencies are not covered."
+      ],
+      "checks": {
+        "license": "MIT",
+        "last_push": "2026-12-12T22:18:35Z",
+        "archived": false,
+        "stars": 122,
+        "root_files": 26,
+        "security_policy_root": false,
+        "dependency_manifests": [],
+        "install_script_names": [],
+        "exact_pins_found": 0,
+        "unresolved_entries": 0,
+        "pins_checked": 0,
+        "known_advisory_matches": null
+      },
+      "errors": []
+    },
+    {
+      "repo": "Menci/Floway",
+      "url": "https://github.com/Menci/Floway",
+      "checked": "2026-12-12T22:26:57.697843+00:00",
+      "status": "Review required",
+      "notes": [
+        "npm install lifecycle hooks are declared; inspect before installation.",
+        "Published advisories match one or more checked dependency versions; review upgrades before use.",
+        "Some dependency entries were outside the supported or bounded review."
+      ],
+      "checks": {
+        "license": "MIT",
+        "last_push": "2026-12-12T22:20:39Z",
+        "archived": false,
+        "stars": 105,
+        "root_files": 29,
+        "security_policy_root": false,
+        "dependency_manifests": [
+          "package.json",
+          "pnpm-lock.yaml"
+        ],
+        "install_script_names": [],
+        "npm_lifecycle_hooks": [
+          "prepare"
+        ],
+        "exact_pins_found": 9,
+        "unresolved_entries": 9,
+        "pins_checked": 9,
+        "known_advisory_matches": 1
+      },
+      "errors": []
+    },
+    {
+      "repo": "gents-ai/gents",
+      "url": "https://github.com/gents-ai/gents",
+      "checked": "2026-12-12T22:26:57.697843+00:00",
+      "status": "Limited checks completed",
+      "notes": [],
+      "checks": {
+        "license": "Apache-2.0",
+        "last_push": "2026-12-12T22:26:29Z",
+        "archived": false,
+        "stars": 29,
+        "root_files": 27,
+        "security_policy_root": false,
+        "dependency_manifests": [
+          "Cargo.lock",
+          "Cargo.toml",
+          "package-lock.json",
+          "package.json"
+        ],
+        "install_script_names": [],
+        "npm_lifecycle_hooks": [],
+        "exact_pins_found": 1,
+        "unresolved_entries": 0,
+        "pins_checked": 1,
         "known_advisory_matches": 0
       },
       "errors": []
