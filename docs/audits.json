@@ -1,6 +1,6 @@
 {
-  "updated": "2026-12-12T22:26:57.697843+00:00",
-  "eligible": 196,
+  "updated": "2026-12-13T13:35:29.607314+00:00",
+  "eligible": 197,
   "audits": [
     {
       "repo": "CodebuffAI/freebuff",
@@ -901,7 +901,7 @@
     {
       "repo": "ashlrai/phantom",
       "url": "https://github.com/ashlrai/phantom",
-      "checked": "2026-11-22T11:33:07.482905+00:00",
+      "checked": "2026-12-13T13:35:29.607314+00:00",
       "status": "Review required",
       "notes": [
         "Review installer scripts before running them.",
@@ -909,10 +909,10 @@
       ],
       "checks": {
         "license": "MIT",
-        "last_push": "2026-11-22T11:27:35Z",
+        "last_push": "2026-12-13T13:28:05Z",
         "archived": false,
-        "stars": 6,
-        "root_files": 103,
+        "stars": 10,
+        "root_files": 119,
         "security_policy_root": true,
         "dependency_manifests": [
           "package-lock.json",
@@ -920,6 +920,7 @@
           "pnpm-lock.yaml"
         ],
         "install_script_names": [
+          "install.ps1",
           "install.sh"
         ],
         "npm_lifecycle_hooks": [],
@@ -1497,17 +1498,17 @@
     {
       "repo": "reylosql/reylo",
       "url": "https://github.com/reylosql/reylo",
-      "checked": "2026-11-22T19:49:02.856006+00:00",
+      "checked": "2026-12-13T13:35:29.607314+00:00",
       "status": "Review required",
       "notes": [
         "Some dependency entries were outside the supported or bounded review."
       ],
       "checks": {
         "license": "MIT",
-        "last_push": "2026-11-22T19:48:33Z",
+        "last_push": "2026-12-13T04:22:29Z",
         "archived": false,
-        "stars": 1621,
-        "root_files": 29,
+        "stars": 1947,
+        "root_files": 33,
         "security_policy_root": false,
         "dependency_manifests": [
           "Cargo.lock",
@@ -1517,9 +1518,9 @@
         ],
         "install_script_names": [],
         "npm_lifecycle_hooks": [],
-        "exact_pins_found": 9,
+        "exact_pins_found": 14,
         "unresolved_entries": 3,
-        "pins_checked": 9,
+        "pins_checked": 14,
         "known_advisory_matches": 0
       },
       "errors": []
@@ -14069,6 +14070,287 @@
         "unresolved_entries": 0,
         "pins_checked": 1,
         "known_advisory_matches": 0
+      },
+      "errors": []
+    },
+    {
+      "repo": "matrixmapai/OpenABCode",
+      "url": "https://github.com/matrixmapai/OpenABCode",
+      "checked": "2026-12-13T13:35:29.607314+00:00",
+      "status": "Review required",
+      "notes": [
+        "npm install lifecycle hooks are declared; inspect before installation."
+      ],
+      "checks": {
+        "license": "AGPL-3.0",
+        "last_push": "2026-12-13T13:34:24Z",
+        "archived": false,
+        "stars": 493,
+        "root_files": 25,
+        "security_policy_root": true,
+        "dependency_manifests": [
+          "package-lock.json",
+          "package.json"
+        ],
+        "install_script_names": [],
+        "npm_lifecycle_hooks": [
+          "prepare"
+        ],
+        "exact_pins_found": 10,
+        "unresolved_entries": 0,
+        "pins_checked": 10,
+        "known_advisory_matches": 0
+      },
+      "errors": []
+    },
+    {
+      "repo": "LibreChat-AI/LibreChat",
+      "url": "https://github.com/LibreChat-AI/LibreChat",
+      "checked": "2026-12-13T13:35:29.607314+00:00",
+      "status": "Review required",
+      "notes": [
+        "npm install lifecycle hooks are declared; inspect before installation.",
+        "Some dependency entries were outside the supported or bounded review."
+      ],
+      "checks": {
+        "license": "MIT",
+        "last_push": "2026-12-13T13:28:26Z",
+        "archived": false,
+        "stars": 48156,
+        "root_files": 61,
+        "security_policy_root": false,
+        "dependency_manifests": [
+          "package-lock.json",
+          "package.json"
+        ],
+        "install_script_names": [],
+        "npm_lifecycle_hooks": [
+          "prepare"
+        ],
+        "exact_pins_found": 7,
+        "unresolved_entries": 30,
+        "pins_checked": 7,
+        "known_advisory_matches": 0
+      },
+      "errors": []
+    },
+    {
+      "repo": "kubai087/kubai-icons",
+      "url": "https://github.com/kubai087/kubai-icons",
+      "checked": "2026-12-13T13:35:29.607314+00:00",
+      "status": "Review required",
+      "notes": [
+        "License needs manual review.",
+        "Some dependency entries were outside the supported or bounded review."
+      ],
+      "checks": {
+        "license": "NOASSERTION",
+        "last_push": "2026-12-13T13:31:49Z",
+        "archived": false,
+        "stars": 2018,
+        "root_files": 33,
+        "security_policy_root": true,
+        "dependency_manifests": [
+          "package-lock.json",
+          "package.json"
+        ],
+        "install_script_names": [],
+        "npm_lifecycle_hooks": [],
+        "exact_pins_found": 4,
+        "unresolved_entries": 11,
+        "pins_checked": 4,
+        "known_advisory_matches": 0
+      },
+      "errors": []
+    },
+    {
+      "repo": "monotykamary/reflex",
+      "url": "https://github.com/monotykamary/reflex",
+      "checked": "2026-12-13T13:35:29.607314+00:00",
+      "status": "Review required",
+      "notes": [
+        "No exact dependency versions checked; lockfiles and transitive dependencies are not covered."
+      ],
+      "checks": {
+        "license": "MIT",
+        "last_push": "2026-12-13T13:35:22Z",
+        "archived": false,
+        "stars": 17,
+        "root_files": 14,
+        "security_policy_root": false,
+        "dependency_manifests": [],
+        "install_script_names": [],
+        "exact_pins_found": 0,
+        "unresolved_entries": 0,
+        "pins_checked": 0,
+        "known_advisory_matches": null
+      },
+      "errors": []
+    },
+    {
+      "repo": "BillJr99/pi-openai-compat",
+      "url": "https://github.com/BillJr99/pi-openai-compat",
+      "checked": "2026-12-13T13:35:29.607314+00:00",
+      "status": "Review required",
+      "notes": [
+        "License needs manual review.",
+        "No exact dependency versions checked; lockfiles and transitive dependencies are not covered.",
+        "Some dependency entries were outside the supported or bounded review."
+      ],
+      "checks": {
+        "license": "Not detected",
+        "last_push": "2026-12-13T13:28:53Z",
+        "archived": false,
+        "stars": 9,
+        "root_files": 8,
+        "security_policy_root": false,
+        "dependency_manifests": [
+          "package.json"
+        ],
+        "install_script_names": [],
+        "npm_lifecycle_hooks": [],
+        "exact_pins_found": 0,
+        "unresolved_entries": 4,
+        "pins_checked": 0,
+        "known_advisory_matches": null
+      },
+      "errors": []
+    },
+    {
+      "repo": "idavidov13/agentic-playwright",
+      "url": "https://github.com/idavidov13/agentic-playwright",
+      "checked": "2026-12-13T13:35:29.607314+00:00",
+      "status": "Review required",
+      "notes": [
+        "npm install lifecycle hooks are declared; inspect before installation.",
+        "No exact dependency versions checked; lockfiles and transitive dependencies are not covered.",
+        "Some dependency entries were outside the supported or bounded review."
+      ],
+      "checks": {
+        "license": "MIT",
+        "last_push": "2026-12-13T13:33:02Z",
+        "archived": false,
+        "stars": 322,
+        "root_files": 42,
+        "security_policy_root": true,
+        "dependency_manifests": [
+          "package-lock.json",
+          "package.json"
+        ],
+        "install_script_names": [],
+        "npm_lifecycle_hooks": [
+          "postinstall"
+        ],
+        "exact_pins_found": 0,
+        "unresolved_entries": 17,
+        "pins_checked": 0,
+        "known_advisory_matches": null
+      },
+      "errors": []
+    },
+    {
+      "repo": "coddy-project/coddy-agent",
+      "url": "https://github.com/coddy-project/coddy-agent",
+      "checked": "2026-12-13T13:35:29.607314+00:00",
+      "status": "Review required",
+      "notes": [
+        "No exact dependency versions checked; lockfiles and transitive dependencies are not covered."
+      ],
+      "checks": {
+        "license": "MIT",
+        "last_push": "2026-12-13T13:32:36Z",
+        "archived": false,
+        "stars": 224,
+        "root_files": 39,
+        "security_policy_root": false,
+        "dependency_manifests": [
+          "go.mod",
+          "go.sum",
+          "package-lock.json"
+        ],
+        "install_script_names": [],
+        "exact_pins_found": 0,
+        "unresolved_entries": 0,
+        "pins_checked": 0,
+        "known_advisory_matches": null
+      },
+      "errors": []
+    },
+    {
+      "repo": "loophalt/hukix",
+      "url": "https://github.com/loophalt/hukix",
+      "checked": "2026-12-13T13:35:29.607314+00:00",
+      "status": "Review required",
+      "notes": [
+        "No exact dependency versions checked; lockfiles and transitive dependencies are not covered."
+      ],
+      "checks": {
+        "license": "MIT",
+        "last_push": "2026-12-13T13:29:54Z",
+        "archived": false,
+        "stars": 25,
+        "root_files": 19,
+        "security_policy_root": false,
+        "dependency_manifests": [
+          "pyproject.toml"
+        ],
+        "install_script_names": [],
+        "exact_pins_found": 0,
+        "unresolved_entries": 0,
+        "pins_checked": 0,
+        "known_advisory_matches": null
+      },
+      "errors": []
+    },
+    {
+      "repo": "qubittool/qubittool",
+      "url": "https://github.com/qubittool/qubittool",
+      "checked": "2026-12-13T13:35:29.607314+00:00",
+      "status": "Review required",
+      "notes": [
+        "No exact dependency versions checked; lockfiles and transitive dependencies are not covered."
+      ],
+      "checks": {
+        "license": "Apache-2.0",
+        "last_push": "2026-12-13T13:30:38Z",
+        "archived": false,
+        "stars": 7,
+        "root_files": 22,
+        "security_policy_root": false,
+        "dependency_manifests": [],
+        "install_script_names": [],
+        "exact_pins_found": 0,
+        "unresolved_entries": 0,
+        "pins_checked": 0,
+        "known_advisory_matches": null
+      },
+      "errors": []
+    },
+    {
+      "repo": "carrick-tools/carrick",
+      "url": "https://github.com/carrick-tools/carrick",
+      "checked": "2026-12-13T13:35:29.607314+00:00",
+      "status": "Review required",
+      "notes": [
+        "License needs manual review.",
+        "No exact dependency versions checked; lockfiles and transitive dependencies are not covered."
+      ],
+      "checks": {
+        "license": "NOASSERTION",
+        "last_push": "2026-12-13T05:07:00Z",
+        "archived": false,
+        "stars": 6,
+        "root_files": 30,
+        "security_policy_root": true,
+        "dependency_manifests": [
+          "Cargo.lock",
+          "Cargo.toml"
+        ],
+        "install_script_names": [],
+        "exact_pins_found": 0,
+        "unresolved_entries": 0,
+        "pins_checked": 0,
+        "known_advisory_matches": null
       },
       "errors": []
     }
