@@ -1,6 +1,6 @@
 {
-  "updated": "2026-12-13T13:35:29.607314+00:00",
-  "eligible": 197,
+  "updated": "2026-12-14T05:44:24.961093+00:00",
+  "eligible": 198,
   "audits": [
     {
       "repo": "CodebuffAI/freebuff",
@@ -2766,7 +2766,7 @@
     {
       "repo": "open-mercato/cezar",
       "url": "https://github.com/open-mercato/cezar",
-      "checked": "2026-11-24T13:55:03.378325+00:00",
+      "checked": "2026-12-14T05:44:24.961093+00:00",
       "status": "Review required",
       "notes": [
         "No exact dependency versions checked; lockfiles and transitive dependencies are not covered.",
@@ -2774,10 +2774,10 @@
       ],
       "checks": {
         "license": "MIT",
-        "last_push": "2026-11-24T13:49:15Z",
+        "last_push": "2026-12-14T05:35:47Z",
         "archived": false,
-        "stars": 1141,
-        "root_files": 36,
+        "stars": 1251,
+        "root_files": 38,
         "security_policy_root": true,
         "dependency_manifests": [
           "package-lock.json",
@@ -2823,7 +2823,7 @@
     {
       "repo": "langfuse/langfuse",
       "url": "https://github.com/langfuse/langfuse",
-      "checked": "2026-11-24T13:55:03.378325+00:00",
+      "checked": "2026-12-14T05:44:24.961093+00:00",
       "status": "Review required",
       "notes": [
         "License needs manual review.",
@@ -2832,9 +2832,9 @@
       ],
       "checks": {
         "license": "NOASSERTION",
-        "last_push": "2026-11-24T13:53:50Z",
+        "last_push": "2026-12-14T05:32:15Z",
         "archived": false,
-        "stars": 37792,
+        "stars": 38563,
         "root_files": 51,
         "security_policy_root": true,
         "dependency_manifests": [
@@ -2920,17 +2920,17 @@
     {
       "repo": "Nimbleway/webrouter",
       "url": "https://github.com/Nimbleway/webrouter",
-      "checked": "2026-11-24T13:55:03.378325+00:00",
+      "checked": "2026-12-14T05:44:24.961093+00:00",
       "status": "Review required",
       "notes": [
         "Some dependency entries were outside the supported or bounded review."
       ],
       "checks": {
         "license": "Apache-2.0",
-        "last_push": "2026-11-24T13:51:41Z",
+        "last_push": "2026-12-13T13:36:14Z",
         "archived": false,
-        "stars": 857,
-        "root_files": 36,
+        "stars": 1565,
+        "root_files": 38,
         "security_policy_root": true,
         "dependency_manifests": [
           "pyproject.toml",
@@ -2938,7 +2938,7 @@
           "uv.lock"
         ],
         "install_script_names": [],
-        "exact_pins_found": 83,
+        "exact_pins_found": 84,
         "unresolved_entries": 12,
         "pins_checked": 40,
         "known_advisory_matches": 0
@@ -3110,7 +3110,7 @@
     {
       "repo": "openai/codex",
       "url": "https://github.com/openai/codex",
-      "checked": "2026-11-24T23:56:48.272398+00:00",
+      "checked": "2026-12-14T05:44:24.961093+00:00",
       "status": "Review required",
       "notes": [
         "No exact dependency versions checked; lockfiles and transitive dependencies are not covered.",
@@ -3118,9 +3118,9 @@
       ],
       "checks": {
         "license": "Apache-2.0",
-        "last_push": "2026-11-24T23:56:43Z",
+        "last_push": "2026-12-14T03:17:53Z",
         "archived": false,
-        "stars": 136333,
+        "stars": 138333,
         "root_files": 45,
         "security_policy_root": true,
         "dependency_manifests": [
@@ -3251,7 +3251,7 @@
     {
       "repo": "paperclipai/paperclip",
       "url": "https://github.com/paperclipai/paperclip",
-      "checked": "2026-11-24T23:56:48.272398+00:00",
+      "checked": "2026-12-14T05:44:24.961093+00:00",
       "status": "Review required",
       "notes": [
         "npm install lifecycle hooks are declared; inspect before installation.",
@@ -3259,9 +3259,9 @@
       ],
       "checks": {
         "license": "MIT",
-        "last_push": "2026-11-24T23:56:17Z",
+        "last_push": "2026-12-14T05:41:20Z",
         "archived": false,
-        "stars": 116741,
+        "stars": 121662,
         "root_files": 51,
         "security_policy_root": true,
         "dependency_manifests": [
@@ -14345,6 +14345,198 @@
         "dependency_manifests": [
           "Cargo.lock",
           "Cargo.toml"
+        ],
+        "install_script_names": [],
+        "exact_pins_found": 0,
+        "unresolved_entries": 0,
+        "pins_checked": 0,
+        "known_advisory_matches": null
+      },
+      "errors": []
+    },
+    {
+      "repo": "Alishahryar1/free-claude-code",
+      "url": "https://github.com/Alishahryar1/free-claude-code",
+      "checked": "2026-12-14T05:44:24.961093+00:00",
+      "status": "Review required",
+      "notes": [
+        "License needs manual review.",
+        "No exact dependency versions checked; lockfiles and transitive dependencies are not covered."
+      ],
+      "checks": {
+        "license": "NOASSERTION",
+        "last_push": "2026-12-14T05:39:40Z",
+        "archived": false,
+        "stars": 79540,
+        "root_files": 15,
+        "security_policy_root": false,
+        "dependency_manifests": [
+          "pyproject.toml",
+          "uv.lock"
+        ],
+        "install_script_names": [],
+        "exact_pins_found": 0,
+        "unresolved_entries": 0,
+        "pins_checked": 0,
+        "known_advisory_matches": null
+      },
+      "errors": []
+    },
+    {
+      "repo": "katipally/openlive",
+      "url": "https://github.com/katipally/openlive",
+      "checked": "2026-12-14T05:44:24.961093+00:00",
+      "status": "Review required",
+      "notes": [
+        "No exact dependency versions checked; lockfiles and transitive dependencies are not covered.",
+        "Some dependency entries were outside the supported or bounded review."
+      ],
+      "checks": {
+        "license": "Apache-2.0",
+        "last_push": "2026-12-14T05:38:01Z",
+        "archived": false,
+        "stars": 436,
+        "root_files": 23,
+        "security_policy_root": false,
+        "dependency_manifests": [
+          "package.json",
+          "pnpm-lock.yaml"
+        ],
+        "install_script_names": [],
+        "npm_lifecycle_hooks": [],
+        "exact_pins_found": 0,
+        "unresolved_entries": 4,
+        "pins_checked": 0,
+        "known_advisory_matches": null
+      },
+      "errors": []
+    },
+    {
+      "repo": "qybaihe/bla",
+      "url": "https://github.com/qybaihe/bla",
+      "checked": "2026-12-14T05:44:24.961093+00:00",
+      "status": "Review required",
+      "notes": [
+        "No exact dependency versions checked; lockfiles and transitive dependencies are not covered.",
+        "Some dependency entries were outside the supported or bounded review."
+      ],
+      "checks": {
+        "license": "MIT",
+        "last_push": "2026-12-14T05:43:54Z",
+        "archived": false,
+        "stars": 8801,
+        "root_files": 31,
+        "security_policy_root": true,
+        "dependency_manifests": [
+          "package-lock.json",
+          "package.json"
+        ],
+        "install_script_names": [],
+        "npm_lifecycle_hooks": [],
+        "exact_pins_found": 0,
+        "unresolved_entries": 10,
+        "pins_checked": 0,
+        "known_advisory_matches": null
+      },
+      "errors": []
+    },
+    {
+      "repo": "c-w-z/commit-decision-record",
+      "url": "https://github.com/c-w-z/commit-decision-record",
+      "checked": "2026-12-14T05:44:24.961093+00:00",
+      "status": "Review required",
+      "notes": [
+        "No exact dependency versions checked; lockfiles and transitive dependencies are not covered."
+      ],
+      "checks": {
+        "license": "MIT",
+        "last_push": "2026-12-14T05:36:38Z",
+        "archived": false,
+        "stars": 8,
+        "root_files": 15,
+        "security_policy_root": true,
+        "dependency_manifests": [],
+        "install_script_names": [],
+        "exact_pins_found": 0,
+        "unresolved_entries": 0,
+        "pins_checked": 0,
+        "known_advisory_matches": null
+      },
+      "errors": []
+    },
+    {
+      "repo": "maxmutov-nuriddin/claude-kit",
+      "url": "https://github.com/maxmutov-nuriddin/claude-kit",
+      "checked": "2026-12-14T05:44:24.961093+00:00",
+      "status": "Review required",
+      "notes": [
+        "Review installer scripts before running them.",
+        "No exact dependency versions checked; lockfiles and transitive dependencies are not covered."
+      ],
+      "checks": {
+        "license": "MIT",
+        "last_push": "2026-12-14T05:37:31Z",
+        "archived": false,
+        "stars": 7,
+        "root_files": 6,
+        "security_policy_root": false,
+        "dependency_manifests": [],
+        "install_script_names": [
+          "INSTALL.md"
+        ],
+        "exact_pins_found": 0,
+        "unresolved_entries": 0,
+        "pins_checked": 0,
+        "known_advisory_matches": null
+      },
+      "errors": []
+    },
+    {
+      "repo": "OpenPredicate/open-predicate",
+      "url": "https://github.com/OpenPredicate/open-predicate",
+      "checked": "2026-12-14T05:44:24.961093+00:00",
+      "status": "Review required",
+      "notes": [
+        "No exact dependency versions checked; lockfiles and transitive dependencies are not covered.",
+        "Some dependency entries were outside the supported or bounded review."
+      ],
+      "checks": {
+        "license": "MIT",
+        "last_push": "2026-12-14T05:43:45Z",
+        "archived": false,
+        "stars": 7,
+        "root_files": 29,
+        "security_policy_root": true,
+        "dependency_manifests": [
+          "package-lock.json",
+          "package.json"
+        ],
+        "install_script_names": [],
+        "npm_lifecycle_hooks": [],
+        "exact_pins_found": 0,
+        "unresolved_entries": 2,
+        "pins_checked": 0,
+        "known_advisory_matches": null
+      },
+      "errors": []
+    },
+    {
+      "repo": "AdilShamim8/Harness-Engineering",
+      "url": "https://github.com/AdilShamim8/Harness-Engineering",
+      "checked": "2026-12-14T05:44:24.961093+00:00",
+      "status": "Review required",
+      "notes": [
+        "No exact dependency versions checked; lockfiles and transitive dependencies are not covered."
+      ],
+      "checks": {
+        "license": "MIT",
+        "last_push": "2026-12-14T05:41:04Z",
+        "archived": false,
+        "stars": 6,
+        "root_files": 35,
+        "security_policy_root": true,
+        "dependency_manifests": [
+          "pyproject.toml"
         ],
         "install_script_names": [],
         "exact_pins_found": 0,
