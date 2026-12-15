@@ -1,23 +1,9 @@
 {
-  "updated": "2026-12-14T05:44:27.608797+00:00",
+  "updated": "2026-12-15T02:07:09.739403+00:00",
   "feeds": {
     "Remote OK": {
-      "last_attempt": "2026-12-14T05:44:27.608797+00:00",
+      "last_attempt": "2026-12-15T02:07:09.739403+00:00",
       "jobs": [
-        {
-          "title": "Member Support Specialist",
-          "company": "Lyra Health",
-          "url": "https://remoteOK.com/remote-jobs/remote-member-support-specialist-lyra-health-1138886",
-          "source": "Remote OK",
-          "location": "US Only",
-          "eligibility": "Check region",
-          "categories": [
-            "Virtual assistant"
-          ],
-          "posted": "2026-12-12T00:00:11+00:00",
-          "salary": "49920\u201349920 (units per listing)",
-          "kind": ""
-        },
         {
           "title": "Executive Business Partner (Executive Assistant)",
           "company": "The Nielsen Company",
@@ -146,11 +132,11 @@
           "kind": ""
         }
       ],
-      "last_success": "2026-12-14T05:44:27.608797+00:00",
+      "last_success": "2026-12-15T02:07:09.739403+00:00",
       "error": null
     },
     "Remotive": {
-      "last_attempt": "2026-12-14T05:44:27.608797+00:00",
+      "last_attempt": "2026-12-15T02:07:09.739403+00:00",
       "jobs": [
         {
           "title": "Remote Office Assistant",
@@ -223,7 +209,7 @@
           "kind": "contract"
         }
       ],
-      "last_success": "2026-12-14T05:44:27.608797+00:00",
+      "last_success": "2026-12-15T02:07:09.739403+00:00",
       "error": null
     }
   },
@@ -310,20 +296,6 @@
       ],
       "posted": "2026-12-09T16:00:06+00:00",
       "salary": "Not stated",
-      "kind": ""
-    },
-    {
-      "title": "Member Support Specialist",
-      "company": "Lyra Health",
-      "url": "https://remoteOK.com/remote-jobs/remote-member-support-specialist-lyra-health-1138886",
-      "source": "Remote OK",
-      "location": "US Only",
-      "eligibility": "Check region",
-      "categories": [
-        "Virtual assistant"
-      ],
-      "posted": "2026-12-12T00:00:11+00:00",
-      "salary": "49920\u201349920 (units per listing)",
       "kind": ""
     },
     {
