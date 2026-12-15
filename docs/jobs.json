@@ -1,20 +1,62 @@
 {
-  "updated": "2026-12-15T02:07:09.739403+00:00",
+  "updated": "2026-12-15T23:24:56.710179+00:00",
   "feeds": {
     "Remote OK": {
-      "last_attempt": "2026-12-15T02:07:09.739403+00:00",
+      "last_attempt": "2026-12-15T23:24:56.710179+00:00",
       "jobs": [
         {
-          "title": "Executive Business Partner (Executive Assistant)",
-          "company": "The Nielsen Company",
-          "url": "https://remoteOK.com/remote-jobs/remote-executive-business-partner-executive-assistant-the-nielsen-company-1138883",
+          "title": "Site Activation Specialist II - Sponsor Dedicated (Pfizer)",
+          "company": "Syneos Health",
+          "url": "https://remoteOK.com/remote-jobs/remote-site-activation-specialist-ii-sponsor-dedicated-pfizer-syneos-health-1138924",
           "source": "Remote OK",
           "location": "US Only",
           "eligibility": "Check region",
           "categories": [
             "Virtual assistant"
           ],
-          "posted": "2026-12-11T20:40:07+00:00",
+          "posted": "2026-12-14T11:00:23+00:00",
+          "salary": "Not stated",
+          "kind": ""
+        },
+        {
+          "title": "VP Sales, Audit Workflow",
+          "company": "Thomson Reuters",
+          "url": "https://remoteOK.com/remote-jobs/remote-vp-sales-audit-workflow-thomson-reuters-1138923",
+          "source": "Remote OK",
+          "location": "US Only",
+          "eligibility": "Check region",
+          "categories": [
+            "Virtual assistant"
+          ],
+          "posted": "2026-12-14T10:40:45+00:00",
+          "salary": "Not stated",
+          "kind": ""
+        },
+        {
+          "title": "Employee Wellness Specialist",
+          "company": "Syneos Health",
+          "url": "https://remoteOK.com/remote-jobs/remote-employee-wellness-specialist-syneos-health-1138921",
+          "source": "Remote OK",
+          "location": "Asia",
+          "eligibility": "Potential PH match",
+          "categories": [
+            "Virtual assistant"
+          ],
+          "posted": "2026-12-14T10:00:22+00:00",
+          "salary": "Not stated",
+          "kind": ""
+        },
+        {
+          "title": "Current Openings",
+          "company": "Remote Raven",
+          "url": "https://remoteOK.com/remote-jobs/remote-current-openings-remote-raven-1138916",
+          "source": "Remote OK",
+          "location": "Not stated",
+          "eligibility": "Location unclear",
+          "categories": [
+            "Virtual assistant"
+          ],
+          "posted": "2026-12-14T08:00:53+00:00",
           "salary": "Not stated",
           "kind": ""
         },
@@ -88,55 +130,13 @@
           "posted": "2026-12-09T16:00:06+00:00",
           "salary": "Not stated",
           "kind": ""
-        },
-        {
-          "title": "Transformation Analyst",
-          "company": "Onit",
-          "url": "https://remoteOK.com/remote-jobs/remote-transformation-analyst-onit-1138790",
-          "source": "Remote OK",
-          "location": "US Only",
-          "eligibility": "Check region",
-          "categories": [
-            "Virtual assistant"
-          ],
-          "posted": "2026-12-09T00:40:18+00:00",
-          "salary": "93000\u2013120000 (units per listing)",
-          "kind": ""
-        },
-        {
-          "title": "People & Organizational Researcher",
-          "company": "Veeva Systems",
-          "url": "https://remoteOK.com/remote-jobs/remote-people-organizational-researcher-veeva-systems-1138787",
-          "source": "Remote OK",
-          "location": "US Only",
-          "eligibility": "Check region",
-          "categories": [
-            "Virtual assistant"
-          ],
-          "posted": "2026-12-09T00:00:21+00:00",
-          "salary": "Not stated",
-          "kind": ""
-        },
-        {
-          "title": "Player Experience Coordinator",
-          "company": "TransPerfect",
-          "url": "https://remoteOK.com/remote-jobs/remote-player-experience-coordinator-transperfect-1138776",
-          "source": "Remote OK",
-          "location": "US Only",
-          "eligibility": "Check region",
-          "categories": [
-            "Virtual assistant"
-          ],
-          "posted": "2026-12-08T17:00:24+00:00",
-          "salary": "Not stated",
-          "kind": ""
         }
       ],
-      "last_success": "2026-12-15T02:07:09.739403+00:00",
+      "last_success": "2026-12-15T23:24:56.710179+00:00",
       "error": null
     },
     "Remotive": {
-      "last_attempt": "2026-12-15T02:07:09.739403+00:00",
+      "last_attempt": "2026-12-15T23:24:56.710179+00:00",
       "jobs": [
         {
           "title": "Remote Office Assistant",
@@ -209,11 +209,25 @@
           "kind": "contract"
         }
       ],
-      "last_success": "2026-12-15T02:07:09.739403+00:00",
+      "last_success": "2026-12-15T23:24:56.710179+00:00",
       "error": null
     }
   },
   "jobs": [
+    {
+      "title": "Employee Wellness Specialist",
+      "company": "Syneos Health",
+      "url": "https://remoteOK.com/remote-jobs/remote-employee-wellness-specialist-syneos-health-1138921",
+      "source": "Remote OK",
+      "location": "Asia",
+      "eligibility": "Potential PH match",
+      "categories": [
+        "Virtual assistant"
+      ],
+      "posted": "2026-12-14T10:00:22+00:00",
+      "salary": "Not stated",
+      "kind": ""
+    },
     {
       "title": "Remote Office Assistant",
       "company": "Coalition Technologies ",
@@ -241,6 +255,20 @@
       "posted": "2026-12-02T20:02:27",
       "salary": "$20k -$35k",
       "kind": "freelance"
+    },
+    {
+      "title": "Current Openings",
+      "company": "Remote Raven",
+      "url": "https://remoteOK.com/remote-jobs/remote-current-openings-remote-raven-1138916",
+      "source": "Remote OK",
+      "location": "Not stated",
+      "eligibility": "Location unclear",
+      "categories": [
+        "Virtual assistant"
+      ],
+      "posted": "2026-12-14T08:00:53+00:00",
+      "salary": "Not stated",
+      "kind": ""
     },
     {
       "title": "Business Operations & Admin Coordinator",
@@ -299,16 +327,30 @@
       "kind": ""
     },
     {
-      "title": "Executive Business Partner (Executive Assistant)",
-      "company": "The Nielsen Company",
-      "url": "https://remoteOK.com/remote-jobs/remote-executive-business-partner-executive-assistant-the-nielsen-company-1138883",
+      "title": "Site Activation Specialist II - Sponsor Dedicated (Pfizer)",
+      "company": "Syneos Health",
+      "url": "https://remoteOK.com/remote-jobs/remote-site-activation-specialist-ii-sponsor-dedicated-pfizer-syneos-health-1138924",
       "source": "Remote OK",
       "location": "US Only",
       "eligibility": "Check region",
       "categories": [
         "Virtual assistant"
       ],
-      "posted": "2026-12-11T20:40:07+00:00",
+      "posted": "2026-12-14T11:00:23+00:00",
+      "salary": "Not stated",
+      "kind": ""
+    },
+    {
+      "title": "VP Sales, Audit Workflow",
+      "company": "Thomson Reuters",
+      "url": "https://remoteOK.com/remote-jobs/remote-vp-sales-audit-workflow-thomson-reuters-1138923",
+      "source": "Remote OK",
+      "location": "US Only",
+      "eligibility": "Check region",
+      "categories": [
+        "Virtual assistant"
+      ],
+      "posted": "2026-12-14T10:40:45+00:00",
       "salary": "Not stated",
       "kind": ""
     },
@@ -338,48 +380,6 @@
         "Web & tech"
       ],
       "posted": "2026-12-10T00:00:25+00:00",
-      "salary": "Not stated",
-      "kind": ""
-    },
-    {
-      "title": "Transformation Analyst",
-      "company": "Onit",
-      "url": "https://remoteOK.com/remote-jobs/remote-transformation-analyst-onit-1138790",
-      "source": "Remote OK",
-      "location": "US Only",
-      "eligibility": "Check region",
-      "categories": [
-        "Virtual assistant"
-      ],
-      "posted": "2026-12-09T00:40:18+00:00",
-      "salary": "93000\u2013120000 (units per listing)",
-      "kind": ""
-    },
-    {
-      "title": "People & Organizational Researcher",
-      "company": "Veeva Systems",
-      "url": "https://remoteOK.com/remote-jobs/remote-people-organizational-researcher-veeva-systems-1138787",
-      "source": "Remote OK",
-      "location": "US Only",
-      "eligibility": "Check region",
-      "categories": [
-        "Virtual assistant"
-      ],
-      "posted": "2026-12-09T00:00:21+00:00",
-      "salary": "Not stated",
-      "kind": ""
-    },
-    {
-      "title": "Player Experience Coordinator",
-      "company": "TransPerfect",
-      "url": "https://remoteOK.com/remote-jobs/remote-player-experience-coordinator-transperfect-1138776",
-      "source": "Remote OK",
-      "location": "US Only",
-      "eligibility": "Check region",
-      "categories": [
-        "Virtual assistant"
-      ],
-      "posted": "2026-12-08T17:00:24+00:00",
       "salary": "Not stated",
       "kind": ""
     },

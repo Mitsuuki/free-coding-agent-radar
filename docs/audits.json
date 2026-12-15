@@ -1,6 +1,6 @@
 {
-  "updated": "2026-12-15T02:07:05.883272+00:00",
-  "eligible": 195,
+  "updated": "2026-12-15T23:24:54.056427+00:00",
+  "eligible": 194,
   "audits": [
     {
       "repo": "CodebuffAI/freebuff",
@@ -4116,17 +4116,17 @@
     {
       "repo": "thedotmack/claude-mem",
       "url": "https://github.com/thedotmack/claude-mem",
-      "checked": "2026-11-26T03:38:47.953293+00:00",
+      "checked": "2026-12-15T23:24:54.056427+00:00",
       "status": "Review required",
       "notes": [
         "Some dependency entries were outside the supported or bounded review."
       ],
       "checks": {
         "license": "Apache-2.0",
-        "last_push": "2026-11-26T03:36:05Z",
+        "last_push": "2026-12-15T23:12:33Z",
         "archived": false,
-        "stars": 119802,
-        "root_files": 41,
+        "stars": 123027,
+        "root_files": 42,
         "security_policy_root": false,
         "dependency_manifests": [
           "package.json"
@@ -4134,7 +4134,7 @@
         "install_script_names": [],
         "npm_lifecycle_hooks": [],
         "exact_pins_found": 4,
-        "unresolved_entries": 56,
+        "unresolved_entries": 59,
         "pins_checked": 4,
         "known_advisory_matches": 0
       },
@@ -4514,17 +4514,17 @@
     {
       "repo": "fainir/most-capable-agent-system-prompt",
       "url": "https://github.com/fainir/most-capable-agent-system-prompt",
-      "checked": "2026-11-26T17:03:36.608561+00:00",
+      "checked": "2026-12-15T23:24:54.056427+00:00",
       "status": "Review required",
       "notes": [
         "No exact dependency versions checked; lockfiles and transitive dependencies are not covered."
       ],
       "checks": {
         "license": "MIT",
-        "last_push": "2026-11-26T17:00:27Z",
+        "last_push": "2026-12-15T23:07:18Z",
         "archived": false,
-        "stars": 890,
-        "root_files": 5,
+        "stars": 900,
+        "root_files": 6,
         "security_policy_root": false,
         "dependency_manifests": [],
         "install_script_names": [],
@@ -4724,16 +4724,16 @@
     {
       "repo": "amitshekhariitbhu/ai-engineering-course",
       "url": "https://github.com/amitshekhariitbhu/ai-engineering-course",
-      "checked": "2026-11-27T01:47:14.936402+00:00",
+      "checked": "2026-12-15T23:24:54.056427+00:00",
       "status": "Review required",
       "notes": [
         "No exact dependency versions checked; lockfiles and transitive dependencies are not covered."
       ],
       "checks": {
         "license": "Apache-2.0",
-        "last_push": "2026-11-27T01:41:56Z",
+        "last_push": "2026-12-15T12:54:36Z",
         "archived": false,
-        "stars": 790,
+        "stars": 852,
         "root_files": 4,
         "security_policy_root": false,
         "dependency_manifests": [],
@@ -4748,7 +4748,7 @@
     {
       "repo": "msmarkgu/RelayFreeLLM",
       "url": "https://github.com/msmarkgu/RelayFreeLLM",
-      "checked": "2026-11-27T01:47:14.936402+00:00",
+      "checked": "2026-12-15T23:24:54.056427+00:00",
       "status": "Review required",
       "notes": [
         "No exact dependency versions checked; lockfiles and transitive dependencies are not covered.",
@@ -4756,9 +4756,9 @@
       ],
       "checks": {
         "license": "MIT",
-        "last_push": "2026-11-26T21:38:01Z",
+        "last_push": "2026-11-27T22:07:47Z",
         "archived": false,
-        "stars": 177,
+        "stars": 179,
         "root_files": 13,
         "security_policy_root": false,
         "dependency_manifests": [
@@ -4775,7 +4775,7 @@
     {
       "repo": "ScriptedAlchemy/tracedecay",
       "url": "https://github.com/ScriptedAlchemy/tracedecay",
-      "checked": "2026-11-27T01:47:14.936402+00:00",
+      "checked": "2026-12-15T23:24:54.056427+00:00",
       "status": "Review required",
       "notes": [
         "Review installer scripts before running them.",
@@ -4784,9 +4784,9 @@
       ],
       "checks": {
         "license": "MIT",
-        "last_push": "2026-11-27T01:43:18Z",
+        "last_push": "2026-12-15T23:22:58Z",
         "archived": false,
-        "stars": 88,
+        "stars": 89,
         "root_files": 54,
         "security_policy_root": true,
         "dependency_manifests": [
@@ -14776,6 +14776,215 @@
         "unresolved_entries": 3,
         "pins_checked": 2,
         "known_advisory_matches": 0
+      },
+      "errors": []
+    },
+    {
+      "repo": "PurpleDoubleD/locally-uncensored",
+      "url": "https://github.com/PurpleDoubleD/locally-uncensored",
+      "checked": "2026-12-15T23:24:54.056427+00:00",
+      "status": "Review required",
+      "notes": [
+        "Review installer scripts before running them.",
+        "Some dependency entries were outside the supported or bounded review."
+      ],
+      "checks": {
+        "license": "AGPL-3.0",
+        "last_push": "2026-12-15T23:17:18Z",
+        "archived": false,
+        "stars": 9360,
+        "root_files": 46,
+        "security_policy_root": true,
+        "dependency_manifests": [
+          "package-lock.json",
+          "package.json"
+        ],
+        "install_script_names": [
+          "setup.bat",
+          "setup.ps1",
+          "setup.sh"
+        ],
+        "npm_lifecycle_hooks": [],
+        "exact_pins_found": 9,
+        "unresolved_entries": 40,
+        "pins_checked": 9,
+        "known_advisory_matches": 0
+      },
+      "errors": []
+    },
+    {
+      "repo": "bsimone0/vabs",
+      "url": "https://github.com/bsimone0/vabs",
+      "checked": "2026-12-15T23:24:54.056427+00:00",
+      "status": "Review required",
+      "notes": [
+        "Review installer scripts before running them.",
+        "No exact dependency versions checked; lockfiles and transitive dependencies are not covered.",
+        "Some dependency entries were outside the supported or bounded review."
+      ],
+      "checks": {
+        "license": "GPL-3.0",
+        "last_push": "2026-12-15T22:00:54Z",
+        "archived": false,
+        "stars": 11,
+        "root_files": 42,
+        "security_policy_root": true,
+        "dependency_manifests": [
+          "requirements.txt"
+        ],
+        "install_script_names": [
+          "install.ps1",
+          "setup.sh"
+        ],
+        "exact_pins_found": 0,
+        "unresolved_entries": 9,
+        "pins_checked": 0,
+        "known_advisory_matches": null
+      },
+      "errors": []
+    },
+    {
+      "repo": "sunglasses-dev/sunglasses",
+      "url": "https://github.com/sunglasses-dev/sunglasses",
+      "checked": "2026-12-15T23:24:54.056427+00:00",
+      "status": "Review required",
+      "notes": [
+        "Review installer scripts before running them.",
+        "No exact dependency versions checked; lockfiles and transitive dependencies are not covered."
+      ],
+      "checks": {
+        "license": "MIT",
+        "last_push": "2026-12-15T23:17:42Z",
+        "archived": false,
+        "stars": 11,
+        "root_files": 40,
+        "security_policy_root": true,
+        "dependency_manifests": [],
+        "install_script_names": [
+          "setup.py"
+        ],
+        "exact_pins_found": 0,
+        "unresolved_entries": 0,
+        "pins_checked": 0,
+        "known_advisory_matches": null
+      },
+      "errors": []
+    },
+    {
+      "repo": "LeandroDettmer/FiveDollars",
+      "url": "https://github.com/LeandroDettmer/FiveDollars",
+      "checked": "2026-12-15T23:24:54.056427+00:00",
+      "status": "Review required",
+      "notes": [
+        "License needs manual review.",
+        "No exact dependency versions checked; lockfiles and transitive dependencies are not covered."
+      ],
+      "checks": {
+        "license": "Not detected",
+        "last_push": "2026-12-15T23:23:57Z",
+        "archived": false,
+        "stars": 7,
+        "root_files": 12,
+        "security_policy_root": true,
+        "dependency_manifests": [],
+        "install_script_names": [],
+        "exact_pins_found": 0,
+        "unresolved_entries": 0,
+        "pins_checked": 0,
+        "known_advisory_matches": null
+      },
+      "errors": []
+    },
+    {
+      "repo": "kodustech/kodus-ai",
+      "url": "https://github.com/kodustech/kodus-ai",
+      "checked": "2026-12-15T23:24:54.056427+00:00",
+      "status": "Review required",
+      "notes": [
+        "License needs manual review.",
+        "npm install lifecycle hooks are declared; inspect before installation.",
+        "Some dependency entries were outside the supported or bounded review."
+      ],
+      "checks": {
+        "license": "NOASSERTION",
+        "last_push": "2026-12-15T23:17:20Z",
+        "archived": false,
+        "stars": 1728,
+        "root_files": 75,
+        "security_policy_root": false,
+        "dependency_manifests": [
+          "package.json",
+          "pnpm-lock.yaml"
+        ],
+        "install_script_names": [],
+        "npm_lifecycle_hooks": [
+          "preinstall",
+          "prepare"
+        ],
+        "exact_pins_found": 14,
+        "unresolved_entries": 154,
+        "pins_checked": 14,
+        "known_advisory_matches": 0
+      },
+      "errors": []
+    },
+    {
+      "repo": "CorvinLabs/CorvinOS",
+      "url": "https://github.com/CorvinLabs/CorvinOS",
+      "checked": "2026-12-15T23:24:54.056427+00:00",
+      "status": "Review required",
+      "notes": [
+        "Review installer scripts before running them.",
+        "No exact dependency versions checked; lockfiles and transitive dependencies are not covered.",
+        "Some dependency entries were outside the supported or bounded review."
+      ],
+      "checks": {
+        "license": "Apache-2.0",
+        "last_push": "2026-12-15T23:21:43Z",
+        "archived": false,
+        "stars": 26,
+        "root_files": 70,
+        "security_policy_root": true,
+        "dependency_manifests": [
+          "package-lock.json",
+          "package.json",
+          "pyproject.toml",
+          "uv.lock"
+        ],
+        "install_script_names": [
+          "install.ps1",
+          "install.sh"
+        ],
+        "npm_lifecycle_hooks": [],
+        "exact_pins_found": 0,
+        "unresolved_entries": 2,
+        "pins_checked": 0,
+        "known_advisory_matches": null
+      },
+      "errors": []
+    },
+    {
+      "repo": "xiaoxiath/ai-agent-engineering",
+      "url": "https://github.com/xiaoxiath/ai-agent-engineering",
+      "checked": "2026-12-15T23:24:54.056427+00:00",
+      "status": "Review required",
+      "notes": [
+        "License needs manual review.",
+        "No exact dependency versions checked; lockfiles and transitive dependencies are not covered."
+      ],
+      "checks": {
+        "license": "NOASSERTION",
+        "last_push": "2026-12-15T23:23:43Z",
+        "archived": false,
+        "stars": 25,
+        "root_files": 13,
+        "security_policy_root": false,
+        "dependency_manifests": [],
+        "install_script_names": [],
+        "exact_pins_found": 0,
+        "unresolved_entries": 0,
+        "pins_checked": 0,
+        "known_advisory_matches": null
       },
       "errors": []
     }
