@@ -1,21 +1,20 @@
 {
-  "updated": "2026-12-16T11:47:40.568287+00:00",
-  "eligible": 194,
+  "updated": "2026-12-16T21:13:01.221610+00:00",
+  "eligible": 196,
   "audits": [
     {
       "repo": "CodebuffAI/freebuff",
       "url": "https://github.com/CodebuffAI/freebuff",
-      "checked": "2026-11-27T23:32:07.655702+00:00",
+      "checked": "2026-12-16T21:13:01.221610+00:00",
       "status": "Review required",
       "notes": [
-        "Published advisories match one or more checked dependency versions; review upgrades before use.",
         "Some dependency entries were outside the supported or bounded review."
       ],
       "checks": {
         "license": "Apache-2.0",
-        "last_push": "2026-11-27T23:23:36Z",
+        "last_push": "2026-12-16T19:50:59Z",
         "archived": false,
-        "stars": 14347,
+        "stars": 14766,
         "root_files": 30,
         "security_policy_root": true,
         "dependency_manifests": [
@@ -24,16 +23,16 @@
         "install_script_names": [],
         "npm_lifecycle_hooks": [],
         "exact_pins_found": 5,
-        "unresolved_entries": 18,
+        "unresolved_entries": 17,
         "pins_checked": 5,
-        "known_advisory_matches": 1
+        "known_advisory_matches": 0
       },
       "errors": []
     },
     {
       "repo": "happier-dev/happier",
       "url": "https://github.com/happier-dev/happier",
-      "checked": "2026-11-27T23:32:07.655702+00:00",
+      "checked": "2026-12-16T21:13:01.221610+00:00",
       "status": "Review required",
       "notes": [
         "npm install lifecycle hooks are declared; inspect before installation.",
@@ -42,9 +41,9 @@
       ],
       "checks": {
         "license": "MIT",
-        "last_push": "2026-11-27T23:30:12Z",
+        "last_push": "2026-12-16T21:11:28Z",
         "archived": false,
-        "stars": 2308,
+        "stars": 2803,
         "root_files": 39,
         "security_policy_root": false,
         "dependency_manifests": [
@@ -65,7 +64,7 @@
     {
       "repo": "susomejias/rembric",
       "url": "https://github.com/susomejias/rembric",
-      "checked": "2026-11-27T23:32:07.655702+00:00",
+      "checked": "2026-12-16T21:13:01.221610+00:00",
       "status": "Review required",
       "notes": [
         "Review installer scripts before running them.",
@@ -718,7 +717,7 @@
     {
       "repo": "Belkins/ai-dive-deep",
       "url": "https://github.com/Belkins/ai-dive-deep",
-      "checked": "2026-11-22T11:33:07.482905+00:00",
+      "checked": "2026-12-16T21:13:01.221610+00:00",
       "status": "Review required",
       "notes": [
         "No exact dependency versions checked; lockfiles and transitive dependencies are not covered.",
@@ -726,9 +725,9 @@
       ],
       "checks": {
         "license": "MIT",
-        "last_push": "2026-11-22T11:21:55Z",
+        "last_push": "2026-12-16T21:11:19Z",
         "archived": false,
-        "stars": 306,
+        "stars": 309,
         "root_files": 27,
         "security_policy_root": true,
         "dependency_manifests": [
@@ -5473,17 +5472,17 @@
     {
       "repo": "app-vitals/shipwright",
       "url": "https://github.com/app-vitals/shipwright",
-      "checked": "2026-11-27T23:32:07.655702+00:00",
+      "checked": "2026-12-16T21:13:01.221610+00:00",
       "status": "Review required",
       "notes": [
         "Some dependency entries were outside the supported or bounded review."
       ],
       "checks": {
         "license": "MIT",
-        "last_push": "2026-11-27T23:26:20Z",
+        "last_push": "2026-12-16T21:07:44Z",
         "archived": false,
-        "stars": 16,
-        "root_files": 65,
+        "stars": 18,
+        "root_files": 77,
         "security_policy_root": true,
         "dependency_manifests": [
           "package.json"
@@ -15258,6 +15257,200 @@
         "security_policy_root": true,
         "dependency_manifests": [
           "pyproject.toml"
+        ],
+        "install_script_names": [],
+        "exact_pins_found": 0,
+        "unresolved_entries": 0,
+        "pins_checked": 0,
+        "known_advisory_matches": null
+      },
+      "errors": []
+    },
+    {
+      "repo": "supercorp-ai/supercov",
+      "url": "https://github.com/supercorp-ai/supercov",
+      "checked": "2026-12-16T21:13:01.221610+00:00",
+      "status": "Review required",
+      "notes": [
+        "Published advisories match one or more checked dependency versions; review upgrades before use.",
+        "Some dependency entries were outside the supported or bounded review."
+      ],
+      "checks": {
+        "license": "MIT",
+        "last_push": "2026-12-16T21:09:21Z",
+        "archived": false,
+        "stars": 183,
+        "root_files": 43,
+        "security_policy_root": true,
+        "dependency_manifests": [
+          "Cargo.lock",
+          "Cargo.toml",
+          "go.mod",
+          "package-lock.json",
+          "package.json",
+          "pyproject.toml"
+        ],
+        "install_script_names": [],
+        "npm_lifecycle_hooks": [],
+        "exact_pins_found": 20,
+        "unresolved_entries": 11,
+        "pins_checked": 20,
+        "known_advisory_matches": 1
+      },
+      "errors": []
+    },
+    {
+      "repo": "discolike/discolike-skills",
+      "url": "https://github.com/discolike/discolike-skills",
+      "checked": "2026-12-16T21:13:01.221610+00:00",
+      "status": "Review required",
+      "notes": [
+        "No exact dependency versions checked; lockfiles and transitive dependencies are not covered."
+      ],
+      "checks": {
+        "license": "MIT",
+        "last_push": "2026-12-16T21:05:46Z",
+        "archived": false,
+        "stars": 6,
+        "root_files": 16,
+        "security_policy_root": false,
+        "dependency_manifests": [],
+        "install_script_names": [],
+        "exact_pins_found": 0,
+        "unresolved_entries": 0,
+        "pins_checked": 0,
+        "known_advisory_matches": null
+      },
+      "errors": []
+    },
+    {
+      "repo": "maycuatroi1/evo-agents",
+      "url": "https://github.com/maycuatroi1/evo-agents",
+      "checked": "2026-12-16T21:13:01.221610+00:00",
+      "status": "Review required",
+      "notes": [
+        "No exact dependency versions checked; lockfiles and transitive dependencies are not covered."
+      ],
+      "checks": {
+        "license": "MIT",
+        "last_push": "2026-12-16T21:08:14Z",
+        "archived": false,
+        "stars": 82,
+        "root_files": 20,
+        "security_policy_root": true,
+        "dependency_manifests": [
+          "pyproject.toml",
+          "uv.lock"
+        ],
+        "install_script_names": [],
+        "exact_pins_found": 0,
+        "unresolved_entries": 0,
+        "pins_checked": 0,
+        "known_advisory_matches": null
+      },
+      "errors": []
+    },
+    {
+      "repo": "eater2/ai_agents_api_library",
+      "url": "https://github.com/eater2/ai_agents_api_library",
+      "checked": "2026-12-16T21:13:01.221610+00:00",
+      "status": "Review required",
+      "notes": [
+        "License needs manual review.",
+        "No exact dependency versions checked; lockfiles and transitive dependencies are not covered.",
+        "Some dependency entries were outside the supported or bounded review."
+      ],
+      "checks": {
+        "license": "NOASSERTION",
+        "last_push": "2026-12-16T21:10:36Z",
+        "archived": false,
+        "stars": 33,
+        "root_files": 32,
+        "security_policy_root": false,
+        "dependency_manifests": [
+          "package-lock.json",
+          "package.json"
+        ],
+        "install_script_names": [],
+        "npm_lifecycle_hooks": [],
+        "exact_pins_found": 0,
+        "unresolved_entries": 2,
+        "pins_checked": 0,
+        "known_advisory_matches": null
+      },
+      "errors": []
+    },
+    {
+      "repo": "jasontitus/metal-xray",
+      "url": "https://github.com/jasontitus/metal-xray",
+      "checked": "2026-12-16T21:13:01.221610+00:00",
+      "status": "Review required",
+      "notes": [
+        "No exact dependency versions checked; lockfiles and transitive dependencies are not covered."
+      ],
+      "checks": {
+        "license": "MIT",
+        "last_push": "2026-12-16T21:07:08Z",
+        "archived": false,
+        "stars": 25,
+        "root_files": 11,
+        "security_policy_root": false,
+        "dependency_manifests": [
+          "pyproject.toml"
+        ],
+        "install_script_names": [],
+        "exact_pins_found": 0,
+        "unresolved_entries": 0,
+        "pins_checked": 0,
+        "known_advisory_matches": null
+      },
+      "errors": []
+    },
+    {
+      "repo": "mgantlett/nomos",
+      "url": "https://github.com/mgantlett/nomos",
+      "checked": "2026-12-16T21:13:01.221610+00:00",
+      "status": "Review required",
+      "notes": [
+        "Review installer scripts before running them.",
+        "No exact dependency versions checked; lockfiles and transitive dependencies are not covered."
+      ],
+      "checks": {
+        "license": "Apache-2.0",
+        "last_push": "2026-12-16T21:11:32Z",
+        "archived": false,
+        "stars": 12,
+        "root_files": 37,
+        "security_policy_root": true,
+        "dependency_manifests": [],
+        "install_script_names": [
+          "install.sh"
+        ],
+        "exact_pins_found": 0,
+        "unresolved_entries": 0,
+        "pins_checked": 0,
+        "known_advisory_matches": null
+      },
+      "errors": []
+    },
+    {
+      "repo": "keenableai/keenable-cli",
+      "url": "https://github.com/keenableai/keenable-cli",
+      "checked": "2026-12-16T21:13:01.221610+00:00",
+      "status": "Review required",
+      "notes": [
+        "No exact dependency versions checked; lockfiles and transitive dependencies are not covered."
+      ],
+      "checks": {
+        "license": "MIT",
+        "last_push": "2026-12-16T21:06:30Z",
+        "archived": false,
+        "stars": 10,
+        "root_files": 20,
+        "security_policy_root": true,
+        "dependency_manifests": [
+          "Cargo.lock",
+          "Cargo.toml"
         ],
         "install_script_names": [],
         "exact_pins_found": 0,
