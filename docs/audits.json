@@ -1,6 +1,6 @@
 {
-  "updated": "2026-12-17T01:49:12.738482+00:00",
-  "eligible": 200,
+  "updated": "2026-12-17T10:02:32.457143+00:00",
+  "eligible": 203,
   "audits": [
     {
       "repo": "CodebuffAI/freebuff",
@@ -2039,17 +2039,17 @@
     {
       "repo": "earendil-works/pi",
       "url": "https://github.com/earendil-works/pi",
-      "checked": "2026-11-23T13:08:28.527042+00:00",
+      "checked": "2026-12-17T10:02:32.457143+00:00",
       "status": "Review required",
       "notes": [
         "npm install lifecycle hooks are declared; inspect before installation."
       ],
       "checks": {
         "license": "MIT",
-        "last_push": "2026-11-23T13:07:49Z",
+        "last_push": "2026-12-17T09:59:39Z",
         "archived": false,
-        "stars": 123461,
-        "root_files": 27,
+        "stars": 127482,
+        "root_files": 30,
         "security_policy_root": true,
         "dependency_manifests": [
           "package-lock.json",
@@ -2059,9 +2059,9 @@
         "npm_lifecycle_hooks": [
           "prepare"
         ],
-        "exact_pins_found": 8,
+        "exact_pins_found": 7,
         "unresolved_entries": 0,
-        "pins_checked": 8,
+        "pins_checked": 7,
         "known_advisory_matches": 0
       },
       "errors": []
@@ -4894,16 +4894,16 @@
     {
       "repo": "liuxjerry/awesome-frontier-models-as-robot-policies",
       "url": "https://github.com/liuxjerry/awesome-frontier-models-as-robot-policies",
-      "checked": "2026-11-27T01:47:14.936402+00:00",
+      "checked": "2026-12-17T10:02:32.457143+00:00",
       "status": "Review required",
       "notes": [
         "No exact dependency versions checked; lockfiles and transitive dependencies are not covered."
       ],
       "checks": {
         "license": "CC0-1.0",
-        "last_push": "2026-11-27T01:40:22Z",
+        "last_push": "2026-12-17T01:43:16Z",
         "archived": false,
-        "stars": 7,
+        "stars": 9,
         "root_files": 9,
         "security_policy_root": false,
         "dependency_manifests": [],
@@ -5697,7 +5697,7 @@
     {
       "repo": "BytePioneer-AI/codex-host",
       "url": "https://github.com/BytePioneer-AI/codex-host",
-      "checked": "2026-11-28T08:00:01.807629+00:00",
+      "checked": "2026-12-17T10:02:32.457143+00:00",
       "status": "Review required",
       "notes": [
         "npm install lifecycle hooks are declared; inspect before installation.",
@@ -5706,10 +5706,10 @@
       ],
       "checks": {
         "license": "LGPL-3.0",
-        "last_push": "2026-11-28T07:59:23Z",
+        "last_push": "2026-12-17T09:55:54Z",
         "archived": false,
-        "stars": 3556,
-        "root_files": 34,
+        "stars": 4213,
+        "root_files": 37,
         "security_policy_root": false,
         "dependency_manifests": [
           "Cargo.lock",
@@ -5787,17 +5787,17 @@
     {
       "repo": "Nalu-Lab/shifu",
       "url": "https://github.com/Nalu-Lab/shifu",
-      "checked": "2026-11-28T08:00:01.807629+00:00",
+      "checked": "2026-12-17T10:02:32.457143+00:00",
       "status": "Review required",
       "notes": [
         "No exact dependency versions checked; lockfiles and transitive dependencies are not covered."
       ],
       "checks": {
         "license": "MIT",
-        "last_push": "2026-11-28T07:58:27Z",
+        "last_push": "2026-12-17T06:19:44Z",
         "archived": false,
-        "stars": 16,
-        "root_files": 22,
+        "stars": 43,
+        "root_files": 28,
         "security_policy_root": false,
         "dependency_manifests": [
           "Cargo.lock",
@@ -15766,6 +15766,231 @@
         "unresolved_entries": 2,
         "pins_checked": 0,
         "known_advisory_matches": null
+      },
+      "errors": []
+    },
+    {
+      "repo": "ShawTim/gemini-app2api",
+      "url": "https://github.com/ShawTim/gemini-app2api",
+      "checked": "2026-12-17T10:02:32.457143+00:00",
+      "status": "Limited checks completed",
+      "notes": [],
+      "checks": {
+        "license": "MIT",
+        "last_push": "2026-12-17T09:57:43Z",
+        "archived": false,
+        "stars": 504,
+        "root_files": 24,
+        "security_policy_root": true,
+        "dependency_manifests": [
+          "package-lock.json",
+          "package.json"
+        ],
+        "install_script_names": [],
+        "npm_lifecycle_hooks": [],
+        "exact_pins_found": 3,
+        "unresolved_entries": 0,
+        "pins_checked": 3,
+        "known_advisory_matches": 0
+      },
+      "errors": []
+    },
+    {
+      "repo": "SonarSource/sonarqube-cli",
+      "url": "https://github.com/SonarSource/sonarqube-cli",
+      "checked": "2026-12-17T10:02:32.457143+00:00",
+      "status": "Review required",
+      "notes": [
+        "npm install lifecycle hooks are declared; inspect before installation."
+      ],
+      "checks": {
+        "license": "LGPL-3.0",
+        "last_push": "2026-12-17T10:02:04Z",
+        "archived": false,
+        "stars": 310,
+        "root_files": 33,
+        "security_policy_root": true,
+        "dependency_manifests": [
+          "package.json"
+        ],
+        "install_script_names": [],
+        "npm_lifecycle_hooks": [
+          "prepare"
+        ],
+        "exact_pins_found": 37,
+        "unresolved_entries": 0,
+        "pins_checked": 37,
+        "known_advisory_matches": 0
+      },
+      "errors": []
+    },
+    {
+      "repo": "fhiltscher/awesome-ai-coding-sandboxes",
+      "url": "https://github.com/fhiltscher/awesome-ai-coding-sandboxes",
+      "checked": "2026-12-17T10:02:32.457143+00:00",
+      "status": "Review required",
+      "notes": [
+        "No exact dependency versions checked; lockfiles and transitive dependencies are not covered."
+      ],
+      "checks": {
+        "license": "CC0-1.0",
+        "last_push": "2026-12-17T10:02:24Z",
+        "archived": false,
+        "stars": 38,
+        "root_files": 13,
+        "security_policy_root": false,
+        "dependency_manifests": [],
+        "install_script_names": [],
+        "exact_pins_found": 0,
+        "unresolved_entries": 0,
+        "pins_checked": 0,
+        "known_advisory_matches": null
+      },
+      "errors": []
+    },
+    {
+      "repo": "LodyAI/Lody",
+      "url": "https://github.com/LodyAI/Lody",
+      "checked": "2026-12-17T10:02:32.457143+00:00",
+      "status": "Review required",
+      "notes": [
+        "npm install lifecycle hooks are declared; inspect before installation.",
+        "Some dependency entries were outside the supported or bounded review."
+      ],
+      "checks": {
+        "license": "Apache-2.0",
+        "last_push": "2026-12-17T10:01:44Z",
+        "archived": false,
+        "stars": 1954,
+        "root_files": 36,
+        "security_policy_root": true,
+        "dependency_manifests": [
+          "package.json",
+          "pnpm-lock.yaml"
+        ],
+        "install_script_names": [],
+        "npm_lifecycle_hooks": [
+          "preinstall"
+        ],
+        "exact_pins_found": 2,
+        "unresolved_entries": 8,
+        "pins_checked": 2,
+        "known_advisory_matches": 0
+      },
+      "errors": []
+    },
+    {
+      "repo": "akto-api-security/akto",
+      "url": "https://github.com/akto-api-security/akto",
+      "checked": "2026-12-17T10:02:32.457143+00:00",
+      "status": "Review required",
+      "notes": [
+        "No exact dependency versions checked; lockfiles and transitive dependencies are not covered."
+      ],
+      "checks": {
+        "license": "MIT",
+        "last_push": "2026-12-17T09:59:04Z",
+        "archived": false,
+        "stars": 1561,
+        "root_files": 23,
+        "security_policy_root": false,
+        "dependency_manifests": [
+          "package-lock.json"
+        ],
+        "install_script_names": [],
+        "exact_pins_found": 0,
+        "unresolved_entries": 0,
+        "pins_checked": 0,
+        "known_advisory_matches": null
+      },
+      "errors": []
+    },
+    {
+      "repo": "callstackincubator/simlock",
+      "url": "https://github.com/callstackincubator/simlock",
+      "checked": "2026-12-17T10:02:32.457143+00:00",
+      "status": "Review required",
+      "notes": [
+        "npm install lifecycle hooks are declared; inspect before installation.",
+        "Some dependency entries were outside the supported or bounded review."
+      ],
+      "checks": {
+        "license": "MIT",
+        "last_push": "2026-12-17T10:01:22Z",
+        "archived": false,
+        "stars": 786,
+        "root_files": 41,
+        "security_policy_root": false,
+        "dependency_manifests": [
+          "package.json",
+          "pnpm-lock.yaml"
+        ],
+        "install_script_names": [],
+        "npm_lifecycle_hooks": [
+          "prepare"
+        ],
+        "exact_pins_found": 14,
+        "unresolved_entries": 34,
+        "pins_checked": 14,
+        "known_advisory_matches": 0
+      },
+      "errors": []
+    },
+    {
+      "repo": "catonooka/nefon",
+      "url": "https://github.com/catonooka/nefon",
+      "checked": "2026-12-17T10:02:32.457143+00:00",
+      "status": "Review required",
+      "notes": [
+        "No exact dependency versions checked; lockfiles and transitive dependencies are not covered."
+      ],
+      "checks": {
+        "license": "MIT",
+        "last_push": "2026-12-17T10:00:49Z",
+        "archived": false,
+        "stars": 37,
+        "root_files": 17,
+        "security_policy_root": false,
+        "dependency_manifests": [],
+        "install_script_names": [],
+        "exact_pins_found": 0,
+        "unresolved_entries": 0,
+        "pins_checked": 0,
+        "known_advisory_matches": null
+      },
+      "errors": []
+    },
+    {
+      "repo": "eduardogalbiati/craftorio",
+      "url": "https://github.com/eduardogalbiati/craftorio",
+      "checked": "2026-12-17T10:02:32.457143+00:00",
+      "status": "Review required",
+      "notes": [
+        "Review installer scripts before running them.",
+        "npm install lifecycle hooks are declared; inspect before installation.",
+        "Some dependency entries were outside the supported or bounded review."
+      ],
+      "checks": {
+        "license": "MIT",
+        "last_push": "2026-12-17T10:02:06Z",
+        "archived": false,
+        "stars": 6,
+        "root_files": 43,
+        "security_policy_root": true,
+        "dependency_manifests": [
+          "package-lock.json",
+          "package.json"
+        ],
+        "install_script_names": [
+          "INSTALL.md"
+        ],
+        "npm_lifecycle_hooks": [
+          "prepare"
+        ],
+        "exact_pins_found": 1,
+        "unresolved_entries": 20,
+        "pins_checked": 1,
+        "known_advisory_matches": 0
       },
       "errors": []
     }
