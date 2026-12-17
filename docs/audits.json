@@ -1,6 +1,6 @@
 {
-  "updated": "2026-12-17T17:57:31.952355+00:00",
-  "eligible": 201,
+  "updated": "2026-12-17T22:14:05.818936+00:00",
+  "eligible": 200,
   "audits": [
     {
       "repo": "CodebuffAI/freebuff",
@@ -2633,14 +2633,14 @@
     {
       "repo": "ruodou233/free-token-eggs",
       "url": "https://github.com/ruodou233/free-token-eggs",
-      "checked": "2026-11-24T02:19:04.739650+00:00",
+      "checked": "2026-12-17T22:14:05.818936+00:00",
       "status": "Review required",
       "notes": [
         "No exact dependency versions checked; lockfiles and transitive dependencies are not covered."
       ],
       "checks": {
         "license": "MIT",
-        "last_push": "2026-11-19T20:55:24Z",
+        "last_push": "2026-12-17T18:12:11Z",
         "archived": false,
         "stars": 11,
         "root_files": 6,
@@ -4058,24 +4058,27 @@
     {
       "repo": "mksglu/context-mode",
       "url": "https://github.com/mksglu/context-mode",
-      "checked": "2026-11-26T03:38:47.953293+00:00",
+      "checked": "2026-12-17T22:14:05.818936+00:00",
       "status": "Review required",
       "notes": [
         "License needs manual review.",
+        "Review installer scripts before running them.",
         "Published advisories match one or more checked dependency versions; review upgrades before use.",
         "Some dependency entries were outside the supported or bounded review."
       ],
       "checks": {
         "license": "NOASSERTION",
-        "last_push": "2026-11-26T03:27:32Z",
+        "last_push": "2026-12-17T22:09:49Z",
         "archived": false,
-        "stars": 34495,
-        "root_files": 25,
+        "stars": 42111,
+        "root_files": 26,
         "security_policy_root": false,
         "dependency_manifests": [
           "package.json"
         ],
-        "install_script_names": [],
+        "install_script_names": [
+          "install.md"
+        ],
         "npm_lifecycle_hooks": [],
         "exact_pins_found": 3,
         "unresolved_entries": 6,
@@ -5870,7 +5873,7 @@
     {
       "repo": "AFK-surf/monoid",
       "url": "https://github.com/AFK-surf/monoid",
-      "checked": "2026-11-28T08:00:01.807629+00:00",
+      "checked": "2026-12-17T22:14:05.818936+00:00",
       "status": "Review required",
       "notes": [
         "npm install lifecycle hooks are declared; inspect before installation.",
@@ -5879,10 +5882,10 @@
       ],
       "checks": {
         "license": "MIT",
-        "last_push": "2026-11-28T07:51:52Z",
+        "last_push": "2026-12-17T22:10:03Z",
         "archived": false,
-        "stars": 67,
-        "root_files": 34,
+        "stars": 95,
+        "root_files": 33,
         "security_policy_root": true,
         "dependency_manifests": [
           "package.json",
@@ -5892,9 +5895,9 @@
         "npm_lifecycle_hooks": [
           "prepare"
         ],
-        "exact_pins_found": 5,
-        "unresolved_entries": 16,
-        "pins_checked": 5,
+        "exact_pins_found": 10,
+        "unresolved_entries": 13,
+        "pins_checked": 10,
         "known_advisory_matches": 1
       },
       "errors": []
@@ -6014,17 +6017,17 @@
     {
       "repo": "openwizdev/OpenWiz",
       "url": "https://github.com/openwizdev/OpenWiz",
-      "checked": "2026-11-28T17:38:33.725998+00:00",
+      "checked": "2026-12-17T22:14:05.818936+00:00",
       "status": "Review required",
       "notes": [
         "No exact dependency versions checked; lockfiles and transitive dependencies are not covered."
       ],
       "checks": {
         "license": "Apache-2.0",
-        "last_push": "2026-11-28T17:38:13Z",
+        "last_push": "2026-12-17T19:17:19Z",
         "archived": false,
-        "stars": 13,
-        "root_files": 29,
+        "stars": 25,
+        "root_files": 32,
         "security_policy_root": true,
         "dependency_manifests": [
           "Cargo.lock",
@@ -6090,17 +6093,17 @@
     {
       "repo": "Heyvhuang/copybook-skills",
       "url": "https://github.com/Heyvhuang/copybook-skills",
-      "checked": "2026-11-28T17:38:33.725998+00:00",
+      "checked": "2026-12-17T22:14:05.818936+00:00",
       "status": "Review required",
       "notes": [
         "No exact dependency versions checked; lockfiles and transitive dependencies are not covered."
       ],
       "checks": {
         "license": "MIT",
-        "last_push": "2026-11-28T17:29:34Z",
+        "last_push": "2026-12-17T17:51:05Z",
         "archived": false,
-        "stars": 39,
-        "root_files": 12,
+        "stars": 159,
+        "root_files": 14,
         "security_policy_root": false,
         "dependency_manifests": [],
         "install_script_names": [],
@@ -6249,7 +6252,7 @@
     {
       "repo": "QAInsights/awesome-ai-tools",
       "url": "https://github.com/QAInsights/awesome-ai-tools",
-      "checked": "2026-11-28T17:38:33.725998+00:00",
+      "checked": "2026-12-17T22:14:05.818936+00:00",
       "status": "Review required",
       "notes": [
         "License needs manual review.",
@@ -6258,19 +6261,19 @@
       ],
       "checks": {
         "license": "Not detected",
-        "last_push": "2026-11-28T17:34:38Z",
+        "last_push": "2026-12-17T19:21:26Z",
         "archived": false,
-        "stars": 37,
-        "root_files": 25,
+        "stars": 38,
+        "root_files": 27,
         "security_policy_root": false,
         "dependency_manifests": [
           "package.json"
         ],
         "install_script_names": [],
         "npm_lifecycle_hooks": [],
-        "exact_pins_found": 6,
-        "unresolved_entries": 16,
-        "pins_checked": 6,
+        "exact_pins_found": 9,
+        "unresolved_entries": 18,
+        "pins_checked": 9,
         "known_advisory_matches": 1
       },
       "errors": []
@@ -6367,7 +6370,7 @@
     {
       "repo": "poe-platform/poe-code",
       "url": "https://github.com/poe-platform/poe-code",
-      "checked": "2026-11-28T23:45:49.341901+00:00",
+      "checked": "2026-12-17T22:14:05.818936+00:00",
       "status": "Review required",
       "notes": [
         "npm install lifecycle hooks are declared; inspect before installation.",
@@ -6376,10 +6379,10 @@
       ],
       "checks": {
         "license": "MIT",
-        "last_push": "2026-11-28T23:44:18Z",
+        "last_push": "2026-12-17T22:12:55Z",
         "archived": false,
-        "stars": 101,
-        "root_files": 35,
+        "stars": 102,
+        "root_files": 37,
         "security_policy_root": false,
         "dependency_manifests": [
           "package-lock.json",
@@ -6389,9 +6392,9 @@
         "npm_lifecycle_hooks": [
           "prepare"
         ],
-        "exact_pins_found": 46,
-        "unresolved_entries": 329,
-        "pins_checked": 40,
+        "exact_pins_found": 34,
+        "unresolved_entries": 347,
+        "pins_checked": 34,
         "known_advisory_matches": 1
       },
       "errors": []
@@ -6512,17 +6515,17 @@
     {
       "repo": "vercel-labs/fx",
       "url": "https://github.com/vercel-labs/fx",
-      "checked": "2026-11-28T23:45:49.341901+00:00",
+      "checked": "2026-12-17T22:14:05.818936+00:00",
       "status": "Review required",
       "notes": [
         "No exact dependency versions checked; lockfiles and transitive dependencies are not covered."
       ],
       "checks": {
         "license": "Apache-2.0",
-        "last_push": "2026-11-28T23:42:54Z",
+        "last_push": "2026-12-17T22:11:20Z",
         "archived": false,
-        "stars": 4059,
-        "root_files": 18,
+        "stars": 4370,
+        "root_files": 22,
         "security_policy_root": false,
         "dependency_manifests": [],
         "install_script_names": [],
@@ -16285,6 +16288,117 @@
         "unresolved_entries": 18,
         "pins_checked": 0,
         "known_advisory_matches": null
+      },
+      "errors": []
+    },
+    {
+      "repo": "vaportown/vapor",
+      "url": "https://github.com/vaportown/vapor",
+      "checked": "2026-12-17T22:14:05.818936+00:00",
+      "status": "Review required",
+      "notes": [
+        "License needs manual review.",
+        "No exact dependency versions checked; lockfiles and transitive dependencies are not covered."
+      ],
+      "checks": {
+        "license": "NOASSERTION",
+        "last_push": "2026-12-17T22:12:49Z",
+        "archived": false,
+        "stars": 9,
+        "root_files": 27,
+        "security_policy_root": false,
+        "dependency_manifests": [
+          "Cargo.lock",
+          "Cargo.toml"
+        ],
+        "install_script_names": [],
+        "exact_pins_found": 0,
+        "unresolved_entries": 0,
+        "pins_checked": 0,
+        "known_advisory_matches": null
+      },
+      "errors": []
+    },
+    {
+      "repo": "adeotek/moca",
+      "url": "https://github.com/adeotek/moca",
+      "checked": "2026-12-17T22:14:05.818936+00:00",
+      "status": "Review required",
+      "notes": [
+        "Review installer scripts before running them.",
+        "No exact dependency versions checked; lockfiles and transitive dependencies are not covered."
+      ],
+      "checks": {
+        "license": "MIT",
+        "last_push": "2026-12-17T22:11:23Z",
+        "archived": false,
+        "stars": 8,
+        "root_files": 19,
+        "security_policy_root": false,
+        "dependency_manifests": [
+          "go.mod",
+          "go.sum"
+        ],
+        "install_script_names": [
+          "install.ps1",
+          "install.sh"
+        ],
+        "exact_pins_found": 0,
+        "unresolved_entries": 0,
+        "pins_checked": 0,
+        "known_advisory_matches": null
+      },
+      "errors": []
+    },
+    {
+      "repo": "jfarcand/mirroir-mcp",
+      "url": "https://github.com/jfarcand/mirroir-mcp",
+      "checked": "2026-12-17T22:14:05.818936+00:00",
+      "status": "Review required",
+      "notes": [
+        "No exact dependency versions checked; lockfiles and transitive dependencies are not covered."
+      ],
+      "checks": {
+        "license": "Apache-2.0",
+        "last_push": "2026-12-17T22:10:18Z",
+        "archived": false,
+        "stars": 588,
+        "root_files": 38,
+        "security_policy_root": true,
+        "dependency_manifests": [],
+        "install_script_names": [],
+        "exact_pins_found": 0,
+        "unresolved_entries": 0,
+        "pins_checked": 0,
+        "known_advisory_matches": null
+      },
+      "errors": []
+    },
+    {
+      "repo": "erp-mafia/accounted",
+      "url": "https://github.com/erp-mafia/accounted",
+      "checked": "2026-12-17T22:14:05.818936+00:00",
+      "status": "Review required",
+      "notes": [
+        "Some dependency entries were outside the supported or bounded review."
+      ],
+      "checks": {
+        "license": "AGPL-3.0",
+        "last_push": "2026-12-17T22:08:41Z",
+        "archived": false,
+        "stars": 529,
+        "root_files": 40,
+        "security_policy_root": false,
+        "dependency_manifests": [
+          "package-lock.json",
+          "package.json"
+        ],
+        "install_script_names": [],
+        "npm_lifecycle_hooks": [],
+        "exact_pins_found": 17,
+        "unresolved_entries": 64,
+        "pins_checked": 17,
+        "known_advisory_matches": 0
       },
       "errors": []
     }
