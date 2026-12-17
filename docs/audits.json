@@ -1,6 +1,6 @@
 {
-  "updated": "2026-12-17T10:02:32.457143+00:00",
-  "eligible": 203,
+  "updated": "2026-12-17T17:57:31.952355+00:00",
+  "eligible": 201,
   "audits": [
     {
       "repo": "CodebuffAI/freebuff",
@@ -3507,16 +3507,16 @@
     {
       "repo": "lidge-jun/opencodex",
       "url": "https://github.com/lidge-jun/opencodex",
-      "checked": "2026-11-25T08:48:41.714813+00:00",
+      "checked": "2026-12-17T17:57:31.952355+00:00",
       "status": "Review required",
       "notes": [
         "Some dependency entries were outside the supported or bounded review."
       ],
       "checks": {
         "license": "MIT",
-        "last_push": "2026-11-25T08:47:43Z",
+        "last_push": "2026-12-17T17:57:06Z",
         "archived": false,
-        "stars": 18750,
+        "stars": 19115,
         "root_files": 38,
         "security_policy_root": true,
         "dependency_manifests": [
@@ -6041,7 +6041,7 @@
     {
       "repo": "guihuashaoxiang/FreeLLM-API-KeyHub",
       "url": "https://github.com/guihuashaoxiang/FreeLLM-API-KeyHub",
-      "checked": "2026-11-28T17:38:33.725998+00:00",
+      "checked": "2026-12-17T17:57:31.952355+00:00",
       "status": "Review required",
       "notes": [
         "License needs manual review.",
@@ -6049,10 +6049,10 @@
       ],
       "checks": {
         "license": "Not detected",
-        "last_push": "2026-11-28T16:00:10Z",
+        "last_push": "2026-12-17T07:34:13Z",
         "archived": false,
-        "stars": 292,
-        "root_files": 7,
+        "stars": 306,
+        "root_files": 9,
         "security_policy_root": false,
         "dependency_manifests": [],
         "install_script_names": [],
@@ -15991,6 +15991,300 @@
         "unresolved_entries": 20,
         "pins_checked": 1,
         "known_advisory_matches": 0
+      },
+      "errors": []
+    },
+    {
+      "repo": "nexu-io/opentv",
+      "url": "https://github.com/nexu-io/opentv",
+      "checked": "2026-12-17T17:57:31.952355+00:00",
+      "status": "Review required",
+      "notes": [
+        "Review installer scripts before running them.",
+        "Some dependency entries were outside the supported or bounded review."
+      ],
+      "checks": {
+        "license": "Apache-2.0",
+        "last_push": "2026-12-17T17:56:39Z",
+        "archived": false,
+        "stars": 951,
+        "root_files": 46,
+        "security_policy_root": true,
+        "dependency_manifests": [
+          "package-lock.json",
+          "package.json"
+        ],
+        "install_script_names": [
+          "install.md"
+        ],
+        "npm_lifecycle_hooks": [],
+        "exact_pins_found": 8,
+        "unresolved_entries": 39,
+        "pins_checked": 8,
+        "known_advisory_matches": 0
+      },
+      "errors": []
+    },
+    {
+      "repo": "morewebs/RMA",
+      "url": "https://github.com/morewebs/RMA",
+      "checked": "2026-12-17T17:57:31.952355+00:00",
+      "status": "Review required",
+      "notes": [
+        "License needs manual review.",
+        "No exact dependency versions checked; lockfiles and transitive dependencies are not covered.",
+        "Some dependency entries were outside the supported or bounded review."
+      ],
+      "checks": {
+        "license": "NOASSERTION",
+        "last_push": "2026-12-17T17:53:24Z",
+        "archived": false,
+        "stars": 40,
+        "root_files": 32,
+        "security_policy_root": true,
+        "dependency_manifests": [
+          "package-lock.json",
+          "package.json"
+        ],
+        "install_script_names": [],
+        "npm_lifecycle_hooks": [],
+        "exact_pins_found": 0,
+        "unresolved_entries": 18,
+        "pins_checked": 0,
+        "known_advisory_matches": null
+      },
+      "errors": []
+    },
+    {
+      "repo": "zeyxx/hermes-antigravity",
+      "url": "https://github.com/zeyxx/hermes-antigravity",
+      "checked": "2026-12-17T17:57:31.952355+00:00",
+      "status": "Review required",
+      "notes": [
+        "License needs manual review.",
+        "No exact dependency versions checked; lockfiles and transitive dependencies are not covered."
+      ],
+      "checks": {
+        "license": "NOASSERTION",
+        "last_push": "2026-12-17T17:54:42Z",
+        "archived": false,
+        "stars": 45,
+        "root_files": 25,
+        "security_policy_root": true,
+        "dependency_manifests": [
+          "pyproject.toml"
+        ],
+        "install_script_names": [],
+        "exact_pins_found": 0,
+        "unresolved_entries": 0,
+        "pins_checked": 0,
+        "known_advisory_matches": null
+      },
+      "errors": []
+    },
+    {
+      "repo": "anton-abyzov/persi",
+      "url": "https://github.com/anton-abyzov/persi",
+      "checked": "2026-12-17T17:57:31.952355+00:00",
+      "status": "Review required",
+      "notes": [
+        "npm install lifecycle hooks are declared; inspect before installation.",
+        "Some dependency entries were outside the supported or bounded review."
+      ],
+      "checks": {
+        "license": "MIT",
+        "last_push": "2026-12-17T17:56:49Z",
+        "archived": false,
+        "stars": 30,
+        "root_files": 43,
+        "security_policy_root": false,
+        "dependency_manifests": [
+          "package.json",
+          "pnpm-lock.yaml"
+        ],
+        "install_script_names": [],
+        "npm_lifecycle_hooks": [
+          "prepare"
+        ],
+        "exact_pins_found": 3,
+        "unresolved_entries": 4,
+        "pins_checked": 3,
+        "known_advisory_matches": 0
+      },
+      "errors": []
+    },
+    {
+      "repo": "ymcbzrgn/engineering-corpus",
+      "url": "https://github.com/ymcbzrgn/engineering-corpus",
+      "checked": "2026-12-17T17:57:31.952355+00:00",
+      "status": "Review required",
+      "notes": [
+        "No exact dependency versions checked; lockfiles and transitive dependencies are not covered."
+      ],
+      "checks": {
+        "license": "MIT",
+        "last_push": "2026-12-17T17:56:15Z",
+        "archived": false,
+        "stars": 8,
+        "root_files": 40,
+        "security_policy_root": true,
+        "dependency_manifests": [
+          "Cargo.lock",
+          "Cargo.toml",
+          "pyproject.toml",
+          "uv.lock"
+        ],
+        "install_script_names": [],
+        "exact_pins_found": 0,
+        "unresolved_entries": 0,
+        "pins_checked": 0,
+        "known_advisory_matches": null
+      },
+      "errors": []
+    },
+    {
+      "repo": "coder/coder",
+      "url": "https://github.com/coder/coder",
+      "checked": "2026-12-17T17:57:31.952355+00:00",
+      "status": "Review required",
+      "notes": [
+        "Review installer scripts before running them.",
+        "Some dependency entries were outside the supported or bounded review."
+      ],
+      "checks": {
+        "license": "AGPL-3.0",
+        "last_push": "2026-12-17T17:54:09Z",
+        "archived": false,
+        "stars": 17671,
+        "root_files": 75,
+        "security_policy_root": true,
+        "dependency_manifests": [
+          "go.mod",
+          "go.sum",
+          "package.json",
+          "pnpm-lock.yaml"
+        ],
+        "install_script_names": [
+          "install.sh"
+        ],
+        "npm_lifecycle_hooks": [],
+        "exact_pins_found": 1,
+        "unresolved_entries": 3,
+        "pins_checked": 1,
+        "known_advisory_matches": 0
+      },
+      "errors": []
+    },
+    {
+      "repo": "openartifactsai/open-artifacts",
+      "url": "https://github.com/openartifactsai/open-artifacts",
+      "checked": "2026-12-17T17:57:31.952355+00:00",
+      "status": "Limited checks completed",
+      "notes": [],
+      "checks": {
+        "license": "Apache-2.0",
+        "last_push": "2026-12-17T17:52:31Z",
+        "archived": false,
+        "stars": 1683,
+        "root_files": 30,
+        "security_policy_root": false,
+        "dependency_manifests": [
+          "Cargo.lock",
+          "Cargo.toml",
+          "package-lock.json",
+          "package.json"
+        ],
+        "install_script_names": [],
+        "npm_lifecycle_hooks": [],
+        "exact_pins_found": 15,
+        "unresolved_entries": 0,
+        "pins_checked": 15,
+        "known_advisory_matches": 0
+      },
+      "errors": []
+    },
+    {
+      "repo": "aavetis/PRarena",
+      "url": "https://github.com/aavetis/PRarena",
+      "checked": "2026-12-17T17:57:31.952355+00:00",
+      "status": "Review required",
+      "notes": [
+        "License needs manual review.",
+        "No exact dependency versions checked; lockfiles and transitive dependencies are not covered.",
+        "Some dependency entries were outside the supported or bounded review."
+      ],
+      "checks": {
+        "license": "Not detected",
+        "last_push": "2026-12-17T17:54:23Z",
+        "archived": false,
+        "stars": 302,
+        "root_files": 12,
+        "security_policy_root": false,
+        "dependency_manifests": [
+          "requirements.txt"
+        ],
+        "install_script_names": [],
+        "exact_pins_found": 0,
+        "unresolved_entries": 5,
+        "pins_checked": 0,
+        "known_advisory_matches": null
+      },
+      "errors": []
+    },
+    {
+      "repo": "hebbianai/dure",
+      "url": "https://github.com/hebbianai/dure",
+      "checked": "2026-12-17T17:57:31.952355+00:00",
+      "status": "Review required",
+      "notes": [
+        "Some dependency entries were outside the supported or bounded review."
+      ],
+      "checks": {
+        "license": "Apache-2.0",
+        "last_push": "2026-12-17T17:56:21Z",
+        "archived": false,
+        "stars": 46,
+        "root_files": 46,
+        "security_policy_root": true,
+        "dependency_manifests": [
+          "package.json",
+          "pnpm-lock.yaml"
+        ],
+        "install_script_names": [],
+        "npm_lifecycle_hooks": [],
+        "exact_pins_found": 11,
+        "unresolved_entries": 65,
+        "pins_checked": 11,
+        "known_advisory_matches": 0
+      },
+      "errors": []
+    },
+    {
+      "repo": "aryamthecodebreaker/aru",
+      "url": "https://github.com/aryamthecodebreaker/aru",
+      "checked": "2026-12-17T17:57:31.952355+00:00",
+      "status": "Review required",
+      "notes": [
+        "No exact dependency versions checked; lockfiles and transitive dependencies are not covered.",
+        "Some dependency entries were outside the supported or bounded review."
+      ],
+      "checks": {
+        "license": "MIT",
+        "last_push": "2026-12-17T17:52:40Z",
+        "archived": false,
+        "stars": 14,
+        "root_files": 28,
+        "security_policy_root": true,
+        "dependency_manifests": [
+          "package-lock.json",
+          "package.json"
+        ],
+        "install_script_names": [],
+        "npm_lifecycle_hooks": [],
+        "exact_pins_found": 0,
+        "unresolved_entries": 18,
+        "pins_checked": 0,
+        "known_advisory_matches": null
       },
       "errors": []
     }
