@@ -1,8 +1,8 @@
 {
-  "updated": "2026-12-18T05:35:47.218176+00:00",
+  "updated": "2026-12-18T12:58:48.787895+00:00",
   "feeds": {
     "Remote OK": {
-      "last_attempt": "2026-12-18T05:35:47.218176+00:00",
+      "last_attempt": "2026-12-18T12:58:48.787895+00:00",
       "jobs": [
         {
           "title": "Data Ctr Operations Support",
@@ -103,11 +103,11 @@
           "kind": ""
         }
       ],
-      "last_success": "2026-12-18T05:35:47.218176+00:00",
+      "last_success": "2026-12-18T12:58:48.787895+00:00",
       "error": null
     },
     "Remotive": {
-      "last_attempt": "2026-12-18T05:35:47.218176+00:00",
+      "last_attempt": "2026-12-18T12:58:48.787895+00:00",
       "jobs": [
         {
           "title": "Remote Office Assistant",
@@ -180,7 +180,7 @@
           "kind": "contract"
         }
       ],
-      "last_success": "2026-12-18T05:35:47.218176+00:00",
+      "last_success": "2026-12-18T12:58:48.787895+00:00",
       "error": null
     }
   },

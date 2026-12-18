@@ -1,6 +1,6 @@
 {
-  "updated": "2026-12-18T05:35:43.952828+00:00",
-  "eligible": 205,
+  "updated": "2026-12-18T12:58:43.399506+00:00",
+  "eligible": 204,
   "audits": [
     {
       "repo": "CodebuffAI/freebuff",
@@ -6801,14 +6801,14 @@
     {
       "repo": "Yu-Robotics/remote-cli",
       "url": "https://github.com/Yu-Robotics/remote-cli",
-      "checked": "2026-11-29T07:40:22.699906+00:00",
+      "checked": "2026-12-18T12:58:43.399506+00:00",
       "status": "Review required",
       "notes": [
         "Some dependency entries were outside the supported or bounded review."
       ],
       "checks": {
         "license": "MIT",
-        "last_push": "2026-11-29T07:34:51Z",
+        "last_push": "2026-12-18T09:56:44Z",
         "archived": false,
         "stars": 9,
         "root_files": 40,
@@ -16667,6 +16667,310 @@
         "archived": false,
         "stars": 9,
         "root_files": 16,
+        "security_policy_root": false,
+        "dependency_manifests": [],
+        "install_script_names": [],
+        "exact_pins_found": 0,
+        "unresolved_entries": 0,
+        "pins_checked": 0,
+        "known_advisory_matches": null
+      },
+      "errors": []
+    },
+    {
+      "repo": "yanstd888/9routerx",
+      "url": "https://github.com/yanstd888/9routerx",
+      "checked": "2026-12-18T12:58:43.399506+00:00",
+      "status": "Review required",
+      "notes": [
+        "License needs manual review.",
+        "Review installer scripts before running them.",
+        "No exact dependency versions checked; lockfiles and transitive dependencies are not covered."
+      ],
+      "checks": {
+        "license": "NOASSERTION",
+        "last_push": "2026-12-18T12:55:59Z",
+        "archived": false,
+        "stars": 387,
+        "root_files": 44,
+        "security_policy_root": true,
+        "dependency_manifests": [
+          "go.mod",
+          "go.sum"
+        ],
+        "install_script_names": [
+          "install.ps1",
+          "install.sh"
+        ],
+        "exact_pins_found": 0,
+        "unresolved_entries": 0,
+        "pins_checked": 0,
+        "known_advisory_matches": null
+      },
+      "errors": []
+    },
+    {
+      "repo": "Denkocut/denkocut",
+      "url": "https://github.com/Denkocut/denkocut",
+      "checked": "2026-12-18T12:58:43.399506+00:00",
+      "status": "Limited checks completed",
+      "notes": [],
+      "checks": {
+        "license": "AGPL-3.0",
+        "last_push": "2026-12-18T12:52:40Z",
+        "archived": false,
+        "stars": 32,
+        "root_files": 21,
+        "security_policy_root": false,
+        "dependency_manifests": [
+          "Cargo.lock",
+          "Cargo.toml",
+          "package.json",
+          "pnpm-lock.yaml"
+        ],
+        "install_script_names": [],
+        "npm_lifecycle_hooks": [],
+        "exact_pins_found": 2,
+        "unresolved_entries": 0,
+        "pins_checked": 2,
+        "known_advisory_matches": 0
+      },
+      "errors": []
+    },
+    {
+      "repo": "Gybra/pi-opencode-cli-bridge",
+      "url": "https://github.com/Gybra/pi-opencode-cli-bridge",
+      "checked": "2026-12-18T12:58:43.399506+00:00",
+      "status": "Limited checks completed",
+      "notes": [],
+      "checks": {
+        "license": "MIT",
+        "last_push": "2026-12-18T12:56:42Z",
+        "archived": false,
+        "stars": 6,
+        "root_files": 12,
+        "security_policy_root": true,
+        "dependency_manifests": [
+          "package-lock.json",
+          "package.json"
+        ],
+        "install_script_names": [],
+        "npm_lifecycle_hooks": [],
+        "exact_pins_found": 4,
+        "unresolved_entries": 0,
+        "pins_checked": 4,
+        "known_advisory_matches": 0
+      },
+      "errors": []
+    },
+    {
+      "repo": "skislyakow/opencode-py",
+      "url": "https://github.com/skislyakow/opencode-py",
+      "checked": "2026-12-18T12:58:43.399506+00:00",
+      "status": "Review required",
+      "notes": [
+        "No exact dependency versions checked; lockfiles and transitive dependencies are not covered."
+      ],
+      "checks": {
+        "license": "MIT",
+        "last_push": "2026-12-18T12:55:46Z",
+        "archived": false,
+        "stars": 6,
+        "root_files": 23,
+        "security_policy_root": true,
+        "dependency_manifests": [
+          "pyproject.toml"
+        ],
+        "install_script_names": [],
+        "exact_pins_found": 0,
+        "unresolved_entries": 0,
+        "pins_checked": 0,
+        "known_advisory_matches": null
+      },
+      "errors": []
+    },
+    {
+      "repo": "springmusk026/locus",
+      "url": "https://github.com/springmusk026/locus",
+      "checked": "2026-12-18T12:58:43.399506+00:00",
+      "status": "Review required",
+      "notes": [
+        "No exact dependency versions checked; lockfiles and transitive dependencies are not covered."
+      ],
+      "checks": {
+        "license": "AGPL-3.0",
+        "last_push": "2026-12-18T12:57:36Z",
+        "archived": false,
+        "stars": 20,
+        "root_files": 33,
+        "security_policy_root": true,
+        "dependency_manifests": [],
+        "install_script_names": [],
+        "exact_pins_found": 0,
+        "unresolved_entries": 0,
+        "pins_checked": 0,
+        "known_advisory_matches": null
+      },
+      "errors": []
+    },
+    {
+      "repo": "Leonxlnx/taste-skill",
+      "url": "https://github.com/Leonxlnx/taste-skill",
+      "checked": "2026-12-18T12:58:43.399506+00:00",
+      "status": "Review required",
+      "notes": [
+        "Review installer scripts before running them.",
+        "No exact dependency versions checked; lockfiles and transitive dependencies are not covered."
+      ],
+      "checks": {
+        "license": "MIT",
+        "last_push": "2026-12-18T12:57:47Z",
+        "archived": false,
+        "stars": 130770,
+        "root_files": 21,
+        "security_policy_root": true,
+        "dependency_manifests": [],
+        "install_script_names": [
+          "install.sh"
+        ],
+        "exact_pins_found": 0,
+        "unresolved_entries": 0,
+        "pins_checked": 0,
+        "known_advisory_matches": null
+      },
+      "errors": []
+    },
+    {
+      "repo": "deepcoldy/botmux",
+      "url": "https://github.com/deepcoldy/botmux",
+      "checked": "2026-12-18T12:58:43.399506+00:00",
+      "status": "Review required",
+      "notes": [
+        "Review installer scripts before running them.",
+        "npm install lifecycle hooks are declared; inspect before installation.",
+        "Some dependency entries were outside the supported or bounded review."
+      ],
+      "checks": {
+        "license": "MIT",
+        "last_push": "2026-12-18T12:58:32Z",
+        "archived": false,
+        "stars": 2457,
+        "root_files": 33,
+        "security_policy_root": true,
+        "dependency_manifests": [
+          "package.json"
+        ],
+        "install_script_names": [
+          "install.sh"
+        ],
+        "npm_lifecycle_hooks": [
+          "postinstall",
+          "prepare"
+        ],
+        "exact_pins_found": 10,
+        "unresolved_entries": 36,
+        "pins_checked": 10,
+        "known_advisory_matches": 0
+      },
+      "errors": []
+    },
+    {
+      "repo": "AntelopeJS/dms",
+      "url": "https://github.com/AntelopeJS/dms",
+      "checked": "2026-12-18T12:58:43.399506+00:00",
+      "status": "Review required",
+      "notes": [
+        "npm install lifecycle hooks are declared; inspect before installation.",
+        "Some dependency entries were outside the supported or bounded review."
+      ],
+      "checks": {
+        "license": "Apache-2.0",
+        "last_push": "2026-12-18T12:56:07Z",
+        "archived": false,
+        "stars": 70,
+        "root_files": 34,
+        "security_policy_root": false,
+        "dependency_manifests": [
+          "package.json",
+          "pnpm-lock.yaml"
+        ],
+        "install_script_names": [],
+        "npm_lifecycle_hooks": [
+          "prepare"
+        ],
+        "exact_pins_found": 1,
+        "unresolved_entries": 16,
+        "pins_checked": 1,
+        "known_advisory_matches": 0
+      },
+      "errors": []
+    },
+    {
+      "repo": "kr4ckhe4d/local-llm-benchmarks",
+      "url": "https://github.com/kr4ckhe4d/local-llm-benchmarks",
+      "checked": "2026-12-18T12:58:43.399506+00:00",
+      "status": "Review required",
+      "notes": [
+        "No exact dependency versions checked; lockfiles and transitive dependencies are not covered."
+      ],
+      "checks": {
+        "license": "MIT",
+        "last_push": "2026-12-18T12:53:10Z",
+        "archived": false,
+        "stars": 22,
+        "root_files": 60,
+        "security_policy_root": false,
+        "dependency_manifests": [],
+        "install_script_names": [],
+        "exact_pins_found": 0,
+        "unresolved_entries": 0,
+        "pins_checked": 0,
+        "known_advisory_matches": null
+      },
+      "errors": []
+    },
+    {
+      "repo": "oodi-dev/oodi",
+      "url": "https://github.com/oodi-dev/oodi",
+      "checked": "2026-12-18T12:58:43.399506+00:00",
+      "status": "Review required",
+      "notes": [
+        "No exact dependency versions checked; lockfiles and transitive dependencies are not covered."
+      ],
+      "checks": {
+        "license": "MIT",
+        "last_push": "2026-12-18T12:54:54Z",
+        "archived": false,
+        "stars": 18,
+        "root_files": 26,
+        "security_policy_root": false,
+        "dependency_manifests": [
+          "Cargo.lock",
+          "Cargo.toml"
+        ],
+        "install_script_names": [],
+        "exact_pins_found": 0,
+        "unresolved_entries": 0,
+        "pins_checked": 0,
+        "known_advisory_matches": null
+      },
+      "errors": []
+    },
+    {
+      "repo": "kmetia/kmet-agent",
+      "url": "https://github.com/kmetia/kmet-agent",
+      "checked": "2026-12-18T12:58:43.399506+00:00",
+      "status": "Review required",
+      "notes": [
+        "License needs manual review.",
+        "No exact dependency versions checked; lockfiles and transitive dependencies are not covered."
+      ],
+      "checks": {
+        "license": "NOASSERTION",
+        "last_push": "2026-12-18T12:55:53Z",
+        "archived": false,
+        "stars": 17,
+        "root_files": 26,
         "security_policy_root": false,
         "dependency_manifests": [],
         "install_script_names": [],
