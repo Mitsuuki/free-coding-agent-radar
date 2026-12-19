@@ -1,6 +1,6 @@
 {
-  "updated": "2026-12-19T09:24:18.933378+00:00",
-  "eligible": 201,
+  "updated": "2026-12-19T17:11:02.328204+00:00",
+  "eligible": 194,
   "audits": [
     {
       "repo": "CodebuffAI/freebuff",
@@ -239,17 +239,17 @@
     {
       "repo": "Graphify-Labs/graphify",
       "url": "https://github.com/Graphify-Labs/graphify",
-      "checked": "2026-11-29T17:57:51.811590+00:00",
+      "checked": "2026-12-19T17:11:02.328204+00:00",
       "status": "Review required",
       "notes": [
         "No exact dependency versions checked; lockfiles and transitive dependencies are not covered."
       ],
       "checks": {
         "license": "Apache-2.0",
-        "last_push": "2026-11-28T20:36:44Z",
+        "last_push": "2026-12-18T09:30:57Z",
         "archived": false,
-        "stars": 154898,
-        "root_files": 33,
+        "stars": 162708,
+        "root_files": 34,
         "security_policy_root": true,
         "dependency_manifests": [
           "pyproject.toml",
@@ -17829,6 +17829,301 @@
         "unresolved_entries": 49,
         "pins_checked": 4,
         "known_advisory_matches": 0
+      },
+      "errors": []
+    },
+    {
+      "repo": "freellms/free-llm-api-keys",
+      "url": "https://github.com/freellms/free-llm-api-keys",
+      "checked": "2026-12-19T17:11:02.328204+00:00",
+      "status": "Review required",
+      "notes": [
+        "No exact dependency versions checked; lockfiles and transitive dependencies are not covered."
+      ],
+      "checks": {
+        "license": "MIT",
+        "last_push": "2026-12-19T16:16:59Z",
+        "archived": false,
+        "stars": 88,
+        "root_files": 2,
+        "security_policy_root": false,
+        "dependency_manifests": [],
+        "install_script_names": [],
+        "exact_pins_found": 0,
+        "unresolved_entries": 0,
+        "pins_checked": 0,
+        "known_advisory_matches": null
+      },
+      "errors": []
+    },
+    {
+      "repo": "freellms/awesome-freellm-apis",
+      "url": "https://github.com/freellms/awesome-freellm-apis",
+      "checked": "2026-12-19T17:11:02.328204+00:00",
+      "status": "Review required",
+      "notes": [
+        "No exact dependency versions checked; lockfiles and transitive dependencies are not covered."
+      ],
+      "checks": {
+        "license": "MIT",
+        "last_push": "2026-12-19T16:12:26Z",
+        "archived": false,
+        "stars": 81,
+        "root_files": 12,
+        "security_policy_root": false,
+        "dependency_manifests": [],
+        "install_script_names": [],
+        "exact_pins_found": 0,
+        "unresolved_entries": 0,
+        "pins_checked": 0,
+        "known_advisory_matches": null
+      },
+      "errors": []
+    },
+    {
+      "repo": "rjmurillo/ai-agents",
+      "url": "https://github.com/rjmurillo/ai-agents",
+      "checked": "2026-12-19T17:11:02.328204+00:00",
+      "status": "Limited checks completed",
+      "notes": [],
+      "checks": {
+        "license": "Apache-2.0",
+        "last_push": "2026-12-19T17:07:21Z",
+        "archived": false,
+        "stars": 51,
+        "root_files": 55,
+        "security_policy_root": true,
+        "dependency_manifests": [
+          "package-lock.json",
+          "package.json",
+          "pyproject.toml",
+          "uv.lock"
+        ],
+        "install_script_names": [],
+        "npm_lifecycle_hooks": [],
+        "exact_pins_found": 1,
+        "unresolved_entries": 0,
+        "pins_checked": 1,
+        "known_advisory_matches": 0
+      },
+      "errors": []
+    },
+    {
+      "repo": "AppsTRDesign/AI-IQ-300",
+      "url": "https://github.com/AppsTRDesign/AI-IQ-300",
+      "checked": "2026-12-19T17:11:02.328204+00:00",
+      "status": "Review required",
+      "notes": [
+        "Review installer scripts before running them.",
+        "No exact dependency versions checked; lockfiles and transitive dependencies are not covered.",
+        "Some dependency entries were outside the supported or bounded review."
+      ],
+      "checks": {
+        "license": "MIT",
+        "last_push": "2026-12-19T17:08:11Z",
+        "archived": false,
+        "stars": 10,
+        "root_files": 49,
+        "security_policy_root": true,
+        "dependency_manifests": [
+          "requirements.txt"
+        ],
+        "install_script_names": [
+          "INSTALL.md",
+          "INSTALL.tr.md",
+          "install.bat",
+          "install.command",
+          "install.sh"
+        ],
+        "exact_pins_found": 0,
+        "unresolved_entries": 94,
+        "pins_checked": 0,
+        "known_advisory_matches": null
+      },
+      "errors": []
+    },
+    {
+      "repo": "makushingu/harness-maxxing",
+      "url": "https://github.com/makushingu/harness-maxxing",
+      "checked": "2026-12-19T17:11:02.328204+00:00",
+      "status": "Review required",
+      "notes": [
+        "Review installer scripts before running them.",
+        "No exact dependency versions checked; lockfiles and transitive dependencies are not covered."
+      ],
+      "checks": {
+        "license": "AGPL-3.0",
+        "last_push": "2026-12-19T17:04:42Z",
+        "archived": false,
+        "stars": 449,
+        "root_files": 27,
+        "security_policy_root": true,
+        "dependency_manifests": [],
+        "install_script_names": [
+          "install.ps1",
+          "install.sh"
+        ],
+        "exact_pins_found": 0,
+        "unresolved_entries": 0,
+        "pins_checked": 0,
+        "known_advisory_matches": null
+      },
+      "errors": []
+    },
+    {
+      "repo": "folke/zaly",
+      "url": "https://github.com/folke/zaly",
+      "checked": "2026-12-19T17:11:02.328204+00:00",
+      "status": "Review required",
+      "notes": [
+        "Some dependency entries were outside the supported or bounded review."
+      ],
+      "checks": {
+        "license": "MIT",
+        "last_push": "2026-12-19T17:09:28Z",
+        "archived": false,
+        "stars": 147,
+        "root_files": 21,
+        "security_policy_root": false,
+        "dependency_manifests": [
+          "package.json"
+        ],
+        "install_script_names": [],
+        "npm_lifecycle_hooks": [],
+        "exact_pins_found": 3,
+        "unresolved_entries": 13,
+        "pins_checked": 3,
+        "known_advisory_matches": 0
+      },
+      "errors": []
+    },
+    {
+      "repo": "subinium/agf",
+      "url": "https://github.com/subinium/agf",
+      "checked": "2026-12-19T17:11:02.328204+00:00",
+      "status": "Review required",
+      "notes": [
+        "No exact dependency versions checked; lockfiles and transitive dependencies are not covered."
+      ],
+      "checks": {
+        "license": "MIT",
+        "last_push": "2026-12-19T17:09:59Z",
+        "archived": false,
+        "stars": 167,
+        "root_files": 17,
+        "security_policy_root": false,
+        "dependency_manifests": [
+          "Cargo.lock",
+          "Cargo.toml"
+        ],
+        "install_script_names": [],
+        "exact_pins_found": 0,
+        "unresolved_entries": 0,
+        "pins_checked": 0,
+        "known_advisory_matches": null
+      },
+      "errors": []
+    },
+    {
+      "repo": "genieincodebottle/aiml-companion",
+      "url": "https://github.com/genieincodebottle/aiml-companion",
+      "checked": "2026-12-19T17:11:02.328204+00:00",
+      "status": "Review required",
+      "notes": [
+        "No exact dependency versions checked; lockfiles and transitive dependencies are not covered."
+      ],
+      "checks": {
+        "license": "MIT",
+        "last_push": "2026-12-19T17:04:16Z",
+        "archived": false,
+        "stars": 79,
+        "root_files": 6,
+        "security_policy_root": false,
+        "dependency_manifests": [],
+        "install_script_names": [],
+        "exact_pins_found": 0,
+        "unresolved_entries": 0,
+        "pins_checked": 0,
+        "known_advisory_matches": null
+      },
+      "errors": []
+    },
+    {
+      "repo": "techfreaque/next-vibe",
+      "url": "https://github.com/techfreaque/next-vibe",
+      "checked": "2026-12-19T17:11:02.328204+00:00",
+      "status": "Review required",
+      "notes": [
+        "npm install lifecycle hooks are declared; inspect before installation.",
+        "Some dependency entries were outside the supported or bounded review."
+      ],
+      "checks": {
+        "license": "GPL-3.0",
+        "last_push": "2026-12-19T17:08:23Z",
+        "archived": false,
+        "stars": 12,
+        "root_files": 55,
+        "security_policy_root": false,
+        "dependency_manifests": [
+          "package.json"
+        ],
+        "install_script_names": [],
+        "npm_lifecycle_hooks": [
+          "postinstall"
+        ],
+        "exact_pins_found": 292,
+        "unresolved_entries": 3,
+        "pins_checked": 40,
+        "known_advisory_matches": 0
+      },
+      "errors": []
+    },
+    {
+      "repo": "afonsoft/OpenWebUiCode",
+      "url": "https://github.com/afonsoft/OpenWebUiCode",
+      "checked": "2026-12-19T17:11:02.328204+00:00",
+      "status": "Review required",
+      "notes": [
+        "License needs manual review.",
+        "No exact dependency versions checked; lockfiles and transitive dependencies are not covered."
+      ],
+      "checks": {
+        "license": "NOASSERTION",
+        "last_push": "2026-12-19T17:05:37Z",
+        "archived": false,
+        "stars": 10,
+        "root_files": 45,
+        "security_policy_root": false,
+        "dependency_manifests": [],
+        "install_script_names": [],
+        "exact_pins_found": 0,
+        "unresolved_entries": 0,
+        "pins_checked": 0,
+        "known_advisory_matches": null
+      },
+      "errors": []
+    },
+    {
+      "repo": "smyrgeorge/agent-workspace",
+      "url": "https://github.com/smyrgeorge/agent-workspace",
+      "checked": "2026-12-19T17:11:02.328204+00:00",
+      "status": "Review required",
+      "notes": [
+        "No exact dependency versions checked; lockfiles and transitive dependencies are not covered."
+      ],
+      "checks": {
+        "license": "GPL-3.0",
+        "last_push": "2026-12-19T17:04:29Z",
+        "archived": false,
+        "stars": 7,
+        "root_files": 50,
+        "security_policy_root": false,
+        "dependency_manifests": [],
+        "install_script_names": [],
+        "exact_pins_found": 0,
+        "unresolved_entries": 0,
+        "pins_checked": 0,
+        "known_advisory_matches": null
       },
       "errors": []
     }

@@ -1,9 +1,23 @@
 {
-  "updated": "2026-12-19T09:24:22.019654+00:00",
+  "updated": "2026-12-19T17:11:05.452966+00:00",
   "feeds": {
     "Remote OK": {
-      "last_attempt": "2026-12-19T09:24:22.019654+00:00",
+      "last_attempt": "2026-12-19T17:11:05.452966+00:00",
       "jobs": [
+        {
+          "title": "ReQlogic Program Coordinator",
+          "company": "sa.global",
+          "url": "https://remoteOK.com/remote-jobs/remote-reqlogic-program-coordinator-sa-global-1139225",
+          "source": "Remote OK",
+          "location": "US Only",
+          "eligibility": "Check region",
+          "categories": [
+            "Virtual assistant"
+          ],
+          "posted": "2026-12-18T10:40:33+00:00",
+          "salary": "Not stated",
+          "kind": ""
+        },
         {
           "title": "Controller",
           "company": "Kaizen",
@@ -73,27 +87,13 @@
           "posted": "2026-12-15T00:00:30+00:00",
           "salary": "Not stated",
           "kind": ""
-        },
-        {
-          "title": "SMB Onboarding Coach",
-          "company": "Cloudbeds",
-          "url": "https://remoteOK.com/remote-jobs/remote-smb-onboarding-coach-cloudbeds-1138962",
-          "source": "Remote OK",
-          "location": "Indonesia",
-          "eligibility": "Check region",
-          "categories": [
-            "Virtual assistant"
-          ],
-          "posted": "2026-12-15T00:00:18+00:00",
-          "salary": "Not stated",
-          "kind": ""
         }
       ],
-      "last_success": "2026-12-19T09:24:22.019654+00:00",
+      "last_success": "2026-12-19T17:11:05.452966+00:00",
       "error": null
     },
     "Remotive": {
-      "last_attempt": "2026-12-19T09:24:22.019654+00:00",
+      "last_attempt": "2026-12-19T17:11:05.452966+00:00",
       "jobs": [
         {
           "title": "Remote Office Assistant",
@@ -166,7 +166,7 @@
           "kind": "contract"
         }
       ],
-      "last_success": "2026-12-19T09:24:22.019654+00:00",
+      "last_success": "2026-12-19T17:11:05.452966+00:00",
       "error": null
     }
   },
@@ -228,6 +228,20 @@
       "kind": ""
     },
     {
+      "title": "ReQlogic Program Coordinator",
+      "company": "sa.global",
+      "url": "https://remoteOK.com/remote-jobs/remote-reqlogic-program-coordinator-sa-global-1139225",
+      "source": "Remote OK",
+      "location": "US Only",
+      "eligibility": "Check region",
+      "categories": [
+        "Virtual assistant"
+      ],
+      "posted": "2026-12-18T10:40:33+00:00",
+      "salary": "Not stated",
+      "kind": ""
+    },
+    {
       "title": "Controller",
       "company": "Kaizen",
       "url": "https://remoteOK.com/remote-jobs/remote-controller-kaizen-1139119",
@@ -266,20 +280,6 @@
         "Virtual assistant"
       ],
       "posted": "2026-12-16T08:40:07+00:00",
-      "salary": "Not stated",
-      "kind": ""
-    },
-    {
-      "title": "SMB Onboarding Coach",
-      "company": "Cloudbeds",
-      "url": "https://remoteOK.com/remote-jobs/remote-smb-onboarding-coach-cloudbeds-1138962",
-      "source": "Remote OK",
-      "location": "Indonesia",
-      "eligibility": "Check region",
-      "categories": [
-        "Virtual assistant"
-      ],
-      "posted": "2026-12-15T00:00:18+00:00",
       "salary": "Not stated",
       "kind": ""
     },
