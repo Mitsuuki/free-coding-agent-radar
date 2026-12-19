@@ -1,9 +1,51 @@
 {
-  "updated": "2026-12-19T00:39:26.786034+00:00",
+  "updated": "2026-12-19T09:24:22.019654+00:00",
   "feeds": {
     "Remote OK": {
-      "last_attempt": "2026-12-18T19:49:57.204139+00:00",
+      "last_attempt": "2026-12-19T09:24:22.019654+00:00",
       "jobs": [
+        {
+          "title": "Controller",
+          "company": "Kaizen",
+          "url": "https://remoteOK.com/remote-jobs/remote-controller-kaizen-1139119",
+          "source": "Remote OK",
+          "location": "New York",
+          "eligibility": "Check region",
+          "categories": [
+            "Virtual assistant"
+          ],
+          "posted": "2026-12-18T00:00:58+00:00",
+          "salary": "222000\u2013262000 (units per listing)",
+          "kind": ""
+        },
+        {
+          "title": "Firearms and Ammunition Specialist",
+          "company": "Prointegrate",
+          "url": "https://remoteOK.com/remote-jobs/remote-firearms-and-ammunition-specialist-prointegrate-1139117",
+          "source": "Remote OK",
+          "location": "Not stated",
+          "eligibility": "Location unclear",
+          "categories": [
+            "Virtual assistant"
+          ],
+          "posted": "2026-12-18T00:00:46+00:00",
+          "salary": "62400\u2013195000 (units per listing)",
+          "kind": ""
+        },
+        {
+          "title": "Bilingual Contact Center Specialist",
+          "company": "Protective Life",
+          "url": "https://remoteOK.com/remote-jobs/remote-bilingual-contact-center-specialist-protective-life-1139115",
+          "source": "Remote OK",
+          "location": "US Only",
+          "eligibility": "Check region",
+          "categories": [
+            "Virtual assistant"
+          ],
+          "posted": "2026-12-18T00:00:08+00:00",
+          "salary": "41600\u201343000 (units per listing)",
+          "kind": ""
+        },
         {
           "title": "Data Ctr Operations Support",
           "company": "Unisys",
@@ -45,69 +87,13 @@
           "posted": "2026-12-15T00:00:18+00:00",
           "salary": "Not stated",
           "kind": ""
-        },
-        {
-          "title": "Site Activation Specialist II - Sponsor Dedicated (Pfizer)",
-          "company": "Syneos Health",
-          "url": "https://remoteOK.com/remote-jobs/remote-site-activation-specialist-ii-sponsor-dedicated-pfizer-syneos-health-1138924",
-          "source": "Remote OK",
-          "location": "US Only",
-          "eligibility": "Check region",
-          "categories": [
-            "Virtual assistant"
-          ],
-          "posted": "2026-12-14T11:00:23+00:00",
-          "salary": "Not stated",
-          "kind": ""
-        },
-        {
-          "title": "VP Sales, Audit Workflow",
-          "company": "Thomson Reuters",
-          "url": "https://remoteOK.com/remote-jobs/remote-vp-sales-audit-workflow-thomson-reuters-1138923",
-          "source": "Remote OK",
-          "location": "US Only",
-          "eligibility": "Check region",
-          "categories": [
-            "Virtual assistant"
-          ],
-          "posted": "2026-12-14T10:40:45+00:00",
-          "salary": "Not stated",
-          "kind": ""
-        },
-        {
-          "title": "Employee Wellness Specialist",
-          "company": "Syneos Health",
-          "url": "https://remoteOK.com/remote-jobs/remote-employee-wellness-specialist-syneos-health-1138921",
-          "source": "Remote OK",
-          "location": "Asia",
-          "eligibility": "Potential PH match",
-          "categories": [
-            "Virtual assistant"
-          ],
-          "posted": "2026-12-14T10:00:22+00:00",
-          "salary": "Not stated",
-          "kind": ""
-        },
-        {
-          "title": "Current Openings",
-          "company": "Remote Raven",
-          "url": "https://remoteOK.com/remote-jobs/remote-current-openings-remote-raven-1138916",
-          "source": "Remote OK",
-          "location": "Not stated",
-          "eligibility": "Location unclear",
-          "categories": [
-            "Virtual assistant"
-          ],
-          "posted": "2026-12-14T08:00:53+00:00",
-          "salary": "Not stated",
-          "kind": ""
         }
       ],
-      "last_success": "2026-12-18T19:49:57.204139+00:00",
+      "last_success": "2026-12-19T09:24:22.019654+00:00",
       "error": null
     },
     "Remotive": {
-      "last_attempt": "2026-12-18T19:49:57.204139+00:00",
+      "last_attempt": "2026-12-19T09:24:22.019654+00:00",
       "jobs": [
         {
           "title": "Remote Office Assistant",
@@ -180,7 +166,7 @@
           "kind": "contract"
         }
       ],
-      "last_success": "2026-12-18T19:49:57.204139+00:00",
+      "last_success": "2026-12-19T09:24:22.019654+00:00",
       "error": null
     }
   },
@@ -196,20 +182,6 @@
         "Virtual assistant"
       ],
       "posted": "2026-12-15T00:00:30+00:00",
-      "salary": "Not stated",
-      "kind": ""
-    },
-    {
-      "title": "Employee Wellness Specialist",
-      "company": "Syneos Health",
-      "url": "https://remoteOK.com/remote-jobs/remote-employee-wellness-specialist-syneos-health-1138921",
-      "source": "Remote OK",
-      "location": "Asia",
-      "eligibility": "Potential PH match",
-      "categories": [
-        "Virtual assistant"
-      ],
-      "posted": "2026-12-14T10:00:22+00:00",
       "salary": "Not stated",
       "kind": ""
     },
@@ -242,17 +214,45 @@
       "kind": "freelance"
     },
     {
-      "title": "Current Openings",
-      "company": "Remote Raven",
-      "url": "https://remoteOK.com/remote-jobs/remote-current-openings-remote-raven-1138916",
+      "title": "Firearms and Ammunition Specialist",
+      "company": "Prointegrate",
+      "url": "https://remoteOK.com/remote-jobs/remote-firearms-and-ammunition-specialist-prointegrate-1139117",
       "source": "Remote OK",
       "location": "Not stated",
       "eligibility": "Location unclear",
       "categories": [
         "Virtual assistant"
       ],
-      "posted": "2026-12-14T08:00:53+00:00",
-      "salary": "Not stated",
+      "posted": "2026-12-18T00:00:46+00:00",
+      "salary": "62400\u2013195000 (units per listing)",
+      "kind": ""
+    },
+    {
+      "title": "Controller",
+      "company": "Kaizen",
+      "url": "https://remoteOK.com/remote-jobs/remote-controller-kaizen-1139119",
+      "source": "Remote OK",
+      "location": "New York",
+      "eligibility": "Check region",
+      "categories": [
+        "Virtual assistant"
+      ],
+      "posted": "2026-12-18T00:00:58+00:00",
+      "salary": "222000\u2013262000 (units per listing)",
+      "kind": ""
+    },
+    {
+      "title": "Bilingual Contact Center Specialist",
+      "company": "Protective Life",
+      "url": "https://remoteOK.com/remote-jobs/remote-bilingual-contact-center-specialist-protective-life-1139115",
+      "source": "Remote OK",
+      "location": "US Only",
+      "eligibility": "Check region",
+      "categories": [
+        "Virtual assistant"
+      ],
+      "posted": "2026-12-18T00:00:08+00:00",
+      "salary": "41600\u201343000 (units per listing)",
       "kind": ""
     },
     {
@@ -280,34 +280,6 @@
         "Virtual assistant"
       ],
       "posted": "2026-12-15T00:00:18+00:00",
-      "salary": "Not stated",
-      "kind": ""
-    },
-    {
-      "title": "Site Activation Specialist II - Sponsor Dedicated (Pfizer)",
-      "company": "Syneos Health",
-      "url": "https://remoteOK.com/remote-jobs/remote-site-activation-specialist-ii-sponsor-dedicated-pfizer-syneos-health-1138924",
-      "source": "Remote OK",
-      "location": "US Only",
-      "eligibility": "Check region",
-      "categories": [
-        "Virtual assistant"
-      ],
-      "posted": "2026-12-14T11:00:23+00:00",
-      "salary": "Not stated",
-      "kind": ""
-    },
-    {
-      "title": "VP Sales, Audit Workflow",
-      "company": "Thomson Reuters",
-      "url": "https://remoteOK.com/remote-jobs/remote-vp-sales-audit-workflow-thomson-reuters-1138923",
-      "source": "Remote OK",
-      "location": "US Only",
-      "eligibility": "Check region",
-      "categories": [
-        "Virtual assistant"
-      ],
-      "posted": "2026-12-14T10:40:45+00:00",
       "salary": "Not stated",
       "kind": ""
     },
