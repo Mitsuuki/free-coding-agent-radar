@@ -1,6 +1,6 @@
 {
-  "updated": "2026-12-18T19:49:53.984266+00:00",
-  "eligible": 208,
+  "updated": "2026-12-19T00:39:22.078534+00:00",
+  "eligible": 198,
   "audits": [
     {
       "repo": "CodebuffAI/freebuff",
@@ -130,17 +130,17 @@
     {
       "repo": "wanderingstan/vibeconf-app",
       "url": "https://github.com/wanderingstan/vibeconf-app",
-      "checked": "2026-11-29T17:57:51.811590+00:00",
+      "checked": "2026-12-19T00:39:22.078534+00:00",
       "status": "Review required",
       "notes": [
         "No exact dependency versions checked; lockfiles and transitive dependencies are not covered."
       ],
       "checks": {
         "license": "MIT",
-        "last_push": "2026-11-28T16:07:17Z",
+        "last_push": "2026-12-18T22:50:55Z",
         "archived": false,
-        "stars": 41,
-        "root_files": 18,
+        "stars": 48,
+        "root_files": 19,
         "security_policy_root": false,
         "dependency_manifests": [
           "package.json",
@@ -158,15 +158,15 @@
     {
       "repo": "elie222/rakazo",
       "url": "https://github.com/elie222/rakazo",
-      "checked": "2026-11-29T17:57:51.811590+00:00",
+      "checked": "2026-12-19T00:39:22.078534+00:00",
       "status": "Limited checks completed",
       "notes": [],
       "checks": {
         "license": "Apache-2.0",
-        "last_push": "2026-11-29T17:55:04Z",
+        "last_push": "2026-12-18T23:56:16Z",
         "archived": false,
-        "stars": 10184,
-        "root_files": 46,
+        "stars": 12097,
+        "root_files": 50,
         "security_policy_root": true,
         "dependency_manifests": [
           "package.json",
@@ -184,17 +184,17 @@
     {
       "repo": "yetone/magpie",
       "url": "https://github.com/yetone/magpie",
-      "checked": "2026-11-29T17:57:51.811590+00:00",
+      "checked": "2026-12-19T00:39:22.078534+00:00",
       "status": "Review required",
       "notes": [
         "No exact dependency versions checked; lockfiles and transitive dependencies are not covered."
       ],
       "checks": {
         "license": "MIT",
-        "last_push": "2026-11-29T17:12:24Z",
+        "last_push": "2026-12-19T00:30:43Z",
         "archived": false,
-        "stars": 43190,
-        "root_files": 26,
+        "stars": 50230,
+        "root_files": 27,
         "security_policy_root": false,
         "dependency_manifests": [
           "go.mod",
@@ -211,7 +211,7 @@
     {
       "repo": "Tencent/WeKnora",
       "url": "https://github.com/Tencent/WeKnora",
-      "checked": "2026-11-29T17:57:51.811590+00:00",
+      "checked": "2026-12-19T00:39:22.078534+00:00",
       "status": "Review required",
       "notes": [
         "License needs manual review.",
@@ -219,10 +219,10 @@
       ],
       "checks": {
         "license": "NOASSERTION",
-        "last_push": "2026-11-27T05:25:06Z",
+        "last_push": "2026-12-18T10:17:46Z",
         "archived": false,
-        "stars": 38444,
-        "root_files": 49,
+        "stars": 39687,
+        "root_files": 50,
         "security_policy_root": true,
         "dependency_manifests": [
           "go.mod",
@@ -6742,17 +6742,17 @@
     {
       "repo": "cloveric/tarobird",
       "url": "https://github.com/cloveric/tarobird",
-      "checked": "2026-11-29T07:40:22.699906+00:00",
+      "checked": "2026-12-19T00:39:22.078534+00:00",
       "status": "Review required",
       "notes": [
         "Some dependency entries were outside the supported or bounded review."
       ],
       "checks": {
         "license": "AGPL-3.0",
-        "last_push": "2026-11-29T07:31:36Z",
+        "last_push": "2026-12-18T11:42:56Z",
         "archived": false,
-        "stars": 309,
-        "root_files": 36,
+        "stars": 757,
+        "root_files": 39,
         "security_policy_root": false,
         "dependency_manifests": [
           "package-lock.json",
@@ -6760,9 +6760,9 @@
         ],
         "install_script_names": [],
         "npm_lifecycle_hooks": [],
-        "exact_pins_found": 30,
+        "exact_pins_found": 31,
         "unresolved_entries": 6,
-        "pins_checked": 30,
+        "pins_checked": 31,
         "known_advisory_matches": 0
       },
       "errors": []
@@ -17315,6 +17315,195 @@
         "unresolved_entries": 0,
         "pins_checked": 0,
         "known_advisory_matches": null
+      },
+      "errors": []
+    },
+    {
+      "repo": "melih-unsal/nightskill",
+      "url": "https://github.com/melih-unsal/nightskill",
+      "checked": "2026-12-19T00:39:22.078534+00:00",
+      "status": "Review required",
+      "notes": [
+        "No exact dependency versions checked; lockfiles and transitive dependencies are not covered."
+      ],
+      "checks": {
+        "license": "Apache-2.0",
+        "last_push": "2026-12-19T00:33:13Z",
+        "archived": false,
+        "stars": 44,
+        "root_files": 20,
+        "security_policy_root": false,
+        "dependency_manifests": [
+          "pyproject.toml"
+        ],
+        "install_script_names": [],
+        "exact_pins_found": 0,
+        "unresolved_entries": 0,
+        "pins_checked": 0,
+        "known_advisory_matches": null
+      },
+      "errors": []
+    },
+    {
+      "repo": "ldakhoa/tether",
+      "url": "https://github.com/ldakhoa/tether",
+      "checked": "2026-12-19T00:39:22.078534+00:00",
+      "status": "Review required",
+      "notes": [
+        "No exact dependency versions checked; lockfiles and transitive dependencies are not covered."
+      ],
+      "checks": {
+        "license": "GPL-3.0",
+        "last_push": "2026-12-19T00:34:11Z",
+        "archived": false,
+        "stars": 37,
+        "root_files": 27,
+        "security_policy_root": true,
+        "dependency_manifests": [],
+        "install_script_names": [],
+        "exact_pins_found": 0,
+        "unresolved_entries": 0,
+        "pins_checked": 0,
+        "known_advisory_matches": null
+      },
+      "errors": []
+    },
+    {
+      "repo": "cloudrift-ai/emmy",
+      "url": "https://github.com/cloudrift-ai/emmy",
+      "checked": "2026-12-19T00:39:22.078534+00:00",
+      "status": "Review required",
+      "notes": [
+        "No exact dependency versions checked; lockfiles and transitive dependencies are not covered.",
+        "Some dependency entries were outside the supported or bounded review."
+      ],
+      "checks": {
+        "license": "Apache-2.0",
+        "last_push": "2026-12-19T00:34:26Z",
+        "archived": false,
+        "stars": 134,
+        "root_files": 36,
+        "security_policy_root": false,
+        "dependency_manifests": [
+          "Cargo.lock",
+          "Cargo.toml",
+          "pyproject.toml",
+          "requirements.txt"
+        ],
+        "install_script_names": [],
+        "exact_pins_found": 0,
+        "unresolved_entries": 2,
+        "pins_checked": 0,
+        "known_advisory_matches": null
+      },
+      "errors": []
+    },
+    {
+      "repo": "1337isnot1337/cops",
+      "url": "https://github.com/1337isnot1337/cops",
+      "checked": "2026-12-19T00:39:22.078534+00:00",
+      "status": "Review required",
+      "notes": [
+        "License needs manual review.",
+        "No exact dependency versions checked; lockfiles and transitive dependencies are not covered."
+      ],
+      "checks": {
+        "license": "NOASSERTION",
+        "last_push": "2026-12-19T00:37:06Z",
+        "archived": false,
+        "stars": 51,
+        "root_files": 19,
+        "security_policy_root": false,
+        "dependency_manifests": [
+          "pyproject.toml"
+        ],
+        "install_script_names": [],
+        "exact_pins_found": 0,
+        "unresolved_entries": 0,
+        "pins_checked": 0,
+        "known_advisory_matches": null
+      },
+      "errors": []
+    },
+    {
+      "repo": "cameleonnbss/Portable-USB-AI-Studio",
+      "url": "https://github.com/cameleonnbss/Portable-USB-AI-Studio",
+      "checked": "2026-12-19T00:39:22.078534+00:00",
+      "status": "Review required",
+      "notes": [
+        "No exact dependency versions checked; lockfiles and transitive dependencies are not covered."
+      ],
+      "checks": {
+        "license": "MIT",
+        "last_push": "2026-12-19T00:32:51Z",
+        "archived": false,
+        "stars": 16,
+        "root_files": 19,
+        "security_policy_root": false,
+        "dependency_manifests": [
+          "package.json"
+        ],
+        "install_script_names": [],
+        "npm_lifecycle_hooks": [],
+        "exact_pins_found": 0,
+        "unresolved_entries": 0,
+        "pins_checked": 0,
+        "known_advisory_matches": null
+      },
+      "errors": []
+    },
+    {
+      "repo": "Arthur-Bressan/non-slop-components",
+      "url": "https://github.com/Arthur-Bressan/non-slop-components",
+      "checked": "2026-12-19T00:39:22.078534+00:00",
+      "status": "Review required",
+      "notes": [
+        "No exact dependency versions checked; lockfiles and transitive dependencies are not covered."
+      ],
+      "checks": {
+        "license": "MIT",
+        "last_push": "2026-12-19T00:35:19Z",
+        "archived": false,
+        "stars": 14,
+        "root_files": 13,
+        "security_policy_root": true,
+        "dependency_manifests": [],
+        "install_script_names": [],
+        "exact_pins_found": 0,
+        "unresolved_entries": 0,
+        "pins_checked": 0,
+        "known_advisory_matches": null
+      },
+      "errors": []
+    },
+    {
+      "repo": "tkadauke/syrus",
+      "url": "https://github.com/tkadauke/syrus",
+      "checked": "2026-12-19T00:39:22.078534+00:00",
+      "status": "Review required",
+      "notes": [
+        "Review installer scripts before running them.",
+        "Some dependency entries were outside the supported or bounded review."
+      ],
+      "checks": {
+        "license": "MIT",
+        "last_push": "2026-12-19T00:37:18Z",
+        "archived": false,
+        "stars": 12,
+        "root_files": 69,
+        "security_policy_root": true,
+        "dependency_manifests": [
+          "package-lock.json",
+          "package.json"
+        ],
+        "install_script_names": [
+          "install.sh"
+        ],
+        "npm_lifecycle_hooks": [],
+        "exact_pins_found": 1,
+        "unresolved_entries": 41,
+        "pins_checked": 1,
+        "known_advisory_matches": 0
       },
       "errors": []
     }
