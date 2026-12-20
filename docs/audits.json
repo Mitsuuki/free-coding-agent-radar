@@ -1,5 +1,5 @@
 {
-  "updated": "2026-12-20T05:15:59.614429+00:00",
+  "updated": "2026-12-20T12:34:47.677955+00:00",
   "eligible": 195,
   "audits": [
     {
@@ -18604,6 +18604,334 @@
         "unresolved_entries": 8,
         "pins_checked": 40,
         "known_advisory_matches": 0
+      },
+      "errors": []
+    },
+    {
+      "repo": "vietnguyen87/v-agents",
+      "url": "https://github.com/vietnguyen87/v-agents",
+      "checked": "2026-12-20T12:34:47.677955+00:00",
+      "status": "Review required",
+      "notes": [
+        "No exact dependency versions checked; lockfiles and transitive dependencies are not covered."
+      ],
+      "checks": {
+        "license": "MIT",
+        "last_push": "2026-12-20T12:28:27Z",
+        "archived": false,
+        "stars": 6,
+        "root_files": 20,
+        "security_policy_root": true,
+        "dependency_manifests": [
+          "go.mod",
+          "go.sum"
+        ],
+        "install_script_names": [],
+        "exact_pins_found": 0,
+        "unresolved_entries": 0,
+        "pins_checked": 0,
+        "known_advisory_matches": null
+      },
+      "errors": []
+    },
+    {
+      "repo": "MengTo/Skills",
+      "url": "https://github.com/MengTo/Skills",
+      "checked": "2026-12-20T12:34:47.677955+00:00",
+      "status": "Review required",
+      "notes": [
+        "No exact dependency versions checked; lockfiles and transitive dependencies are not covered."
+      ],
+      "checks": {
+        "license": "MIT",
+        "last_push": "2026-12-20T12:27:54Z",
+        "archived": false,
+        "stars": 11472,
+        "root_files": 13,
+        "security_policy_root": false,
+        "dependency_manifests": [],
+        "install_script_names": [],
+        "exact_pins_found": 0,
+        "unresolved_entries": 0,
+        "pins_checked": 0,
+        "known_advisory_matches": null
+      },
+      "errors": []
+    },
+    {
+      "repo": "icodehq/icode-dive",
+      "url": "https://github.com/icodehq/icode-dive",
+      "checked": "2026-12-20T12:34:47.677955+00:00",
+      "status": "Review required",
+      "notes": [
+        "No exact dependency versions checked; lockfiles and transitive dependencies are not covered."
+      ],
+      "checks": {
+        "license": "Apache-2.0",
+        "last_push": "2026-12-20T12:33:04Z",
+        "archived": false,
+        "stars": 568,
+        "root_files": 17,
+        "security_policy_root": true,
+        "dependency_manifests": [],
+        "install_script_names": [],
+        "exact_pins_found": 0,
+        "unresolved_entries": 0,
+        "pins_checked": 0,
+        "known_advisory_matches": null
+      },
+      "errors": []
+    },
+    {
+      "repo": "vfarcic/dot-agent-deck",
+      "url": "https://github.com/vfarcic/dot-agent-deck",
+      "checked": "2026-12-20T12:34:47.677955+00:00",
+      "status": "Review required",
+      "notes": [
+        "No exact dependency versions checked; lockfiles and transitive dependencies are not covered."
+      ],
+      "checks": {
+        "license": "MIT",
+        "last_push": "2026-12-20T12:33:10Z",
+        "archived": false,
+        "stars": 144,
+        "root_files": 52,
+        "security_policy_root": false,
+        "dependency_manifests": [
+          "Cargo.lock",
+          "Cargo.toml",
+          "pyproject.toml"
+        ],
+        "install_script_names": [],
+        "exact_pins_found": 0,
+        "unresolved_entries": 0,
+        "pins_checked": 0,
+        "known_advisory_matches": null
+      },
+      "errors": []
+    },
+    {
+      "repo": "acoyfellow/amber",
+      "url": "https://github.com/acoyfellow/amber",
+      "checked": "2026-12-20T12:34:47.677955+00:00",
+      "status": "Review required",
+      "notes": [
+        "Some dependency entries were outside the supported or bounded review."
+      ],
+      "checks": {
+        "license": "MIT",
+        "last_push": "2026-12-20T12:33:45Z",
+        "archived": false,
+        "stars": 12,
+        "root_files": 21,
+        "security_policy_root": false,
+        "dependency_manifests": [
+          "package-lock.json",
+          "package.json"
+        ],
+        "install_script_names": [],
+        "npm_lifecycle_hooks": [],
+        "exact_pins_found": 6,
+        "unresolved_entries": 10,
+        "pins_checked": 6,
+        "known_advisory_matches": 0
+      },
+      "errors": []
+    },
+    {
+      "repo": "Xpropel/Pi-Remote",
+      "url": "https://github.com/Xpropel/Pi-Remote",
+      "checked": "2026-12-20T12:34:47.677955+00:00",
+      "status": "Review required",
+      "notes": [
+        "No exact dependency versions checked; lockfiles and transitive dependencies are not covered.",
+        "Some dependency entries were outside the supported or bounded review."
+      ],
+      "checks": {
+        "license": "MIT",
+        "last_push": "2026-12-20T12:31:22Z",
+        "archived": false,
+        "stars": 342,
+        "root_files": 26,
+        "security_policy_root": false,
+        "dependency_manifests": [
+          "package-lock.json",
+          "package.json"
+        ],
+        "install_script_names": [],
+        "npm_lifecycle_hooks": [],
+        "exact_pins_found": 0,
+        "unresolved_entries": 2,
+        "pins_checked": 0,
+        "known_advisory_matches": null
+      },
+      "errors": []
+    },
+    {
+      "repo": "JKHeadley/instar",
+      "url": "https://github.com/JKHeadley/instar",
+      "checked": "2026-12-20T12:34:47.677955+00:00",
+      "status": "Review required",
+      "notes": [
+        "npm install lifecycle hooks are declared; inspect before installation.",
+        "Published advisories match one or more checked dependency versions; review upgrades before use.",
+        "Some dependency entries were outside the supported or bounded review."
+      ],
+      "checks": {
+        "license": "MIT",
+        "last_push": "2026-12-20T12:27:47Z",
+        "archived": false,
+        "stars": 87,
+        "root_files": 70,
+        "security_policy_root": true,
+        "dependency_manifests": [
+          "package-lock.json",
+          "package.json",
+          "pnpm-lock.yaml"
+        ],
+        "install_script_names": [],
+        "npm_lifecycle_hooks": [
+          "postinstall",
+          "prepare"
+        ],
+        "exact_pins_found": 8,
+        "unresolved_entries": 38,
+        "pins_checked": 8,
+        "known_advisory_matches": 2
+      },
+      "errors": []
+    },
+    {
+      "repo": "Sanne/incus-spawn",
+      "url": "https://github.com/Sanne/incus-spawn",
+      "checked": "2026-12-20T12:34:47.677955+00:00",
+      "status": "Review required",
+      "notes": [
+        "Review installer scripts before running them.",
+        "No exact dependency versions checked; lockfiles and transitive dependencies are not covered."
+      ],
+      "checks": {
+        "license": "Apache-2.0",
+        "last_push": "2026-12-20T12:33:16Z",
+        "archived": false,
+        "stars": 78,
+        "root_files": 37,
+        "security_policy_root": false,
+        "dependency_manifests": [],
+        "install_script_names": [
+          "install.sh"
+        ],
+        "exact_pins_found": 0,
+        "unresolved_entries": 0,
+        "pins_checked": 0,
+        "known_advisory_matches": null
+      },
+      "errors": []
+    },
+    {
+      "repo": "lifeidle/qwen4-35b-a3b-benchmarks",
+      "url": "https://github.com/lifeidle/qwen4-35b-a3b-benchmarks",
+      "checked": "2026-12-20T12:34:47.677955+00:00",
+      "status": "Review required",
+      "notes": [
+        "License needs manual review.",
+        "No exact dependency versions checked; lockfiles and transitive dependencies are not covered."
+      ],
+      "checks": {
+        "license": "Not detected",
+        "last_push": "2026-12-20T12:29:50Z",
+        "archived": false,
+        "stars": 33,
+        "root_files": 3,
+        "security_policy_root": false,
+        "dependency_manifests": [],
+        "install_script_names": [],
+        "exact_pins_found": 0,
+        "unresolved_entries": 0,
+        "pins_checked": 0,
+        "known_advisory_matches": null
+      },
+      "errors": []
+    },
+    {
+      "repo": "superzero11/uiset",
+      "url": "https://github.com/superzero11/uiset",
+      "checked": "2026-12-20T12:34:47.677955+00:00",
+      "status": "Review required",
+      "notes": [
+        "npm install lifecycle hooks are declared; inspect before installation."
+      ],
+      "checks": {
+        "license": "MIT",
+        "last_push": "2026-12-20T12:30:27Z",
+        "archived": false,
+        "stars": 11,
+        "root_files": 38,
+        "security_policy_root": true,
+        "dependency_manifests": [
+          "package.json",
+          "pnpm-lock.yaml"
+        ],
+        "install_script_names": [],
+        "npm_lifecycle_hooks": [
+          "prepare"
+        ],
+        "exact_pins_found": 36,
+        "unresolved_entries": 0,
+        "pins_checked": 36,
+        "known_advisory_matches": 0
+      },
+      "errors": []
+    },
+    {
+      "repo": "CedarLoom/cedarloom",
+      "url": "https://github.com/CedarLoom/cedarloom",
+      "checked": "2026-12-20T12:34:47.677955+00:00",
+      "status": "Review required",
+      "notes": [
+        "Some dependency entries were outside the supported or bounded review."
+      ],
+      "checks": {
+        "license": "MIT",
+        "last_push": "2026-12-20T12:34:23Z",
+        "archived": false,
+        "stars": 8,
+        "root_files": 30,
+        "security_policy_root": true,
+        "dependency_manifests": [
+          "package.json",
+          "pnpm-lock.yaml"
+        ],
+        "install_script_names": [],
+        "npm_lifecycle_hooks": [],
+        "exact_pins_found": 3,
+        "unresolved_entries": 5,
+        "pins_checked": 3,
+        "known_advisory_matches": 0
+      },
+      "errors": []
+    },
+    {
+      "repo": "mickes66/himla-weather",
+      "url": "https://github.com/mickes66/himla-weather",
+      "checked": "2026-12-20T12:34:47.677955+00:00",
+      "status": "Review required",
+      "notes": [
+        "No exact dependency versions checked; lockfiles and transitive dependencies are not covered."
+      ],
+      "checks": {
+        "license": "LGPL-3.0",
+        "last_push": "2026-12-20T12:34:28Z",
+        "archived": false,
+        "stars": 7,
+        "root_files": 20,
+        "security_policy_root": false,
+        "dependency_manifests": [],
+        "install_script_names": [],
+        "exact_pins_found": 0,
+        "unresolved_entries": 0,
+        "pins_checked": 0,
+        "known_advisory_matches": null
       },
       "errors": []
     }
