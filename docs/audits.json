@@ -1,6 +1,6 @@
 {
-  "updated": "2026-12-19T21:27:53.963269+00:00",
-  "eligible": 196,
+  "updated": "2026-12-20T05:15:59.614429+00:00",
+  "eligible": 195,
   "audits": [
     {
       "repo": "CodebuffAI/freebuff",
@@ -2323,16 +2323,16 @@
     {
       "repo": "alirezasafaei-dev/awesome-free-llm-apis-ir",
       "url": "https://github.com/alirezasafaei-dev/awesome-free-llm-apis-ir",
-      "checked": "2026-11-23T13:08:28.527042+00:00",
+      "checked": "2026-12-20T05:15:59.614429+00:00",
       "status": "Review required",
       "notes": [
         "Some dependency entries were outside the supported or bounded review."
       ],
       "checks": {
         "license": "MIT",
-        "last_push": "2026-11-09T21:25:21Z",
+        "last_push": "2026-12-19T21:59:11Z",
         "archived": false,
-        "stars": 15,
+        "stars": 16,
         "root_files": 35,
         "security_policy_root": true,
         "dependency_manifests": [
@@ -7419,7 +7419,7 @@
     {
       "repo": "eugeniughelbur/obsidian-second-brain",
       "url": "https://github.com/eugeniughelbur/obsidian-second-brain",
-      "checked": "2026-11-30T00:26:33.830401+00:00",
+      "checked": "2026-12-20T05:15:59.614429+00:00",
       "status": "Review required",
       "notes": [
         "Review installer scripts before running them.",
@@ -7427,10 +7427,10 @@
       ],
       "checks": {
         "license": "MIT",
-        "last_push": "2026-11-30T00:25:55Z",
+        "last_push": "2026-12-20T01:02:00Z",
         "archived": false,
-        "stars": 5504,
-        "root_files": 40,
+        "stars": 5739,
+        "root_files": 41,
         "security_policy_root": true,
         "dependency_manifests": [
           "pyproject.toml",
@@ -7701,7 +7701,7 @@
     {
       "repo": "huggingface/transformers",
       "url": "https://github.com/huggingface/transformers",
-      "checked": "2026-11-30T13:57:51.172463+00:00",
+      "checked": "2026-12-20T05:15:59.614429+00:00",
       "status": "Review required",
       "notes": [
         "Review installer scripts before running them.",
@@ -7709,9 +7709,9 @@
       ],
       "checks": {
         "license": "Apache-2.0",
-        "last_push": "2026-11-30T13:53:10Z",
+        "last_push": "2026-12-20T00:51:06Z",
         "archived": false,
-        "stars": 169423,
+        "stars": 170036,
         "root_files": 32,
         "security_policy_root": true,
         "dependency_manifests": [
@@ -18356,6 +18356,254 @@
         "unresolved_entries": 2,
         "pins_checked": 0,
         "known_advisory_matches": null
+      },
+      "errors": []
+    },
+    {
+      "repo": "wwind123/coding-review-agent-loop",
+      "url": "https://github.com/wwind123/coding-review-agent-loop",
+      "checked": "2026-12-20T05:15:59.614429+00:00",
+      "status": "Review required",
+      "notes": [
+        "No exact dependency versions checked; lockfiles and transitive dependencies are not covered."
+      ],
+      "checks": {
+        "license": "MIT",
+        "last_push": "2026-12-20T05:10:55Z",
+        "archived": false,
+        "stars": 13,
+        "root_files": 12,
+        "security_policy_root": false,
+        "dependency_manifests": [
+          "pyproject.toml"
+        ],
+        "install_script_names": [],
+        "exact_pins_found": 0,
+        "unresolved_entries": 0,
+        "pins_checked": 0,
+        "known_advisory_matches": null
+      },
+      "errors": []
+    },
+    {
+      "repo": "aoci-spec/aoci-code",
+      "url": "https://github.com/aoci-spec/aoci-code",
+      "checked": "2026-12-20T05:15:59.614429+00:00",
+      "status": "Review required",
+      "notes": [
+        "License needs manual review.",
+        "No exact dependency versions checked; lockfiles and transitive dependencies are not covered."
+      ],
+      "checks": {
+        "license": "NOASSERTION",
+        "last_push": "2026-12-20T05:07:20Z",
+        "archived": false,
+        "stars": 3343,
+        "root_files": 35,
+        "security_policy_root": true,
+        "dependency_manifests": [
+          "go.mod",
+          "go.sum"
+        ],
+        "install_script_names": [],
+        "exact_pins_found": 0,
+        "unresolved_entries": 0,
+        "pins_checked": 0,
+        "known_advisory_matches": null
+      },
+      "errors": []
+    },
+    {
+      "repo": "mlflow/mlflow",
+      "url": "https://github.com/mlflow/mlflow",
+      "checked": "2026-12-20T05:15:59.614429+00:00",
+      "status": "Review required",
+      "notes": [
+        "No exact dependency versions checked; lockfiles and transitive dependencies are not covered."
+      ],
+      "checks": {
+        "license": "Apache-2.0",
+        "last_push": "2026-12-20T05:13:23Z",
+        "archived": false,
+        "stars": 29299,
+        "root_files": 46,
+        "security_policy_root": true,
+        "dependency_manifests": [
+          "pyproject.toml",
+          "uv.lock"
+        ],
+        "install_script_names": [],
+        "exact_pins_found": 0,
+        "unresolved_entries": 0,
+        "pins_checked": 0,
+        "known_advisory_matches": null
+      },
+      "errors": []
+    },
+    {
+      "repo": "Paca-AI/paca",
+      "url": "https://github.com/Paca-AI/paca",
+      "checked": "2026-12-20T05:15:59.614429+00:00",
+      "status": "Review required",
+      "notes": [
+        "No exact dependency versions checked; lockfiles and transitive dependencies are not covered."
+      ],
+      "checks": {
+        "license": "Apache-2.0",
+        "last_push": "2026-12-20T05:15:40Z",
+        "archived": false,
+        "stars": 2215,
+        "root_files": 13,
+        "security_policy_root": true,
+        "dependency_manifests": [],
+        "install_script_names": [],
+        "exact_pins_found": 0,
+        "unresolved_entries": 0,
+        "pins_checked": 0,
+        "known_advisory_matches": null
+      },
+      "errors": []
+    },
+    {
+      "repo": "amirfish1/ccc",
+      "url": "https://github.com/amirfish1/ccc",
+      "checked": "2026-12-20T05:15:59.614429+00:00",
+      "status": "Review required",
+      "notes": [
+        "License needs manual review.",
+        "No exact dependency versions checked; lockfiles and transitive dependencies are not covered."
+      ],
+      "checks": {
+        "license": "NOASSERTION",
+        "last_push": "2026-12-20T05:13:00Z",
+        "archived": false,
+        "stars": 237,
+        "root_files": 70,
+        "security_policy_root": true,
+        "dependency_manifests": [
+          "pyproject.toml"
+        ],
+        "install_script_names": [],
+        "exact_pins_found": 0,
+        "unresolved_entries": 0,
+        "pins_checked": 0,
+        "known_advisory_matches": null
+      },
+      "errors": []
+    },
+    {
+      "repo": "querystory/tmux-rc",
+      "url": "https://github.com/querystory/tmux-rc",
+      "checked": "2026-12-20T05:15:59.614429+00:00",
+      "status": "Limited checks completed",
+      "notes": [],
+      "checks": {
+        "license": "MIT",
+        "last_push": "2026-12-20T05:11:09Z",
+        "archived": false,
+        "stars": 7,
+        "root_files": 23,
+        "security_policy_root": true,
+        "dependency_manifests": [
+          "package-lock.json",
+          "package.json",
+          "pyproject.toml",
+          "uv.lock"
+        ],
+        "install_script_names": [],
+        "npm_lifecycle_hooks": [],
+        "exact_pins_found": 5,
+        "unresolved_entries": 0,
+        "pins_checked": 5,
+        "known_advisory_matches": 0
+      },
+      "errors": []
+    },
+    {
+      "repo": "experientiallabs/experiential",
+      "url": "https://github.com/experientiallabs/experiential",
+      "checked": "2026-12-20T05:15:59.614429+00:00",
+      "status": "Review required",
+      "notes": [
+        "Review installer scripts before running them.",
+        "No exact dependency versions checked; lockfiles and transitive dependencies are not covered."
+      ],
+      "checks": {
+        "license": "Apache-2.0",
+        "last_push": "2026-12-20T05:12:02Z",
+        "archived": false,
+        "stars": 24726,
+        "root_files": 19,
+        "security_policy_root": false,
+        "dependency_manifests": [
+          "pyproject.toml",
+          "uv.lock"
+        ],
+        "install_script_names": [
+          "SETUP.md"
+        ],
+        "exact_pins_found": 0,
+        "unresolved_entries": 0,
+        "pins_checked": 0,
+        "known_advisory_matches": null
+      },
+      "errors": []
+    },
+    {
+      "repo": "rshu/TrajViz",
+      "url": "https://github.com/rshu/TrajViz",
+      "checked": "2026-12-20T05:15:59.614429+00:00",
+      "status": "Review required",
+      "notes": [
+        "No exact dependency versions checked; lockfiles and transitive dependencies are not covered."
+      ],
+      "checks": {
+        "license": "MIT",
+        "last_push": "2026-12-20T05:10:19Z",
+        "archived": false,
+        "stars": 13,
+        "root_files": 14,
+        "security_policy_root": true,
+        "dependency_manifests": [
+          "pyproject.toml",
+          "uv.lock"
+        ],
+        "install_script_names": [],
+        "exact_pins_found": 0,
+        "unresolved_entries": 0,
+        "pins_checked": 0,
+        "known_advisory_matches": null
+      },
+      "errors": []
+    },
+    {
+      "repo": "parthit/botrbac",
+      "url": "https://github.com/parthit/botrbac",
+      "checked": "2026-12-20T05:15:59.614429+00:00",
+      "status": "Review required",
+      "notes": [
+        "Some dependency entries were outside the supported or bounded review."
+      ],
+      "checks": {
+        "license": "MIT",
+        "last_push": "2026-12-20T05:15:28Z",
+        "archived": false,
+        "stars": 7,
+        "root_files": 30,
+        "security_policy_root": true,
+        "dependency_manifests": [
+          "package-lock.json",
+          "package.json",
+          "pyproject.toml",
+          "requirements.txt",
+          "uv.lock"
+        ],
+        "install_script_names": [],
+        "npm_lifecycle_hooks": [],
+        "exact_pins_found": 63,
+        "unresolved_entries": 8,
+        "pins_checked": 40,
+        "known_advisory_matches": 0
       },
       "errors": []
     }
