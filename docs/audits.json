@@ -1,6 +1,6 @@
 {
-  "updated": "2026-12-21T00:29:15.050278+00:00",
-  "eligible": 193,
+  "updated": "2026-12-21T10:50:55.418519+00:00",
+  "eligible": 192,
   "audits": [
     {
       "repo": "CodebuffAI/freebuff",
@@ -8058,16 +8058,16 @@
     {
       "repo": "abordage/awesome-mcp",
       "url": "https://github.com/abordage/awesome-mcp",
-      "checked": "2026-12-01T05:53:14.155484+00:00",
+      "checked": "2026-12-21T10:50:55.418519+00:00",
       "status": "Review required",
       "notes": [
         "No exact dependency versions checked; lockfiles and transitive dependencies are not covered."
       ],
       "checks": {
         "license": "MIT",
-        "last_push": "2026-12-01T05:50:16Z",
+        "last_push": "2026-12-21T10:49:50Z",
         "archived": false,
-        "stars": 31,
+        "stars": 35,
         "root_files": 5,
         "security_policy_root": false,
         "dependency_manifests": [],
@@ -19160,6 +19160,306 @@
         "unresolved_entries": 30,
         "pins_checked": 1,
         "known_advisory_matches": 0
+      },
+      "errors": []
+    },
+    {
+      "repo": "router-for-me/CLIProxyAPI",
+      "url": "https://github.com/router-for-me/CLIProxyAPI",
+      "checked": "2026-12-21T10:50:55.418519+00:00",
+      "status": "Review required",
+      "notes": [
+        "No exact dependency versions checked; lockfiles and transitive dependencies are not covered."
+      ],
+      "checks": {
+        "license": "MIT",
+        "last_push": "2026-12-21T10:44:55Z",
+        "archived": false,
+        "stars": 61075,
+        "root_files": 27,
+        "security_policy_root": false,
+        "dependency_manifests": [
+          "go.mod",
+          "go.sum"
+        ],
+        "install_script_names": [],
+        "exact_pins_found": 0,
+        "unresolved_entries": 0,
+        "pins_checked": 0,
+        "known_advisory_matches": null
+      },
+      "errors": []
+    },
+    {
+      "repo": "everyinfra/everyinfra-agent-plugins",
+      "url": "https://github.com/everyinfra/everyinfra-agent-plugins",
+      "checked": "2026-12-21T10:50:55.418519+00:00",
+      "status": "Review required",
+      "notes": [
+        "No exact dependency versions checked; lockfiles and transitive dependencies are not covered."
+      ],
+      "checks": {
+        "license": "Apache-2.0",
+        "last_push": "2026-12-21T10:43:57Z",
+        "archived": false,
+        "stars": 2029,
+        "root_files": 37,
+        "security_policy_root": true,
+        "dependency_manifests": [],
+        "install_script_names": [],
+        "exact_pins_found": 0,
+        "unresolved_entries": 0,
+        "pins_checked": 0,
+        "known_advisory_matches": null
+      },
+      "errors": []
+    },
+    {
+      "repo": "ordewell/ordewell",
+      "url": "https://github.com/ordewell/ordewell",
+      "checked": "2026-12-21T10:50:55.418519+00:00",
+      "status": "Review required",
+      "notes": [
+        "Some dependency entries were outside the supported or bounded review."
+      ],
+      "checks": {
+        "license": "Apache-2.0",
+        "last_push": "2026-12-21T10:46:29Z",
+        "archived": false,
+        "stars": 233,
+        "root_files": 39,
+        "security_policy_root": true,
+        "dependency_manifests": [
+          "package-lock.json",
+          "package.json"
+        ],
+        "install_script_names": [],
+        "npm_lifecycle_hooks": [],
+        "exact_pins_found": 1,
+        "unresolved_entries": 10,
+        "pins_checked": 1,
+        "known_advisory_matches": 0
+      },
+      "errors": []
+    },
+    {
+      "repo": "Cyberpradeep/ZeroKey",
+      "url": "https://github.com/Cyberpradeep/ZeroKey",
+      "checked": "2026-12-21T10:50:55.418519+00:00",
+      "status": "Review required",
+      "notes": [
+        "License needs manual review.",
+        "No exact dependency versions checked; lockfiles and transitive dependencies are not covered.",
+        "Some dependency entries were outside the supported or bounded review."
+      ],
+      "checks": {
+        "license": "Not detected",
+        "last_push": "2026-12-21T09:14:52Z",
+        "archived": false,
+        "stars": 18,
+        "root_files": 13,
+        "security_policy_root": false,
+        "dependency_manifests": [
+          "requirements.txt"
+        ],
+        "install_script_names": [],
+        "exact_pins_found": 0,
+        "unresolved_entries": 9,
+        "pins_checked": 0,
+        "known_advisory_matches": null
+      },
+      "errors": []
+    },
+    {
+      "repo": "open-free-llm-api/free-llm-models-python",
+      "url": "https://github.com/open-free-llm-api/free-llm-models-python",
+      "checked": "2026-12-21T10:50:55.418519+00:00",
+      "status": "Review required",
+      "notes": [
+        "License needs manual review.",
+        "No exact dependency versions checked; lockfiles and transitive dependencies are not covered."
+      ],
+      "checks": {
+        "license": "Not detected",
+        "last_push": "2026-12-21T09:26:44Z",
+        "archived": false,
+        "stars": 16,
+        "root_files": 10,
+        "security_policy_root": false,
+        "dependency_manifests": [
+          "pyproject.toml"
+        ],
+        "install_script_names": [],
+        "exact_pins_found": 0,
+        "unresolved_entries": 0,
+        "pins_checked": 0,
+        "known_advisory_matches": null
+      },
+      "errors": []
+    },
+    {
+      "repo": "open-free-llm-api/free-llm-models",
+      "url": "https://github.com/open-free-llm-api/free-llm-models",
+      "checked": "2026-12-21T10:50:55.418519+00:00",
+      "status": "Review required",
+      "notes": [
+        "License needs manual review.",
+        "No exact dependency versions checked; lockfiles and transitive dependencies are not covered."
+      ],
+      "checks": {
+        "license": "Not detected",
+        "last_push": "2026-12-21T09:26:33Z",
+        "archived": false,
+        "stars": 13,
+        "root_files": 9,
+        "security_policy_root": false,
+        "dependency_manifests": [
+          "package.json"
+        ],
+        "install_script_names": [],
+        "npm_lifecycle_hooks": [],
+        "exact_pins_found": 0,
+        "unresolved_entries": 0,
+        "pins_checked": 0,
+        "known_advisory_matches": null
+      },
+      "errors": []
+    },
+    {
+      "repo": "EverMind-AI/EverOS",
+      "url": "https://github.com/EverMind-AI/EverOS",
+      "checked": "2026-12-21T10:50:55.418519+00:00",
+      "status": "Review required",
+      "notes": [
+        "No exact dependency versions checked; lockfiles and transitive dependencies are not covered."
+      ],
+      "checks": {
+        "license": "Apache-2.0",
+        "last_push": "2026-12-21T10:47:18Z",
+        "archived": false,
+        "stars": 14123,
+        "root_files": 35,
+        "security_policy_root": true,
+        "dependency_manifests": [
+          "pyproject.toml",
+          "uv.lock"
+        ],
+        "install_script_names": [],
+        "exact_pins_found": 0,
+        "unresolved_entries": 0,
+        "pins_checked": 0,
+        "known_advisory_matches": null
+      },
+      "errors": []
+    },
+    {
+      "repo": "kaithoughtarchitect/toppingout",
+      "url": "https://github.com/kaithoughtarchitect/toppingout",
+      "checked": "2026-12-21T10:50:55.418519+00:00",
+      "status": "Review required",
+      "notes": [
+        "Review installer scripts before running them.",
+        "No exact dependency versions checked; lockfiles and transitive dependencies are not covered."
+      ],
+      "checks": {
+        "license": "MIT",
+        "last_push": "2026-12-21T10:49:20Z",
+        "archived": false,
+        "stars": 90,
+        "root_files": 32,
+        "security_policy_root": false,
+        "dependency_manifests": [],
+        "install_script_names": [
+          "SETUP.md"
+        ],
+        "exact_pins_found": 0,
+        "unresolved_entries": 0,
+        "pins_checked": 0,
+        "known_advisory_matches": null
+      },
+      "errors": []
+    },
+    {
+      "repo": "686f6c61/Workshop-IA-Agentes-Herramientas",
+      "url": "https://github.com/686f6c61/Workshop-IA-Agentes-Herramientas",
+      "checked": "2026-12-21T10:50:55.418519+00:00",
+      "status": "Review required",
+      "notes": [
+        "No exact dependency versions checked; lockfiles and transitive dependencies are not covered.",
+        "Some dependency entries were outside the supported or bounded review."
+      ],
+      "checks": {
+        "license": "MIT",
+        "last_push": "2026-12-21T10:43:51Z",
+        "archived": false,
+        "stars": 45,
+        "root_files": 18,
+        "security_policy_root": false,
+        "dependency_manifests": [
+          "package-lock.json",
+          "package.json"
+        ],
+        "install_script_names": [],
+        "npm_lifecycle_hooks": [],
+        "exact_pins_found": 0,
+        "unresolved_entries": 6,
+        "pins_checked": 0,
+        "known_advisory_matches": null
+      },
+      "errors": []
+    },
+    {
+      "repo": "tomgrin10/paseo-follow-up",
+      "url": "https://github.com/tomgrin10/paseo-follow-up",
+      "checked": "2026-12-21T10:50:55.418519+00:00",
+      "status": "Review required",
+      "notes": [
+        "npm install lifecycle hooks are declared; inspect before installation.",
+        "Some dependency entries were outside the supported or bounded review."
+      ],
+      "checks": {
+        "license": "MIT",
+        "last_push": "2026-12-21T10:50:07Z",
+        "archived": false,
+        "stars": 15,
+        "root_files": 34,
+        "security_policy_root": true,
+        "dependency_manifests": [
+          "package-lock.json",
+          "package.json"
+        ],
+        "install_script_names": [],
+        "npm_lifecycle_hooks": [
+          "prepare"
+        ],
+        "exact_pins_found": 11,
+        "unresolved_entries": 6,
+        "pins_checked": 11,
+        "known_advisory_matches": 0
+      },
+      "errors": []
+    },
+    {
+      "repo": "oozoofrog/cydeck",
+      "url": "https://github.com/oozoofrog/cydeck",
+      "checked": "2026-12-21T10:50:55.418519+00:00",
+      "status": "Review required",
+      "notes": [
+        "No exact dependency versions checked; lockfiles and transitive dependencies are not covered."
+      ],
+      "checks": {
+        "license": "MIT",
+        "last_push": "2026-12-21T10:44:32Z",
+        "archived": false,
+        "stars": 13,
+        "root_files": 20,
+        "security_policy_root": false,
+        "dependency_manifests": [],
+        "install_script_names": [],
+        "exact_pins_found": 0,
+        "unresolved_entries": 0,
+        "pins_checked": 0,
+        "known_advisory_matches": null
       },
       "errors": []
     }
