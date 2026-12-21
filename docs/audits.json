@@ -1,6 +1,6 @@
 {
-  "updated": "2026-12-21T10:50:55.418519+00:00",
-  "eligible": 192,
+  "updated": "2026-12-21T21:09:36.360497+00:00",
+  "eligible": 198,
   "audits": [
     {
       "repo": "CodebuffAI/freebuff",
@@ -608,7 +608,7 @@
     {
       "repo": "Agentic-System-Lab/harness-relay",
       "url": "https://github.com/Agentic-System-Lab/harness-relay",
-      "checked": "2026-11-22T11:31:10.709652+00:00",
+      "checked": "2026-12-21T21:09:36.360497+00:00",
       "status": "Review required",
       "notes": [
         "License needs manual review.",
@@ -616,10 +616,10 @@
       ],
       "checks": {
         "license": "NOASSERTION",
-        "last_push": "2026-11-22T11:30:02Z",
+        "last_push": "2026-12-21T21:08:02Z",
         "archived": false,
-        "stars": 36,
-        "root_files": 32,
+        "stars": 74,
+        "root_files": 44,
         "security_policy_root": true,
         "dependency_manifests": [
           "package-lock.json",
@@ -628,7 +628,7 @@
         "install_script_names": [],
         "npm_lifecycle_hooks": [],
         "exact_pins_found": 2,
-        "unresolved_entries": 32,
+        "unresolved_entries": 43,
         "pins_checked": 2,
         "known_advisory_matches": 0
       },
@@ -8630,7 +8630,7 @@
     {
       "repo": "multica-ai/multica",
       "url": "https://github.com/multica-ai/multica",
-      "checked": "2026-12-03T02:37:22.905728+00:00",
+      "checked": "2026-12-21T21:09:36.360497+00:00",
       "status": "Review required",
       "notes": [
         "License needs manual review.",
@@ -8639,9 +8639,9 @@
       ],
       "checks": {
         "license": "NOASSERTION",
-        "last_push": "2026-12-03T02:35:46Z",
+        "last_push": "2026-12-21T19:11:03Z",
         "archived": false,
-        "stars": 58870,
+        "stars": 61196,
         "root_files": 54,
         "security_policy_root": true,
         "dependency_manifests": [
@@ -10525,7 +10525,7 @@
     {
       "repo": "asheshgoplani/agent-deck",
       "url": "https://github.com/asheshgoplani/agent-deck",
-      "checked": "2026-12-06T00:14:25.362859+00:00",
+      "checked": "2026-12-21T21:09:36.360497+00:00",
       "status": "Review required",
       "notes": [
         "Review installer scripts before running them.",
@@ -10533,9 +10533,9 @@
       ],
       "checks": {
         "license": "MIT",
-        "last_push": "2026-12-06T00:08:07Z",
+        "last_push": "2026-12-21T11:55:27Z",
         "archived": false,
-        "stars": 1360,
+        "stars": 1430,
         "root_files": 45,
         "security_policy_root": true,
         "dependency_manifests": [
@@ -19460,6 +19460,258 @@
         "unresolved_entries": 0,
         "pins_checked": 0,
         "known_advisory_matches": null
+      },
+      "errors": []
+    },
+    {
+      "repo": "juninmd/tokenix",
+      "url": "https://github.com/juninmd/tokenix",
+      "checked": "2026-12-21T21:09:36.360497+00:00",
+      "status": "Review required",
+      "notes": [
+        "No exact dependency versions checked; lockfiles and transitive dependencies are not covered."
+      ],
+      "checks": {
+        "license": "MIT",
+        "last_push": "2026-12-21T21:09:16Z",
+        "archived": false,
+        "stars": 16,
+        "root_files": 28,
+        "security_policy_root": true,
+        "dependency_manifests": [
+          "Cargo.lock",
+          "Cargo.toml"
+        ],
+        "install_script_names": [],
+        "exact_pins_found": 0,
+        "unresolved_entries": 0,
+        "pins_checked": 0,
+        "known_advisory_matches": null
+      },
+      "errors": []
+    },
+    {
+      "repo": "knowsuchagency/mcp2cli",
+      "url": "https://github.com/knowsuchagency/mcp2cli",
+      "checked": "2026-12-21T21:09:36.360497+00:00",
+      "status": "Review required",
+      "notes": [
+        "No exact dependency versions checked; lockfiles and transitive dependencies are not covered."
+      ],
+      "checks": {
+        "license": "MIT",
+        "last_push": "2026-12-21T21:03:41Z",
+        "archived": false,
+        "stars": 2462,
+        "root_files": 14,
+        "security_policy_root": false,
+        "dependency_manifests": [
+          "go.mod",
+          "go.sum",
+          "pyproject.toml",
+          "uv.lock"
+        ],
+        "install_script_names": [],
+        "exact_pins_found": 0,
+        "unresolved_entries": 0,
+        "pins_checked": 0,
+        "known_advisory_matches": null
+      },
+      "errors": []
+    },
+    {
+      "repo": "RevylAI/revyl-cli",
+      "url": "https://github.com/RevylAI/revyl-cli",
+      "checked": "2026-12-21T21:09:36.360497+00:00",
+      "status": "Review required",
+      "notes": [
+        "No exact dependency versions checked; lockfiles and transitive dependencies are not covered."
+      ],
+      "checks": {
+        "license": "MIT",
+        "last_push": "2026-12-21T21:06:30Z",
+        "archived": false,
+        "stars": 527,
+        "root_files": 30,
+        "security_policy_root": false,
+        "dependency_manifests": [
+          "go.mod",
+          "go.sum"
+        ],
+        "install_script_names": [],
+        "exact_pins_found": 0,
+        "unresolved_entries": 0,
+        "pins_checked": 0,
+        "known_advisory_matches": null
+      },
+      "errors": []
+    },
+    {
+      "repo": "BerriAI/moyai",
+      "url": "https://github.com/BerriAI/moyai",
+      "checked": "2026-12-21T21:09:36.360497+00:00",
+      "status": "Review required",
+      "notes": [
+        "Published advisories match one or more checked dependency versions; review upgrades before use.",
+        "Some dependency entries were outside the supported or bounded review."
+      ],
+      "checks": {
+        "license": "MIT",
+        "last_push": "2026-12-21T21:08:27Z",
+        "archived": false,
+        "stars": 378,
+        "root_files": 17,
+        "security_policy_root": false,
+        "dependency_manifests": [
+          "package-lock.json",
+          "package.json"
+        ],
+        "install_script_names": [],
+        "npm_lifecycle_hooks": [],
+        "exact_pins_found": 1,
+        "unresolved_entries": 3,
+        "pins_checked": 1,
+        "known_advisory_matches": 1
+      },
+      "errors": []
+    },
+    {
+      "repo": "AceDataCloud/Skills",
+      "url": "https://github.com/AceDataCloud/Skills",
+      "checked": "2026-12-21T21:09:36.360497+00:00",
+      "status": "Review required",
+      "notes": [
+        "License needs manual review.",
+        "npm install lifecycle hooks are declared; inspect before installation.",
+        "No exact dependency versions checked; lockfiles and transitive dependencies are not covered."
+      ],
+      "checks": {
+        "license": "NOASSERTION",
+        "last_push": "2026-12-21T21:06:34Z",
+        "archived": false,
+        "stars": 18,
+        "root_files": 25,
+        "security_policy_root": false,
+        "dependency_manifests": [
+          "package.json"
+        ],
+        "install_script_names": [],
+        "npm_lifecycle_hooks": [
+          "postinstall"
+        ],
+        "exact_pins_found": 0,
+        "unresolved_entries": 0,
+        "pins_checked": 0,
+        "known_advisory_matches": null
+      },
+      "errors": []
+    },
+    {
+      "repo": "Piebald-AI/claude-code-system-prompts",
+      "url": "https://github.com/Piebald-AI/claude-code-system-prompts",
+      "checked": "2026-12-21T21:09:36.360497+00:00",
+      "status": "Review required",
+      "notes": [
+        "No exact dependency versions checked; lockfiles and transitive dependencies are not covered."
+      ],
+      "checks": {
+        "license": "MIT",
+        "last_push": "2026-12-21T21:06:50Z",
+        "archived": false,
+        "stars": 13367,
+        "root_files": 9,
+        "security_policy_root": false,
+        "dependency_manifests": [],
+        "install_script_names": [],
+        "exact_pins_found": 0,
+        "unresolved_entries": 0,
+        "pins_checked": 0,
+        "known_advisory_matches": null
+      },
+      "errors": []
+    },
+    {
+      "repo": "DidroAI/sap-ui-mcp",
+      "url": "https://github.com/DidroAI/sap-ui-mcp",
+      "checked": "2026-12-21T21:09:36.360497+00:00",
+      "status": "Review required",
+      "notes": [
+        "Some dependency entries were outside the supported or bounded review."
+      ],
+      "checks": {
+        "license": "MIT",
+        "last_push": "2026-12-21T21:08:00Z",
+        "archived": false,
+        "stars": 104,
+        "root_files": 31,
+        "security_policy_root": true,
+        "dependency_manifests": [
+          "package.json"
+        ],
+        "install_script_names": [],
+        "npm_lifecycle_hooks": [],
+        "exact_pins_found": 7,
+        "unresolved_entries": 1,
+        "pins_checked": 7,
+        "known_advisory_matches": 0
+      },
+      "errors": []
+    },
+    {
+      "repo": "garagon/aguara",
+      "url": "https://github.com/garagon/aguara",
+      "checked": "2026-12-21T21:09:36.360497+00:00",
+      "status": "Review required",
+      "notes": [
+        "Review installer scripts before running them.",
+        "No exact dependency versions checked; lockfiles and transitive dependencies are not covered."
+      ],
+      "checks": {
+        "license": "Apache-2.0",
+        "last_push": "2026-12-21T21:09:28Z",
+        "archived": false,
+        "stars": 95,
+        "root_files": 79,
+        "security_policy_root": true,
+        "dependency_manifests": [
+          "go.mod",
+          "go.sum"
+        ],
+        "install_script_names": [
+          "install.sh"
+        ],
+        "exact_pins_found": 0,
+        "unresolved_entries": 0,
+        "pins_checked": 0,
+        "known_advisory_matches": null
+      },
+      "errors": []
+    },
+    {
+      "repo": "fastestdevalive/vibe-station",
+      "url": "https://github.com/fastestdevalive/vibe-station",
+      "checked": "2026-12-21T21:09:36.360497+00:00",
+      "status": "Review required",
+      "notes": [
+        "Some dependency entries were outside the supported or bounded review."
+      ],
+      "checks": {
+        "license": "Apache-2.0",
+        "last_push": "2026-12-21T21:07:52Z",
+        "archived": false,
+        "stars": 48,
+        "root_files": 30,
+        "security_policy_root": false,
+        "dependency_manifests": [
+          "package.json",
+          "pnpm-lock.yaml"
+        ],
+        "install_script_names": [],
+        "npm_lifecycle_hooks": [],
+        "exact_pins_found": 4,
+        "unresolved_entries": 9,
+        "pins_checked": 4,
+        "known_advisory_matches": 0
       },
       "errors": []
     }
