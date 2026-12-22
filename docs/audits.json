@@ -1,6 +1,6 @@
 {
-  "updated": "2026-12-22T02:43:57.422587+00:00",
-  "eligible": 206,
+  "updated": "2026-12-22T10:27:25.841313+00:00",
+  "eligible": 215,
   "audits": [
     {
       "repo": "CodebuffAI/freebuff",
@@ -379,7 +379,7 @@
     {
       "repo": "cporter202/agentic-ai-apis",
       "url": "https://github.com/cporter202/agentic-ai-apis",
-      "checked": "2026-12-06T07:46:47.556600+00:00",
+      "checked": "2026-12-22T10:27:25.841313+00:00",
       "status": "Review required",
       "notes": [
         "License needs manual review.",
@@ -387,9 +387,9 @@
       ],
       "checks": {
         "license": "Not detected",
-        "last_push": "2026-12-05T22:41:35Z",
+        "last_push": "2026-12-21T23:06:15Z",
         "archived": false,
-        "stars": 859,
+        "stars": 873,
         "root_files": 9,
         "security_policy_root": false,
         "dependency_manifests": [],
@@ -524,16 +524,16 @@
     {
       "repo": "nejib1/Free-LLM",
       "url": "https://github.com/nejib1/Free-LLM",
-      "checked": "2026-12-06T07:46:47.556600+00:00",
+      "checked": "2026-12-22T10:27:25.841313+00:00",
       "status": "Review required",
       "notes": [
         "No exact dependency versions checked; lockfiles and transitive dependencies are not covered."
       ],
       "checks": {
         "license": "MIT",
-        "last_push": "2026-12-06T03:00:08Z",
+        "last_push": "2026-12-22T03:00:06Z",
         "archived": false,
-        "stars": 1249,
+        "stars": 1419,
         "root_files": 27,
         "security_policy_root": true,
         "dependency_manifests": [
@@ -8904,7 +8904,7 @@
     {
       "repo": "Sma1lboy/rove",
       "url": "https://github.com/Sma1lboy/rove",
-      "checked": "2026-12-04T04:31:00.255694+00:00",
+      "checked": "2026-12-22T10:27:25.841313+00:00",
       "status": "Review required",
       "notes": [
         "npm install lifecycle hooks are declared; inspect before installation.",
@@ -8912,10 +8912,10 @@
       ],
       "checks": {
         "license": "MIT",
-        "last_push": "2026-12-04T04:26:27Z",
+        "last_push": "2026-12-22T10:26:50Z",
         "archived": false,
-        "stars": 192,
-        "root_files": 25,
+        "stars": 204,
+        "root_files": 27,
         "security_policy_root": false,
         "dependency_manifests": [
           "package.json"
@@ -8924,9 +8924,9 @@
         "npm_lifecycle_hooks": [
           "postinstall"
         ],
-        "exact_pins_found": 1,
+        "exact_pins_found": 2,
         "unresolved_entries": 3,
-        "pins_checked": 1,
+        "pins_checked": 2,
         "known_advisory_matches": 0
       },
       "errors": []
@@ -20018,6 +20018,241 @@
         "root_files": 18,
         "security_policy_root": false,
         "dependency_manifests": [
+          "package.json"
+        ],
+        "install_script_names": [],
+        "npm_lifecycle_hooks": [],
+        "exact_pins_found": 0,
+        "unresolved_entries": 0,
+        "pins_checked": 0,
+        "known_advisory_matches": null
+      },
+      "errors": []
+    },
+    {
+      "repo": "PerseusArkouda/katopsis",
+      "url": "https://github.com/PerseusArkouda/katopsis",
+      "checked": "2026-12-22T10:27:25.841313+00:00",
+      "status": "Review required",
+      "notes": [
+        "No exact dependency versions checked; lockfiles and transitive dependencies are not covered."
+      ],
+      "checks": {
+        "license": "MIT",
+        "last_push": "2026-12-22T10:26:24Z",
+        "archived": false,
+        "stars": 11,
+        "root_files": 15,
+        "security_policy_root": false,
+        "dependency_manifests": [
+          "pyproject.toml"
+        ],
+        "install_script_names": [],
+        "exact_pins_found": 0,
+        "unresolved_entries": 0,
+        "pins_checked": 0,
+        "known_advisory_matches": null
+      },
+      "errors": []
+    },
+    {
+      "repo": "he-yufeng/CoreCoder",
+      "url": "https://github.com/he-yufeng/CoreCoder",
+      "checked": "2026-12-22T10:27:25.841313+00:00",
+      "status": "Review required",
+      "notes": [
+        "No exact dependency versions checked; lockfiles and transitive dependencies are not covered."
+      ],
+      "checks": {
+        "license": "MIT",
+        "last_push": "2026-12-22T10:26:33Z",
+        "archived": false,
+        "stars": 2005,
+        "root_files": 11,
+        "security_policy_root": false,
+        "dependency_manifests": [
+          "pyproject.toml"
+        ],
+        "install_script_names": [],
+        "exact_pins_found": 0,
+        "unresolved_entries": 0,
+        "pins_checked": 0,
+        "known_advisory_matches": null
+      },
+      "errors": []
+    },
+    {
+      "repo": "pe-menezes/vibeflow",
+      "url": "https://github.com/pe-menezes/vibeflow",
+      "checked": "2026-12-22T10:27:25.841313+00:00",
+      "status": "Review required",
+      "notes": [
+        "No exact dependency versions checked; lockfiles and transitive dependencies are not covered."
+      ],
+      "checks": {
+        "license": "MIT",
+        "last_push": "2026-12-22T10:25:17Z",
+        "archived": false,
+        "stars": 34,
+        "root_files": 22,
+        "security_policy_root": true,
+        "dependency_manifests": [],
+        "install_script_names": [],
+        "exact_pins_found": 0,
+        "unresolved_entries": 0,
+        "pins_checked": 0,
+        "known_advisory_matches": null
+      },
+      "errors": []
+    },
+    {
+      "repo": "PruvCode/Trace",
+      "url": "https://github.com/PruvCode/Trace",
+      "checked": "2026-12-22T10:27:25.841313+00:00",
+      "status": "Review required",
+      "notes": [
+        "No exact dependency versions checked; lockfiles and transitive dependencies are not covered."
+      ],
+      "checks": {
+        "license": "Apache-2.0",
+        "last_push": "2026-12-22T10:26:44Z",
+        "archived": false,
+        "stars": 18,
+        "root_files": 29,
+        "security_policy_root": true,
+        "dependency_manifests": [
+          "pyproject.toml"
+        ],
+        "install_script_names": [],
+        "exact_pins_found": 0,
+        "unresolved_entries": 0,
+        "pins_checked": 0,
+        "known_advisory_matches": null
+      },
+      "errors": []
+    },
+    {
+      "repo": "danielkov/agentkit",
+      "url": "https://github.com/danielkov/agentkit",
+      "checked": "2026-12-22T10:27:25.841313+00:00",
+      "status": "Review required",
+      "notes": [
+        "No exact dependency versions checked; lockfiles and transitive dependencies are not covered."
+      ],
+      "checks": {
+        "license": "MIT",
+        "last_push": "2026-12-22T10:24:01Z",
+        "archived": false,
+        "stars": 12,
+        "root_files": 16,
+        "security_policy_root": false,
+        "dependency_manifests": [
+          "Cargo.lock",
+          "Cargo.toml"
+        ],
+        "install_script_names": [],
+        "exact_pins_found": 0,
+        "unresolved_entries": 0,
+        "pins_checked": 0,
+        "known_advisory_matches": null
+      },
+      "errors": []
+    },
+    {
+      "repo": "eai-org/agent-toolkit",
+      "url": "https://github.com/eai-org/agent-toolkit",
+      "checked": "2026-12-22T10:27:25.841313+00:00",
+      "status": "Review required",
+      "notes": [
+        "Review installer scripts before running them.",
+        "No exact dependency versions checked; lockfiles and transitive dependencies are not covered."
+      ],
+      "checks": {
+        "license": "MIT",
+        "last_push": "2026-12-22T10:26:26Z",
+        "archived": false,
+        "stars": 131,
+        "root_files": 17,
+        "security_policy_root": false,
+        "dependency_manifests": [],
+        "install_script_names": [
+          "install.sh"
+        ],
+        "exact_pins_found": 0,
+        "unresolved_entries": 0,
+        "pins_checked": 0,
+        "known_advisory_matches": null
+      },
+      "errors": []
+    },
+    {
+      "repo": "moonbitlang/openseek",
+      "url": "https://github.com/moonbitlang/openseek",
+      "checked": "2026-12-22T10:27:25.841313+00:00",
+      "status": "Review required",
+      "notes": [
+        "No exact dependency versions checked; lockfiles and transitive dependencies are not covered."
+      ],
+      "checks": {
+        "license": "Apache-2.0",
+        "last_push": "2026-12-22T10:24:32Z",
+        "archived": false,
+        "stars": 122,
+        "root_files": 64,
+        "security_policy_root": false,
+        "dependency_manifests": [],
+        "install_script_names": [],
+        "exact_pins_found": 0,
+        "unresolved_entries": 0,
+        "pins_checked": 0,
+        "known_advisory_matches": null
+      },
+      "errors": []
+    },
+    {
+      "repo": "DesmondSanctity/pinax",
+      "url": "https://github.com/DesmondSanctity/pinax",
+      "checked": "2026-12-22T10:27:25.841313+00:00",
+      "status": "Review required",
+      "notes": [
+        "No exact dependency versions checked; lockfiles and transitive dependencies are not covered."
+      ],
+      "checks": {
+        "license": "MIT",
+        "last_push": "2026-12-22T10:26:31Z",
+        "archived": false,
+        "stars": 15,
+        "root_files": 21,
+        "security_policy_root": true,
+        "dependency_manifests": [
+          "go.mod",
+          "go.sum"
+        ],
+        "install_script_names": [],
+        "exact_pins_found": 0,
+        "unresolved_entries": 0,
+        "pins_checked": 0,
+        "known_advisory_matches": null
+      },
+      "errors": []
+    },
+    {
+      "repo": "phosphorhouse/slipdex",
+      "url": "https://github.com/phosphorhouse/slipdex",
+      "checked": "2026-12-22T10:27:25.841313+00:00",
+      "status": "Review required",
+      "notes": [
+        "No exact dependency versions checked; lockfiles and transitive dependencies are not covered."
+      ],
+      "checks": {
+        "license": "MIT",
+        "last_push": "2026-12-22T10:21:59Z",
+        "archived": false,
+        "stars": 9,
+        "root_files": 17,
+        "security_policy_root": false,
+        "dependency_manifests": [
+          "package-lock.json",
           "package.json"
         ],
         "install_script_names": [],
