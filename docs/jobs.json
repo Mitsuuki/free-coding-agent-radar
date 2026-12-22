@@ -1,8 +1,8 @@
 {
-  "updated": "2026-12-22T10:27:28.118945+00:00",
+  "updated": "2026-12-22T19:26:54.320397+00:00",
   "feeds": {
     "Remote OK": {
-      "last_attempt": "2026-12-22T10:27:28.118945+00:00",
+      "last_attempt": "2026-12-22T19:26:54.320397+00:00",
       "jobs": [
         {
           "title": "ReQlogic Program Coordinator",
@@ -45,27 +45,13 @@
           "posted": "2026-12-18T00:00:46+00:00",
           "salary": "62400\u2013195000 (units per listing)",
           "kind": ""
-        },
-        {
-          "title": "Bilingual Contact Center Specialist",
-          "company": "Protective Life",
-          "url": "https://remoteOK.com/remote-jobs/remote-bilingual-contact-center-specialist-protective-life-1139115",
-          "source": "Remote OK",
-          "location": "US Only",
-          "eligibility": "Check region",
-          "categories": [
-            "Virtual assistant"
-          ],
-          "posted": "2026-12-18T00:00:08+00:00",
-          "salary": "41600\u201343000 (units per listing)",
-          "kind": ""
         }
       ],
-      "last_success": "2026-12-22T10:27:28.118945+00:00",
+      "last_success": "2026-12-22T19:26:54.320397+00:00",
       "error": null
     },
     "Remotive": {
-      "last_attempt": "2026-12-22T10:27:28.118945+00:00",
+      "last_attempt": "2026-12-22T19:26:54.320397+00:00",
       "jobs": [
         {
           "title": "Remote Office Assistant",
@@ -138,7 +124,7 @@
           "kind": "contract"
         }
       ],
-      "last_success": "2026-12-22T10:27:28.118945+00:00",
+      "last_success": "2026-12-22T19:26:54.320397+00:00",
       "error": null
     }
   },
@@ -211,20 +197,6 @@
       ],
       "posted": "2026-12-18T00:00:58+00:00",
       "salary": "222000\u2013262000 (units per listing)",
-      "kind": ""
-    },
-    {
-      "title": "Bilingual Contact Center Specialist",
-      "company": "Protective Life",
-      "url": "https://remoteOK.com/remote-jobs/remote-bilingual-contact-center-specialist-protective-life-1139115",
-      "source": "Remote OK",
-      "location": "US Only",
-      "eligibility": "Check region",
-      "categories": [
-        "Virtual assistant"
-      ],
-      "posted": "2026-12-18T00:00:08+00:00",
-      "salary": "41600\u201343000 (units per listing)",
       "kind": ""
     },
     {

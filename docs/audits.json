@@ -1,6 +1,6 @@
 {
-  "updated": "2026-12-22T10:27:25.841313+00:00",
-  "eligible": 215,
+  "updated": "2026-12-22T19:26:51.008354+00:00",
+  "eligible": 216,
   "audits": [
     {
       "repo": "CodebuffAI/freebuff",
@@ -500,16 +500,16 @@
     {
       "repo": "open-free-llm-api/awesome-freellm-apis",
       "url": "https://github.com/open-free-llm-api/awesome-freellm-apis",
-      "checked": "2026-12-06T07:46:47.556600+00:00",
+      "checked": "2026-12-22T19:26:51.008354+00:00",
       "status": "Review required",
       "notes": [
         "No exact dependency versions checked; lockfiles and transitive dependencies are not covered."
       ],
       "checks": {
         "license": "MIT",
-        "last_push": "2026-12-05T17:39:06Z",
+        "last_push": "2026-12-22T10:38:35Z",
         "archived": false,
-        "stars": 6491,
+        "stars": 6958,
         "root_files": 12,
         "security_policy_root": false,
         "dependency_manifests": [],
@@ -664,7 +664,7 @@
     {
       "repo": "tashfeenahmed/freellmapi",
       "url": "https://github.com/tashfeenahmed/freellmapi",
-      "checked": "2026-12-06T07:46:47.556600+00:00",
+      "checked": "2026-12-22T19:26:51.008354+00:00",
       "status": "Review required",
       "notes": [
         "No exact dependency versions checked; lockfiles and transitive dependencies are not covered.",
@@ -672,10 +672,10 @@
       ],
       "checks": {
         "license": "MIT",
-        "last_push": "2026-12-05T20:36:53Z",
+        "last_push": "2026-12-22T08:53:47Z",
         "archived": false,
-        "stars": 62728,
-        "root_files": 36,
+        "stars": 68135,
+        "root_files": 40,
         "security_policy_root": true,
         "dependency_manifests": [
           "package-lock.json",
@@ -2216,7 +2216,7 @@
     {
       "repo": "leapmux/leapmux",
       "url": "https://github.com/leapmux/leapmux",
-      "checked": "2026-11-23T13:08:28.527042+00:00",
+      "checked": "2026-12-22T19:26:51.008354+00:00",
       "status": "Review required",
       "notes": [
         "License needs manual review.",
@@ -2224,11 +2224,11 @@
       ],
       "checks": {
         "license": "NOASSERTION",
-        "last_push": "2026-11-23T13:03:30Z",
+        "last_push": "2026-12-22T19:26:12Z",
         "archived": false,
-        "stars": 121,
-        "root_files": 33,
-        "security_policy_root": false,
+        "stars": 134,
+        "root_files": 38,
+        "security_policy_root": true,
         "dependency_manifests": [],
         "install_script_names": [],
         "exact_pins_found": 0,
@@ -2947,17 +2947,17 @@
     {
       "repo": "kitfunso/hippo-memory",
       "url": "https://github.com/kitfunso/hippo-memory",
-      "checked": "2026-11-24T13:55:03.378325+00:00",
+      "checked": "2026-12-22T19:26:51.008354+00:00",
       "status": "Review required",
       "notes": [
         "Some dependency entries were outside the supported or bounded review."
       ],
       "checks": {
         "license": "MIT",
-        "last_push": "2026-11-24T13:49:15Z",
+        "last_push": "2026-12-22T19:25:32Z",
         "archived": false,
-        "stars": 793,
-        "root_files": 64,
+        "stars": 809,
+        "root_files": 65,
         "security_policy_root": true,
         "dependency_manifests": [
           "package-lock.json",
@@ -2965,9 +2965,9 @@
         ],
         "install_script_names": [],
         "npm_lifecycle_hooks": [],
-        "exact_pins_found": 1,
-        "unresolved_entries": 8,
-        "pins_checked": 1,
+        "exact_pins_found": 2,
+        "unresolved_entries": 9,
+        "pins_checked": 2,
         "known_advisory_matches": 0
       },
       "errors": []
@@ -20257,6 +20257,231 @@
         ],
         "install_script_names": [],
         "npm_lifecycle_hooks": [],
+        "exact_pins_found": 0,
+        "unresolved_entries": 0,
+        "pins_checked": 0,
+        "known_advisory_matches": null
+      },
+      "errors": []
+    },
+    {
+      "repo": "shashankpandya/claude-code-freellmapi",
+      "url": "https://github.com/shashankpandya/claude-code-freellmapi",
+      "checked": "2026-12-22T19:26:51.008354+00:00",
+      "status": "Review required",
+      "notes": [
+        "No exact dependency versions checked; lockfiles and transitive dependencies are not covered."
+      ],
+      "checks": {
+        "license": "MIT",
+        "last_push": "2026-12-22T17:03:19Z",
+        "archived": false,
+        "stars": 40,
+        "root_files": 16,
+        "security_policy_root": true,
+        "dependency_manifests": [],
+        "install_script_names": [],
+        "exact_pins_found": 0,
+        "unresolved_entries": 0,
+        "pins_checked": 0,
+        "known_advisory_matches": null
+      },
+      "errors": []
+    },
+    {
+      "repo": "SunnatbekYusupovTech/sunnatbeeCLI",
+      "url": "https://github.com/SunnatbekYusupovTech/sunnatbeeCLI",
+      "checked": "2026-12-22T19:26:51.008354+00:00",
+      "status": "Review required",
+      "notes": [
+        "Review installer scripts before running them.",
+        "npm install lifecycle hooks are declared; inspect before installation.",
+        "No exact dependency versions checked; lockfiles and transitive dependencies are not covered.",
+        "Some dependency entries were outside the supported or bounded review."
+      ],
+      "checks": {
+        "license": "MIT",
+        "last_push": "2026-12-22T19:23:39Z",
+        "archived": false,
+        "stars": 21,
+        "root_files": 30,
+        "security_policy_root": true,
+        "dependency_manifests": [
+          "package.json"
+        ],
+        "install_script_names": [
+          "bootstrap.sh",
+          "install.sh"
+        ],
+        "npm_lifecycle_hooks": [
+          "postinstall"
+        ],
+        "exact_pins_found": 0,
+        "unresolved_entries": 1,
+        "pins_checked": 0,
+        "known_advisory_matches": null
+      },
+      "errors": []
+    },
+    {
+      "repo": "raultov/knot",
+      "url": "https://github.com/raultov/knot",
+      "checked": "2026-12-22T19:26:51.008354+00:00",
+      "status": "Review required",
+      "notes": [
+        "No exact dependency versions checked; lockfiles and transitive dependencies are not covered."
+      ],
+      "checks": {
+        "license": "MIT",
+        "last_push": "2026-12-22T19:26:40Z",
+        "archived": false,
+        "stars": 14,
+        "root_files": 37,
+        "security_policy_root": false,
+        "dependency_manifests": [
+          "Cargo.lock",
+          "Cargo.toml"
+        ],
+        "install_script_names": [],
+        "exact_pins_found": 0,
+        "unresolved_entries": 0,
+        "pins_checked": 0,
+        "known_advisory_matches": null
+      },
+      "errors": []
+    },
+    {
+      "repo": "ardanlabs/kronk",
+      "url": "https://github.com/ardanlabs/kronk",
+      "checked": "2026-12-22T19:26:51.008354+00:00",
+      "status": "Review required",
+      "notes": [
+        "No exact dependency versions checked; lockfiles and transitive dependencies are not covered."
+      ],
+      "checks": {
+        "license": "Apache-2.0",
+        "last_push": "2026-12-22T19:25:53Z",
+        "archived": false,
+        "stars": 886,
+        "root_files": 32,
+        "security_policy_root": true,
+        "dependency_manifests": [
+          "go.mod",
+          "go.sum"
+        ],
+        "install_script_names": [],
+        "exact_pins_found": 0,
+        "unresolved_entries": 0,
+        "pins_checked": 0,
+        "known_advisory_matches": null
+      },
+      "errors": []
+    },
+    {
+      "repo": "AizenvoltPrime/damocles",
+      "url": "https://github.com/AizenvoltPrime/damocles",
+      "checked": "2026-12-22T19:26:51.008354+00:00",
+      "status": "Review required",
+      "notes": [
+        "npm install lifecycle hooks are declared; inspect before installation.",
+        "Some dependency entries were outside the supported or bounded review."
+      ],
+      "checks": {
+        "license": "MIT",
+        "last_push": "2026-12-22T19:22:11Z",
+        "archived": false,
+        "stars": 84,
+        "root_files": 55,
+        "security_policy_root": true,
+        "dependency_manifests": [
+          "package-lock.json",
+          "package.json"
+        ],
+        "install_script_names": [],
+        "npm_lifecycle_hooks": [
+          "postinstall"
+        ],
+        "exact_pins_found": 50,
+        "unresolved_entries": 77,
+        "pins_checked": 40,
+        "known_advisory_matches": 0
+      },
+      "errors": []
+    },
+    {
+      "repo": "vmikhailov/code-explorer",
+      "url": "https://github.com/vmikhailov/code-explorer",
+      "checked": "2026-12-22T19:26:51.008354+00:00",
+      "status": "Review required",
+      "notes": [
+        "No exact dependency versions checked; lockfiles and transitive dependencies are not covered."
+      ],
+      "checks": {
+        "license": "MIT",
+        "last_push": "2026-12-22T19:23:52Z",
+        "archived": false,
+        "stars": 34,
+        "root_files": 27,
+        "security_policy_root": false,
+        "dependency_manifests": [],
+        "install_script_names": [],
+        "exact_pins_found": 0,
+        "unresolved_entries": 0,
+        "pins_checked": 0,
+        "known_advisory_matches": null
+      },
+      "errors": []
+    },
+    {
+      "repo": "earakely-scale/OpenAgentSwarm",
+      "url": "https://github.com/earakely-scale/OpenAgentSwarm",
+      "checked": "2026-12-22T19:26:51.008354+00:00",
+      "status": "Review required",
+      "notes": [
+        "Review installer scripts before running them.",
+        "No exact dependency versions checked; lockfiles and transitive dependencies are not covered."
+      ],
+      "checks": {
+        "license": "Apache-2.0",
+        "last_push": "2026-12-22T19:24:26Z",
+        "archived": false,
+        "stars": 14,
+        "root_files": 23,
+        "security_policy_root": true,
+        "dependency_manifests": [
+          "go.mod",
+          "go.sum"
+        ],
+        "install_script_names": [
+          "install.ps1",
+          "install.sh"
+        ],
+        "exact_pins_found": 0,
+        "unresolved_entries": 0,
+        "pins_checked": 0,
+        "known_advisory_matches": null
+      },
+      "errors": []
+    },
+    {
+      "repo": "Arize-ai/arize-ax-cli",
+      "url": "https://github.com/Arize-ai/arize-ax-cli",
+      "checked": "2026-12-22T19:26:51.008354+00:00",
+      "status": "Review required",
+      "notes": [
+        "No exact dependency versions checked; lockfiles and transitive dependencies are not covered."
+      ],
+      "checks": {
+        "license": "Apache-2.0",
+        "last_push": "2026-12-22T19:23:53Z",
+        "archived": false,
+        "stars": 7,
+        "root_files": 8,
+        "security_policy_root": false,
+        "dependency_manifests": [
+          "pyproject.toml"
+        ],
+        "install_script_names": [],
         "exact_pins_found": 0,
         "unresolved_entries": 0,
         "pins_checked": 0,
