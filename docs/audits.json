@@ -1,6 +1,6 @@
 {
-  "updated": "2026-12-21T21:09:36.360497+00:00",
-  "eligible": 198,
+  "updated": "2026-12-22T02:43:57.422587+00:00",
+  "eligible": 206,
   "audits": [
     {
       "repo": "CodebuffAI/freebuff",
@@ -7730,7 +7730,7 @@
     {
       "repo": "microsoft/waza",
       "url": "https://github.com/microsoft/waza",
-      "checked": "2026-11-30T13:57:51.172463+00:00",
+      "checked": "2026-12-22T02:43:57.422587+00:00",
       "status": "Review required",
       "notes": [
         "Review installer scripts before running them.",
@@ -7738,9 +7738,9 @@
       ],
       "checks": {
         "license": "MIT",
-        "last_push": "2026-11-30T13:56:10Z",
+        "last_push": "2026-12-22T02:36:01Z",
         "archived": false,
-        "stars": 1525,
+        "stars": 1557,
         "root_files": 47,
         "security_policy_root": true,
         "dependency_manifests": [
@@ -19712,6 +19712,320 @@
         "unresolved_entries": 9,
         "pins_checked": 4,
         "known_advisory_matches": 0
+      },
+      "errors": []
+    },
+    {
+      "repo": "chenhg5/cc-connect",
+      "url": "https://github.com/chenhg5/cc-connect",
+      "checked": "2026-12-22T02:43:57.422587+00:00",
+      "status": "Review required",
+      "notes": [
+        "License needs manual review.",
+        "Review installer scripts before running them.",
+        "No exact dependency versions checked; lockfiles and transitive dependencies are not covered."
+      ],
+      "checks": {
+        "license": "Not detected",
+        "last_push": "2026-12-22T02:42:25Z",
+        "archived": false,
+        "stars": 16715,
+        "root_files": 32,
+        "security_policy_root": false,
+        "dependency_manifests": [
+          "go.mod",
+          "go.sum"
+        ],
+        "install_script_names": [
+          "INSTALL.md"
+        ],
+        "exact_pins_found": 0,
+        "unresolved_entries": 0,
+        "pins_checked": 0,
+        "known_advisory_matches": null
+      },
+      "errors": []
+    },
+    {
+      "repo": "kccarlos/herdr-sheepdog",
+      "url": "https://github.com/kccarlos/herdr-sheepdog",
+      "checked": "2026-12-22T02:43:57.422587+00:00",
+      "status": "Review required",
+      "notes": [
+        "No exact dependency versions checked; lockfiles and transitive dependencies are not covered."
+      ],
+      "checks": {
+        "license": "MIT",
+        "last_push": "2026-12-22T02:36:09Z",
+        "archived": false,
+        "stars": 39,
+        "root_files": 42,
+        "security_policy_root": true,
+        "dependency_manifests": [
+          "go.mod",
+          "go.sum"
+        ],
+        "install_script_names": [],
+        "exact_pins_found": 0,
+        "unresolved_entries": 0,
+        "pins_checked": 0,
+        "known_advisory_matches": null
+      },
+      "errors": []
+    },
+    {
+      "repo": "LambdaLabsHQ/xmatrix",
+      "url": "https://github.com/LambdaLabsHQ/xmatrix",
+      "checked": "2026-12-22T02:43:57.422587+00:00",
+      "status": "Review required",
+      "notes": [
+        "License needs manual review.",
+        "Some dependency entries were outside the supported or bounded review."
+      ],
+      "checks": {
+        "license": "NOASSERTION",
+        "last_push": "2026-12-22T02:38:51Z",
+        "archived": false,
+        "stars": 97,
+        "root_files": 28,
+        "security_policy_root": true,
+        "dependency_manifests": [
+          "package.json",
+          "pnpm-lock.yaml"
+        ],
+        "install_script_names": [],
+        "npm_lifecycle_hooks": [],
+        "exact_pins_found": 12,
+        "unresolved_entries": 3,
+        "pins_checked": 12,
+        "known_advisory_matches": 0
+      },
+      "errors": []
+    },
+    {
+      "repo": "different-ai/differently",
+      "url": "https://github.com/different-ai/differently",
+      "checked": "2026-12-22T02:43:57.422587+00:00",
+      "status": "Review required",
+      "notes": [
+        "Review installer scripts before running them.",
+        "No exact dependency versions checked; lockfiles and transitive dependencies are not covered."
+      ],
+      "checks": {
+        "license": "Apache-2.0",
+        "last_push": "2026-12-22T02:40:40Z",
+        "archived": false,
+        "stars": 12,
+        "root_files": 32,
+        "security_policy_root": true,
+        "dependency_manifests": [
+          "go.mod",
+          "go.sum"
+        ],
+        "install_script_names": [
+          "install.sh"
+        ],
+        "exact_pins_found": 0,
+        "unresolved_entries": 0,
+        "pins_checked": 0,
+        "known_advisory_matches": null
+      },
+      "errors": []
+    },
+    {
+      "repo": "ivanusto/mitosis-orchestrator",
+      "url": "https://github.com/ivanusto/mitosis-orchestrator",
+      "checked": "2026-12-22T02:43:57.422587+00:00",
+      "status": "Review required",
+      "notes": [
+        "No exact dependency versions checked; lockfiles and transitive dependencies are not covered."
+      ],
+      "checks": {
+        "license": "MIT",
+        "last_push": "2026-12-22T02:43:06Z",
+        "archived": false,
+        "stars": 6,
+        "root_files": 27,
+        "security_policy_root": true,
+        "dependency_manifests": [
+          "pyproject.toml"
+        ],
+        "install_script_names": [],
+        "exact_pins_found": 0,
+        "unresolved_entries": 0,
+        "pins_checked": 0,
+        "known_advisory_matches": null
+      },
+      "errors": []
+    },
+    {
+      "repo": "MoizIbnYousaf/ai-agent-skills",
+      "url": "https://github.com/MoizIbnYousaf/ai-agent-skills",
+      "checked": "2026-12-22T02:43:57.422587+00:00",
+      "status": "Review required",
+      "notes": [
+        "Some dependency entries were outside the supported or bounded review."
+      ],
+      "checks": {
+        "license": "MIT",
+        "last_push": "2026-12-22T02:43:14Z",
+        "archived": false,
+        "stars": 1174,
+        "root_files": 26,
+        "security_policy_root": false,
+        "dependency_manifests": [
+          "package-lock.json",
+          "package.json"
+        ],
+        "install_script_names": [],
+        "npm_lifecycle_hooks": [],
+        "exact_pins_found": 5,
+        "unresolved_entries": 1,
+        "pins_checked": 5,
+        "known_advisory_matches": 0
+      },
+      "errors": []
+    },
+    {
+      "repo": "frankxai/awesome-motion-design-agent-skills",
+      "url": "https://github.com/frankxai/awesome-motion-design-agent-skills",
+      "checked": "2026-12-22T02:43:57.422587+00:00",
+      "status": "Review required",
+      "notes": [
+        "No exact dependency versions checked; lockfiles and transitive dependencies are not covered."
+      ],
+      "checks": {
+        "license": "CC0-1.0",
+        "last_push": "2026-12-22T02:41:53Z",
+        "archived": false,
+        "stars": 367,
+        "root_files": 31,
+        "security_policy_root": false,
+        "dependency_manifests": [],
+        "install_script_names": [],
+        "exact_pins_found": 0,
+        "unresolved_entries": 0,
+        "pins_checked": 0,
+        "known_advisory_matches": null
+      },
+      "errors": []
+    },
+    {
+      "repo": "Danipulok/herdr-mods",
+      "url": "https://github.com/Danipulok/herdr-mods",
+      "checked": "2026-12-22T02:43:57.422587+00:00",
+      "status": "Review required",
+      "notes": [
+        "License needs manual review."
+      ],
+      "checks": {
+        "license": "Not detected",
+        "last_push": "2026-12-22T02:41:00Z",
+        "archived": false,
+        "stars": 27,
+        "root_files": 26,
+        "security_policy_root": false,
+        "dependency_manifests": [
+          "package-lock.json",
+          "package.json"
+        ],
+        "install_script_names": [],
+        "npm_lifecycle_hooks": [],
+        "exact_pins_found": 1,
+        "unresolved_entries": 0,
+        "pins_checked": 1,
+        "known_advisory_matches": 0
+      },
+      "errors": []
+    },
+    {
+      "repo": "Shoplazza/shoplazza-cli",
+      "url": "https://github.com/Shoplazza/shoplazza-cli",
+      "checked": "2026-12-22T02:43:57.422587+00:00",
+      "status": "Review required",
+      "notes": [
+        "Review installer scripts before running them.",
+        "npm install lifecycle hooks are declared; inspect before installation.",
+        "No exact dependency versions checked; lockfiles and transitive dependencies are not covered.",
+        "Some dependency entries were outside the supported or bounded review."
+      ],
+      "checks": {
+        "license": "MIT",
+        "last_push": "2026-12-22T02:40:35Z",
+        "archived": false,
+        "stars": 20,
+        "root_files": 34,
+        "security_policy_root": false,
+        "dependency_manifests": [
+          "go.mod",
+          "go.sum",
+          "package-lock.json",
+          "package.json"
+        ],
+        "install_script_names": [
+          "install.sh"
+        ],
+        "npm_lifecycle_hooks": [
+          "postinstall"
+        ],
+        "exact_pins_found": 0,
+        "unresolved_entries": 7,
+        "pins_checked": 0,
+        "known_advisory_matches": null
+      },
+      "errors": []
+    },
+    {
+      "repo": "sunghyun-k/devicesteer",
+      "url": "https://github.com/sunghyun-k/devicesteer",
+      "checked": "2026-12-22T02:43:57.422587+00:00",
+      "status": "Review required",
+      "notes": [
+        "No exact dependency versions checked; lockfiles and transitive dependencies are not covered."
+      ],
+      "checks": {
+        "license": "MIT",
+        "last_push": "2026-12-22T02:42:24Z",
+        "archived": false,
+        "stars": 14,
+        "root_files": 16,
+        "security_policy_root": false,
+        "dependency_manifests": [
+          "Cargo.lock",
+          "Cargo.toml"
+        ],
+        "install_script_names": [],
+        "exact_pins_found": 0,
+        "unresolved_entries": 0,
+        "pins_checked": 0,
+        "known_advisory_matches": null
+      },
+      "errors": []
+    },
+    {
+      "repo": "kimseungdae/agent-longterm-context",
+      "url": "https://github.com/kimseungdae/agent-longterm-context",
+      "checked": "2026-12-22T02:43:57.422587+00:00",
+      "status": "Review required",
+      "notes": [
+        "No exact dependency versions checked; lockfiles and transitive dependencies are not covered."
+      ],
+      "checks": {
+        "license": "MIT",
+        "last_push": "2026-12-22T02:38:26Z",
+        "archived": false,
+        "stars": 6,
+        "root_files": 18,
+        "security_policy_root": false,
+        "dependency_manifests": [
+          "package.json"
+        ],
+        "install_script_names": [],
+        "npm_lifecycle_hooks": [],
+        "exact_pins_found": 0,
+        "unresolved_entries": 0,
+        "pins_checked": 0,
+        "known_advisory_matches": null
       },
       "errors": []
     }
