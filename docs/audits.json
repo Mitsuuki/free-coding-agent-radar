@@ -1,6 +1,6 @@
 {
-  "updated": "2026-12-23T10:23:31.155144+00:00",
-  "eligible": 205,
+  "updated": "2026-12-23T19:07:10.389470+00:00",
+  "eligible": 199,
   "audits": [
     {
       "repo": "CodebuffAI/freebuff",
@@ -993,17 +993,17 @@
     {
       "repo": "mnfst/awesome-free-llm-apis",
       "url": "https://github.com/mnfst/awesome-free-llm-apis",
-      "checked": "2026-12-06T17:58:43.558721+00:00",
+      "checked": "2026-12-23T19:07:10.389470+00:00",
       "status": "Review required",
       "notes": [
         "No exact dependency versions checked; lockfiles and transitive dependencies are not covered."
       ],
       "checks": {
         "license": "CC0-1.0",
-        "last_push": "2026-12-06T14:59:45Z",
+        "last_push": "2026-12-23T12:21:14Z",
         "archived": false,
-        "stars": 14788,
-        "root_files": 17,
+        "stars": 15742,
+        "root_files": 19,
         "security_policy_root": false,
         "dependency_manifests": [
           "package.json"
@@ -1223,7 +1223,7 @@
     {
       "repo": "for-the-zero/Free-LLM-Collection",
       "url": "https://github.com/for-the-zero/Free-LLM-Collection",
-      "checked": "2026-12-07T00:21:55.522311+00:00",
+      "checked": "2026-12-23T19:07:10.389470+00:00",
       "status": "Review required",
       "notes": [
         "License needs manual review.",
@@ -1231,10 +1231,10 @@
       ],
       "checks": {
         "license": "Not detected",
-        "last_push": "2026-11-28T16:07:09Z",
+        "last_push": "2026-12-23T11:19:47Z",
         "archived": false,
-        "stars": 750,
-        "root_files": 7,
+        "stars": 763,
+        "root_files": 8,
         "security_policy_root": false,
         "dependency_manifests": [],
         "install_script_names": [],
@@ -1299,17 +1299,17 @@
     {
       "repo": "0xzr/freellmpool",
       "url": "https://github.com/0xzr/freellmpool",
-      "checked": "2026-12-07T00:21:55.522311+00:00",
+      "checked": "2026-12-23T19:07:10.389470+00:00",
       "status": "Review required",
       "notes": [
         "No exact dependency versions checked; lockfiles and transitive dependencies are not covered."
       ],
       "checks": {
         "license": "MIT",
-        "last_push": "2026-11-20T19:04:38Z",
+        "last_push": "2026-12-18T19:05:23Z",
         "archived": false,
-        "stars": 162,
-        "root_files": 29,
+        "stars": 175,
+        "root_files": 30,
         "security_policy_root": true,
         "dependency_manifests": [
           "pyproject.toml"
@@ -2585,16 +2585,16 @@
     {
       "repo": "developerz-ai/wurk",
       "url": "https://github.com/developerz-ai/wurk",
-      "checked": "2026-11-24T02:19:04.739650+00:00",
+      "checked": "2026-12-23T19:07:10.389470+00:00",
       "status": "Review required",
       "notes": [
         "No exact dependency versions checked; lockfiles and transitive dependencies are not covered."
       ],
       "checks": {
         "license": "MIT",
-        "last_push": "2026-11-24T02:14:49Z",
+        "last_push": "2026-12-23T19:06:02Z",
         "archived": false,
-        "stars": 18,
+        "stars": 19,
         "root_files": 40,
         "security_policy_root": true,
         "dependency_manifests": [],
@@ -6146,16 +6146,16 @@
     {
       "repo": "ai-boost/awesome-image-video-prompts",
       "url": "https://github.com/ai-boost/awesome-image-video-prompts",
-      "checked": "2026-11-28T17:38:33.725998+00:00",
+      "checked": "2026-12-23T19:07:10.389470+00:00",
       "status": "Review required",
       "notes": [
         "No exact dependency versions checked; lockfiles and transitive dependencies are not covered."
       ],
       "checks": {
         "license": "GPL-3.0",
-        "last_push": "2026-11-28T17:34:10Z",
+        "last_push": "2026-12-23T19:03:01Z",
         "archived": false,
-        "stars": 3545,
+        "stars": 3747,
         "root_files": 14,
         "security_policy_root": false,
         "dependency_manifests": [],
@@ -10896,17 +10896,17 @@
     {
       "repo": "datamodel-code-generator/datamodel-code-generator",
       "url": "https://github.com/datamodel-code-generator/datamodel-code-generator",
-      "checked": "2026-12-06T17:58:43.558721+00:00",
+      "checked": "2026-12-23T19:07:10.389470+00:00",
       "status": "Review required",
       "notes": [
         "No exact dependency versions checked; lockfiles and transitive dependencies are not covered."
       ],
       "checks": {
         "license": "MIT",
-        "last_push": "2026-12-06T17:55:41Z",
+        "last_push": "2026-12-23T19:03:14Z",
         "archived": false,
-        "stars": 4070,
-        "root_files": 29,
+        "stars": 4084,
+        "root_files": 30,
         "security_policy_root": true,
         "dependency_manifests": [
           "pyproject.toml",
@@ -20976,6 +20976,168 @@
         "root_files": 25,
         "security_policy_root": true,
         "dependency_manifests": [],
+        "install_script_names": [],
+        "exact_pins_found": 0,
+        "unresolved_entries": 0,
+        "pins_checked": 0,
+        "known_advisory_matches": null
+      },
+      "errors": []
+    },
+    {
+      "repo": "tokensave-dev/tokensave-cli",
+      "url": "https://github.com/tokensave-dev/tokensave-cli",
+      "checked": "2026-12-23T19:07:10.389470+00:00",
+      "status": "Review required",
+      "notes": [
+        "No exact dependency versions checked; lockfiles and transitive dependencies are not covered."
+      ],
+      "checks": {
+        "license": "MIT",
+        "last_push": "2026-12-23T19:02:46Z",
+        "archived": false,
+        "stars": 813,
+        "root_files": 36,
+        "security_policy_root": true,
+        "dependency_manifests": [
+          "Cargo.lock",
+          "Cargo.toml"
+        ],
+        "install_script_names": [],
+        "exact_pins_found": 0,
+        "unresolved_entries": 0,
+        "pins_checked": 0,
+        "known_advisory_matches": null
+      },
+      "errors": []
+    },
+    {
+      "repo": "steventsvik/Tellurion",
+      "url": "https://github.com/steventsvik/Tellurion",
+      "checked": "2026-12-23T19:07:10.389470+00:00",
+      "status": "Review required",
+      "notes": [
+        "Review installer scripts before running them.",
+        "No exact dependency versions checked; lockfiles and transitive dependencies are not covered."
+      ],
+      "checks": {
+        "license": "MIT",
+        "last_push": "2026-12-23T19:05:38Z",
+        "archived": false,
+        "stars": 152,
+        "root_files": 66,
+        "security_policy_root": true,
+        "dependency_manifests": [],
+        "install_script_names": [
+          "install.sh"
+        ],
+        "exact_pins_found": 0,
+        "unresolved_entries": 0,
+        "pins_checked": 0,
+        "known_advisory_matches": null
+      },
+      "errors": []
+    },
+    {
+      "repo": "bacoco/ShipGuard",
+      "url": "https://github.com/bacoco/ShipGuard",
+      "checked": "2026-12-23T19:07:10.389470+00:00",
+      "status": "Review required",
+      "notes": [
+        "License needs manual review.",
+        "No exact dependency versions checked; lockfiles and transitive dependencies are not covered."
+      ],
+      "checks": {
+        "license": "Not detected",
+        "last_push": "2026-12-23T19:05:09Z",
+        "archived": false,
+        "stars": 7,
+        "root_files": 14,
+        "security_policy_root": true,
+        "dependency_manifests": [],
+        "install_script_names": [],
+        "exact_pins_found": 0,
+        "unresolved_entries": 0,
+        "pins_checked": 0,
+        "known_advisory_matches": null
+      },
+      "errors": []
+    },
+    {
+      "repo": "0xGosu/herdr-auto-pilot",
+      "url": "https://github.com/0xGosu/herdr-auto-pilot",
+      "checked": "2026-12-23T19:07:10.389470+00:00",
+      "status": "Review required",
+      "notes": [
+        "No exact dependency versions checked; lockfiles and transitive dependencies are not covered."
+      ],
+      "checks": {
+        "license": "MIT",
+        "last_push": "2026-12-23T19:02:29Z",
+        "archived": false,
+        "stars": 34,
+        "root_files": 35,
+        "security_policy_root": false,
+        "dependency_manifests": [
+          "go.mod",
+          "go.sum"
+        ],
+        "install_script_names": [],
+        "exact_pins_found": 0,
+        "unresolved_entries": 0,
+        "pins_checked": 0,
+        "known_advisory_matches": null
+      },
+      "errors": []
+    },
+    {
+      "repo": "royosherove/superglass",
+      "url": "https://github.com/royosherove/superglass",
+      "checked": "2026-12-23T19:07:10.389470+00:00",
+      "status": "Review required",
+      "notes": [
+        "No exact dependency versions checked; lockfiles and transitive dependencies are not covered.",
+        "Some dependency entries were outside the supported or bounded review."
+      ],
+      "checks": {
+        "license": "MIT",
+        "last_push": "2026-12-23T19:02:52Z",
+        "archived": false,
+        "stars": 23,
+        "root_files": 29,
+        "security_policy_root": true,
+        "dependency_manifests": [
+          "package-lock.json",
+          "package.json"
+        ],
+        "install_script_names": [],
+        "npm_lifecycle_hooks": [],
+        "exact_pins_found": 0,
+        "unresolved_entries": 30,
+        "pins_checked": 0,
+        "known_advisory_matches": null
+      },
+      "errors": []
+    },
+    {
+      "repo": "SharbhDev/sharbh",
+      "url": "https://github.com/SharbhDev/sharbh",
+      "checked": "2026-12-23T19:07:10.389470+00:00",
+      "status": "Review required",
+      "notes": [
+        "No exact dependency versions checked; lockfiles and transitive dependencies are not covered."
+      ],
+      "checks": {
+        "license": "Apache-2.0",
+        "last_push": "2026-12-23T19:06:13Z",
+        "archived": false,
+        "stars": 17,
+        "root_files": 63,
+        "security_policy_root": true,
+        "dependency_manifests": [
+          "Cargo.lock",
+          "Cargo.toml"
+        ],
         "install_script_names": [],
         "exact_pins_found": 0,
         "unresolved_entries": 0,
