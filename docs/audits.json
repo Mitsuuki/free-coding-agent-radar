@@ -1,5 +1,5 @@
 {
-  "updated": "2026-12-22T19:26:51.008354+00:00",
+  "updated": "2026-12-23T01:28:14.985762+00:00",
   "eligible": 216,
   "audits": [
     {
@@ -637,7 +637,7 @@
     {
       "repo": "dmlguq456/hearting",
       "url": "https://github.com/dmlguq456/hearting",
-      "checked": "2026-11-22T11:31:10.709652+00:00",
+      "checked": "2026-12-23T01:28:14.985762+00:00",
       "status": "Review required",
       "notes": [
         "Review installer scripts before running them.",
@@ -645,7 +645,7 @@
       ],
       "checks": {
         "license": "MIT",
-        "last_push": "2026-11-22T11:21:07Z",
+        "last_push": "2026-12-23T01:27:30Z",
         "archived": false,
         "stars": 10,
         "root_files": 27,
@@ -746,7 +746,7 @@
     {
       "repo": "ClawLabsAI/free-ai-models",
       "url": "https://github.com/ClawLabsAI/free-ai-models",
-      "checked": "2026-12-06T07:46:47.556600+00:00",
+      "checked": "2026-12-23T01:28:14.985762+00:00",
       "status": "Review required",
       "notes": [
         "No exact dependency versions checked; lockfiles and transitive dependencies are not covered.",
@@ -754,9 +754,9 @@
       ],
       "checks": {
         "license": "MIT",
-        "last_push": "2026-12-05T13:03:15Z",
+        "last_push": "2026-12-22T11:08:27Z",
         "archived": false,
-        "stars": 308,
+        "stars": 330,
         "root_files": 12,
         "security_policy_root": false,
         "dependency_manifests": [
@@ -799,16 +799,16 @@
     {
       "repo": "amardeeplakshkar/awesome-free-llm-apis",
       "url": "https://github.com/amardeeplakshkar/awesome-free-llm-apis",
-      "checked": "2026-12-06T07:46:47.556600+00:00",
+      "checked": "2026-12-23T01:28:14.985762+00:00",
       "status": "Review required",
       "notes": [
         "No exact dependency versions checked; lockfiles and transitive dependencies are not covered."
       ],
       "checks": {
         "license": "CC0-1.0",
-        "last_push": "2026-12-04T06:45:18Z",
+        "last_push": "2026-12-22T14:00:40Z",
         "archived": false,
-        "stars": 238,
+        "stars": 254,
         "root_files": 3,
         "security_policy_root": false,
         "dependency_manifests": [],
@@ -962,7 +962,7 @@
     {
       "repo": "meta/astryx",
       "url": "https://github.com/meta/astryx",
-      "checked": "2026-12-06T07:46:47.556600+00:00",
+      "checked": "2026-12-23T01:28:14.985762+00:00",
       "status": "Review required",
       "notes": [
         "npm install lifecycle hooks are declared; inspect before installation.",
@@ -970,9 +970,9 @@
       ],
       "checks": {
         "license": "MIT",
-        "last_push": "2026-12-06T07:45:09Z",
+        "last_push": "2026-12-23T01:25:30Z",
         "archived": false,
-        "stars": 35110,
+        "stars": 37032,
         "root_files": 37,
         "security_policy_root": true,
         "dependency_manifests": [
@@ -984,7 +984,7 @@
           "prepare"
         ],
         "exact_pins_found": 3,
-        "unresolved_entries": 41,
+        "unresolved_entries": 43,
         "pins_checked": 3,
         "known_advisory_matches": 0
       },
@@ -7225,17 +7225,17 @@
     {
       "repo": "ffroliva/gflow-cli",
       "url": "https://github.com/ffroliva/gflow-cli",
-      "checked": "2026-11-30T00:26:33.830401+00:00",
+      "checked": "2026-12-23T01:28:14.985762+00:00",
       "status": "Review required",
       "notes": [
         "No exact dependency versions checked; lockfiles and transitive dependencies are not covered."
       ],
       "checks": {
         "license": "MIT",
-        "last_push": "2026-11-30T00:24:48Z",
+        "last_push": "2026-12-23T01:27:07Z",
         "archived": false,
-        "stars": 1208,
-        "root_files": 53,
+        "stars": 2481,
+        "root_files": 57,
         "security_policy_root": false,
         "dependency_manifests": [
           "pyproject.toml",
@@ -20486,6 +20486,207 @@
         "unresolved_entries": 0,
         "pins_checked": 0,
         "known_advisory_matches": null
+      },
+      "errors": []
+    },
+    {
+      "repo": "Gentleman-Programming/gentle-ai",
+      "url": "https://github.com/Gentleman-Programming/gentle-ai",
+      "checked": "2026-12-23T01:28:14.985762+00:00",
+      "status": "Review required",
+      "notes": [
+        "No exact dependency versions checked; lockfiles and transitive dependencies are not covered."
+      ],
+      "checks": {
+        "license": "MIT",
+        "last_push": "2026-12-23T01:23:36Z",
+        "archived": false,
+        "stars": 10085,
+        "root_files": 35,
+        "security_policy_root": false,
+        "dependency_manifests": [
+          "go.mod",
+          "go.sum",
+          "package.json",
+          "pnpm-lock.yaml"
+        ],
+        "install_script_names": [],
+        "npm_lifecycle_hooks": [],
+        "exact_pins_found": 0,
+        "unresolved_entries": 0,
+        "pins_checked": 0,
+        "known_advisory_matches": null
+      },
+      "errors": []
+    },
+    {
+      "repo": "jzx05/PaperHarness",
+      "url": "https://github.com/jzx05/PaperHarness",
+      "checked": "2026-12-23T01:28:14.985762+00:00",
+      "status": "Review required",
+      "notes": [
+        "No exact dependency versions checked; lockfiles and transitive dependencies are not covered."
+      ],
+      "checks": {
+        "license": "Apache-2.0",
+        "last_push": "2026-12-23T01:27:13Z",
+        "archived": false,
+        "stars": 123,
+        "root_files": 33,
+        "security_policy_root": true,
+        "dependency_manifests": [
+          "pyproject.toml",
+          "uv.lock"
+        ],
+        "install_script_names": [],
+        "exact_pins_found": 0,
+        "unresolved_entries": 0,
+        "pins_checked": 0,
+        "known_advisory_matches": null
+      },
+      "errors": []
+    },
+    {
+      "repo": "AutomatosAI/automatos-ai",
+      "url": "https://github.com/AutomatosAI/automatos-ai",
+      "checked": "2026-12-23T01:28:14.985762+00:00",
+      "status": "Review required",
+      "notes": [
+        "Review installer scripts before running them.",
+        "No exact dependency versions checked; lockfiles and transitive dependencies are not covered."
+      ],
+      "checks": {
+        "license": "Apache-2.0",
+        "last_push": "2026-12-23T01:24:19Z",
+        "archived": false,
+        "stars": 86,
+        "root_files": 38,
+        "security_policy_root": true,
+        "dependency_manifests": [],
+        "install_script_names": [
+          "SETUP.md"
+        ],
+        "exact_pins_found": 0,
+        "unresolved_entries": 0,
+        "pins_checked": 0,
+        "known_advisory_matches": null
+      },
+      "errors": []
+    },
+    {
+      "repo": "rockbenben/free-llm-intel",
+      "url": "https://github.com/rockbenben/free-llm-intel",
+      "checked": "2026-12-23T01:28:14.985762+00:00",
+      "status": "Review required",
+      "notes": [
+        "No exact dependency versions checked; lockfiles and transitive dependencies are not covered.",
+        "Some dependency entries were outside the supported or bounded review."
+      ],
+      "checks": {
+        "license": "MIT",
+        "last_push": "2026-12-23T01:13:58Z",
+        "archived": false,
+        "stars": 81,
+        "root_files": 33,
+        "security_policy_root": false,
+        "dependency_manifests": [
+          "requirements.txt"
+        ],
+        "install_script_names": [],
+        "exact_pins_found": 0,
+        "unresolved_entries": 3,
+        "pins_checked": 0,
+        "known_advisory_matches": null
+      },
+      "errors": []
+    },
+    {
+      "repo": "FrandyAquino/jav-design",
+      "url": "https://github.com/FrandyAquino/jav-design",
+      "checked": "2026-12-23T01:28:14.985762+00:00",
+      "status": "Review required",
+      "notes": [
+        "License needs manual review.",
+        "Some dependency entries were outside the supported or bounded review."
+      ],
+      "checks": {
+        "license": "NOASSERTION",
+        "last_push": "2026-12-23T01:22:21Z",
+        "archived": false,
+        "stars": 9,
+        "root_files": 31,
+        "security_policy_root": true,
+        "dependency_manifests": [
+          "package-lock.json",
+          "package.json"
+        ],
+        "install_script_names": [],
+        "npm_lifecycle_hooks": [],
+        "exact_pins_found": 18,
+        "unresolved_entries": 26,
+        "pins_checked": 18,
+        "known_advisory_matches": 0
+      },
+      "errors": []
+    },
+    {
+      "repo": "ACE-Music/ACE-Music-V1-Flash",
+      "url": "https://github.com/ACE-Music/ACE-Music-V1-Flash",
+      "checked": "2026-12-23T01:28:14.985762+00:00",
+      "status": "Review required",
+      "notes": [
+        "No exact dependency versions checked; lockfiles and transitive dependencies are not covered."
+      ],
+      "checks": {
+        "license": "Apache-2.0",
+        "last_push": "2026-12-23T01:27:46Z",
+        "archived": false,
+        "stars": 7764,
+        "root_files": 16,
+        "security_policy_root": false,
+        "dependency_manifests": [
+          "Cargo.lock",
+          "Cargo.toml",
+          "pyproject.toml",
+          "uv.lock"
+        ],
+        "install_script_names": [],
+        "exact_pins_found": 0,
+        "unresolved_entries": 0,
+        "pins_checked": 0,
+        "known_advisory_matches": null
+      },
+      "errors": []
+    },
+    {
+      "repo": "emdgroup/maestro",
+      "url": "https://github.com/emdgroup/maestro",
+      "checked": "2026-12-23T01:28:14.985762+00:00",
+      "status": "Review required",
+      "notes": [
+        "npm install lifecycle hooks are declared; inspect before installation.",
+        "Some dependency entries were outside the supported or bounded review."
+      ],
+      "checks": {
+        "license": "Apache-2.0",
+        "last_push": "2026-12-23T01:24:02Z",
+        "archived": false,
+        "stars": 17,
+        "root_files": 38,
+        "security_policy_root": false,
+        "dependency_manifests": [
+          "Cargo.lock",
+          "Cargo.toml",
+          "package.json"
+        ],
+        "install_script_names": [],
+        "npm_lifecycle_hooks": [
+          "prepare"
+        ],
+        "exact_pins_found": 35,
+        "unresolved_entries": 59,
+        "pins_checked": 35,
+        "known_advisory_matches": 0
       },
       "errors": []
     }
