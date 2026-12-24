@@ -1,6 +1,6 @@
 {
-  "updated": "2026-12-24T10:38:46.753127+00:00",
-  "eligible": 197,
+  "updated": "2026-12-24T18:55:00.312199+00:00",
+  "eligible": 198,
   "audits": [
     {
       "repo": "CodebuffAI/freebuff",
@@ -1385,7 +1385,7 @@
     {
       "repo": "QwenLM/qwen-code",
       "url": "https://github.com/QwenLM/qwen-code",
-      "checked": "2026-12-09T11:40:02.087941+00:00",
+      "checked": "2026-12-24T18:55:00.312199+00:00",
       "status": "Review required",
       "notes": [
         "npm install lifecycle hooks are declared; inspect before installation.",
@@ -1393,9 +1393,9 @@
       ],
       "checks": {
         "license": "Apache-2.0",
-        "last_push": "2026-12-09T11:34:40Z",
+        "last_push": "2026-12-24T18:54:55Z",
         "archived": false,
-        "stars": 31237,
+        "stars": 31563,
         "root_files": 42,
         "security_policy_root": true,
         "dependency_manifests": [
@@ -1408,7 +1408,7 @@
           "prepare"
         ],
         "exact_pins_found": 14,
-        "unresolved_entries": 58,
+        "unresolved_entries": 60,
         "pins_checked": 14,
         "known_advisory_matches": 0
       },
@@ -1417,14 +1417,14 @@
     {
       "repo": "OrchestratorInc/agent-orchestrator",
       "url": "https://github.com/OrchestratorInc/agent-orchestrator",
-      "checked": "2026-12-08T23:37:22.613815+00:00",
+      "checked": "2026-12-24T18:55:00.312199+00:00",
       "status": "Limited checks completed",
       "notes": [],
       "checks": {
         "license": "Apache-2.0",
-        "last_push": "2026-12-08T23:35:37Z",
+        "last_push": "2026-12-24T18:52:11Z",
         "archived": false,
-        "stars": 15607,
+        "stars": 16169,
         "root_files": 35,
         "security_policy_root": false,
         "dependency_manifests": [
@@ -1527,18 +1527,18 @@
     {
       "repo": "CYBIRD-D/FREE-LLM-API-Provider",
       "url": "https://github.com/CYBIRD-D/FREE-LLM-API-Provider",
-      "checked": "2026-12-08T23:37:22.613815+00:00",
+      "checked": "2026-12-24T18:55:00.312199+00:00",
       "status": "Review required",
       "notes": [
         "License needs manual review.",
         "No exact dependency versions checked; lockfiles and transitive dependencies are not covered."
       ],
       "checks": {
-        "license": "Not detected",
-        "last_push": "2026-12-07T03:16:17Z",
+        "license": "NOASSERTION",
+        "last_push": "2026-12-20T06:11:31Z",
         "archived": false,
-        "stars": 128,
-        "root_files": 6,
+        "stars": 136,
+        "root_files": 7,
         "security_policy_root": false,
         "dependency_manifests": [],
         "install_script_names": [],
@@ -1552,7 +1552,7 @@
     {
       "repo": "XuexGao/free-llm-router",
       "url": "https://github.com/XuexGao/free-llm-router",
-      "checked": "2026-12-09T11:40:02.087941+00:00",
+      "checked": "2026-12-24T18:55:00.312199+00:00",
       "status": "Review required",
       "notes": [
         "No exact dependency versions checked; lockfiles and transitive dependencies are not covered.",
@@ -1560,10 +1560,10 @@
       ],
       "checks": {
         "license": "MIT",
-        "last_push": "2026-12-09T11:25:03Z",
+        "last_push": "2026-12-23T06:24:54Z",
         "archived": false,
-        "stars": 81,
-        "root_files": 14,
+        "stars": 85,
+        "root_files": 19,
         "security_policy_root": false,
         "dependency_manifests": [
           "package-lock.json",
@@ -1572,7 +1572,7 @@
         "install_script_names": [],
         "npm_lifecycle_hooks": [],
         "exact_pins_found": 0,
-        "unresolved_entries": 3,
+        "unresolved_entries": 5,
         "pins_checked": 0,
         "known_advisory_matches": null
       },
@@ -2158,7 +2158,7 @@
     {
       "repo": "tuist/tuist",
       "url": "https://github.com/tuist/tuist",
-      "checked": "2026-11-23T13:08:28.527042+00:00",
+      "checked": "2026-12-24T18:55:00.312199+00:00",
       "status": "Review required",
       "notes": [
         "License needs manual review.",
@@ -2167,10 +2167,10 @@
       ],
       "checks": {
         "license": "NOASSERTION",
-        "last_push": "2026-11-23T13:04:50Z",
+        "last_push": "2026-12-24T18:54:52Z",
         "archived": false,
-        "stars": 5869,
-        "root_files": 85,
+        "stars": 5888,
+        "root_files": 99,
         "security_policy_root": true,
         "dependency_manifests": [
           "package-lock.json",
@@ -21520,6 +21520,205 @@
         "exact_pins_found": 9,
         "unresolved_entries": 8,
         "pins_checked": 9,
+        "known_advisory_matches": 0
+      },
+      "errors": []
+    },
+    {
+      "repo": "eliransu/enterplace",
+      "url": "https://github.com/eliransu/enterplace",
+      "checked": "2026-12-24T18:55:00.312199+00:00",
+      "status": "Review required",
+      "notes": [
+        "License needs manual review.",
+        "Review installer scripts before running them.",
+        "No exact dependency versions checked; lockfiles and transitive dependencies are not covered."
+      ],
+      "checks": {
+        "license": "NOASSERTION",
+        "last_push": "2026-12-24T18:52:16Z",
+        "archived": false,
+        "stars": 47,
+        "root_files": 34,
+        "security_policy_root": false,
+        "dependency_manifests": [
+          "Cargo.lock",
+          "Cargo.toml"
+        ],
+        "install_script_names": [
+          "install.sh"
+        ],
+        "exact_pins_found": 0,
+        "unresolved_entries": 0,
+        "pins_checked": 0,
+        "known_advisory_matches": null
+      },
+      "errors": []
+    },
+    {
+      "repo": "ccch1mneyyy/dsh-Go",
+      "url": "https://github.com/ccch1mneyyy/dsh-Go",
+      "checked": "2026-12-24T18:55:00.312199+00:00",
+      "status": "Review required",
+      "notes": [
+        "No exact dependency versions checked; lockfiles and transitive dependencies are not covered."
+      ],
+      "checks": {
+        "license": "AGPL-3.0",
+        "last_push": "2026-12-24T18:50:07Z",
+        "archived": false,
+        "stars": 75154,
+        "root_files": 31,
+        "security_policy_root": true,
+        "dependency_manifests": [],
+        "install_script_names": [],
+        "exact_pins_found": 0,
+        "unresolved_entries": 0,
+        "pins_checked": 0,
+        "known_advisory_matches": null
+      },
+      "errors": []
+    },
+    {
+      "repo": "arpitpatel25/ReadAnyDoc",
+      "url": "https://github.com/arpitpatel25/ReadAnyDoc",
+      "checked": "2026-12-24T18:55:00.312199+00:00",
+      "status": "Review required",
+      "notes": [
+        "No exact dependency versions checked; lockfiles and transitive dependencies are not covered."
+      ],
+      "checks": {
+        "license": "Apache-2.0",
+        "last_push": "2026-12-24T18:51:03Z",
+        "archived": false,
+        "stars": 28,
+        "root_files": 35,
+        "security_policy_root": true,
+        "dependency_manifests": [
+          "pyproject.toml",
+          "uv.lock"
+        ],
+        "install_script_names": [],
+        "exact_pins_found": 0,
+        "unresolved_entries": 0,
+        "pins_checked": 0,
+        "known_advisory_matches": null
+      },
+      "errors": []
+    },
+    {
+      "repo": "deeflect/chort",
+      "url": "https://github.com/deeflect/chort",
+      "checked": "2026-12-24T18:55:00.312199+00:00",
+      "status": "Review required",
+      "notes": [
+        "Some dependency entries were outside the supported or bounded review."
+      ],
+      "checks": {
+        "license": "AGPL-3.0",
+        "last_push": "2026-12-24T18:54:55Z",
+        "archived": false,
+        "stars": 26,
+        "root_files": 31,
+        "security_policy_root": true,
+        "dependency_manifests": [
+          "package-lock.json",
+          "package.json"
+        ],
+        "install_script_names": [],
+        "npm_lifecycle_hooks": [],
+        "exact_pins_found": 2,
+        "unresolved_entries": 34,
+        "pins_checked": 2,
+        "known_advisory_matches": 0
+      },
+      "errors": []
+    },
+    {
+      "repo": "dork-labs/dorkos",
+      "url": "https://github.com/dork-labs/dorkos",
+      "checked": "2026-12-24T18:55:00.312199+00:00",
+      "status": "Review required",
+      "notes": [
+        "npm install lifecycle hooks are declared; inspect before installation.",
+        "Some dependency entries were outside the supported or bounded review."
+      ],
+      "checks": {
+        "license": "MIT",
+        "last_push": "2026-12-24T18:54:09Z",
+        "archived": false,
+        "stars": 11,
+        "root_files": 60,
+        "security_policy_root": true,
+        "dependency_manifests": [
+          "package.json",
+          "pnpm-lock.yaml"
+        ],
+        "install_script_names": [],
+        "npm_lifecycle_hooks": [
+          "preinstall",
+          "prepare"
+        ],
+        "exact_pins_found": 3,
+        "unresolved_entries": 14,
+        "pins_checked": 3,
+        "known_advisory_matches": 0
+      },
+      "errors": []
+    },
+    {
+      "repo": "sunilgentyala/AegisSwarm-Core",
+      "url": "https://github.com/sunilgentyala/AegisSwarm-Core",
+      "checked": "2026-12-24T18:55:00.312199+00:00",
+      "status": "Review required",
+      "notes": [
+        "No exact dependency versions checked; lockfiles and transitive dependencies are not covered."
+      ],
+      "checks": {
+        "license": "Apache-2.0",
+        "last_push": "2026-12-24T18:50:38Z",
+        "archived": false,
+        "stars": 8,
+        "root_files": 17,
+        "security_policy_root": true,
+        "dependency_manifests": [
+          "go.mod",
+          "go.sum"
+        ],
+        "install_script_names": [],
+        "exact_pins_found": 0,
+        "unresolved_entries": 0,
+        "pins_checked": 0,
+        "known_advisory_matches": null
+      },
+      "errors": []
+    },
+    {
+      "repo": "Osama-Yusuf/hunt",
+      "url": "https://github.com/Osama-Yusuf/hunt",
+      "checked": "2026-12-24T18:55:00.312199+00:00",
+      "status": "Review required",
+      "notes": [
+        "npm install lifecycle hooks are declared; inspect before installation."
+      ],
+      "checks": {
+        "license": "MIT",
+        "last_push": "2026-12-24T18:53:47Z",
+        "archived": false,
+        "stars": 7,
+        "root_files": 23,
+        "security_policy_root": true,
+        "dependency_manifests": [
+          "package-lock.json",
+          "package.json"
+        ],
+        "install_script_names": [],
+        "npm_lifecycle_hooks": [
+          "postinstall"
+        ],
+        "exact_pins_found": 2,
+        "unresolved_entries": 0,
+        "pins_checked": 2,
         "known_advisory_matches": 0
       },
       "errors": []

@@ -1,9 +1,51 @@
 {
-  "updated": "2026-12-24T10:38:50.997578+00:00",
+  "updated": "2026-12-24T18:55:03.709307+00:00",
   "feeds": {
     "Remote OK": {
-      "last_attempt": "2026-12-24T10:38:50.997578+00:00",
+      "last_attempt": "2026-12-24T18:55:03.709307+00:00",
       "jobs": [
+        {
+          "title": "Work from Home CSR Needed Urgently $6k Monthly",
+          "company": "LaBottega USA",
+          "url": "https://remoteOK.com/remote-jobs/remote-work-from-home-csr-needed-urgently-6k-monthly-labottega-usa-1139468",
+          "source": "Remote OK",
+          "location": "Not stated",
+          "eligibility": "Location unclear",
+          "categories": [
+            "Virtual assistant"
+          ],
+          "posted": "2026-12-23T16:19:41+00:00",
+          "salary": "200000\u2013240000 (units per listing)",
+          "kind": ""
+        },
+        {
+          "title": "Information Technology Services Support Specialist",
+          "company": "PetVet Care Centers",
+          "url": "https://remoteOK.com/remote-jobs/remote-information-technology-services-support-specialist-petvet-care-centers-1139465",
+          "source": "Remote OK",
+          "location": "Memphis",
+          "eligibility": "Check region",
+          "categories": [
+            "Virtual assistant"
+          ],
+          "posted": "2026-12-23T16:00:15+00:00",
+          "salary": "26\u201332 (units per listing)",
+          "kind": ""
+        },
+        {
+          "title": "Pr Statistical Programmer(SDTM, ADAM, TLF)",
+          "company": "Syneos Health",
+          "url": "https://remoteOK.com/remote-jobs/remote-pr-statistical-programmersdtm-adam-tlf-syneos-health-1139461",
+          "source": "Remote OK",
+          "location": "Asia",
+          "eligibility": "Potential PH match",
+          "categories": [
+            "Virtual assistant"
+          ],
+          "posted": "2026-12-23T14:40:21+00:00",
+          "salary": "Not stated",
+          "kind": ""
+        },
         {
           "title": "Salesforce Administrator",
           "company": "Absorb",
@@ -19,11 +61,11 @@
           "kind": ""
         }
       ],
-      "last_success": "2026-12-24T10:38:50.997578+00:00",
+      "last_success": "2026-12-24T18:55:03.709307+00:00",
       "error": null
     },
     "Remotive": {
-      "last_attempt": "2026-12-24T10:38:50.997578+00:00",
+      "last_attempt": "2026-12-24T18:55:03.709307+00:00",
       "jobs": [
         {
           "title": "Remote Office Assistant",
@@ -82,11 +124,25 @@
           "kind": "freelance"
         }
       ],
-      "last_success": "2026-12-24T10:38:50.997578+00:00",
+      "last_success": "2026-12-24T18:55:03.709307+00:00",
       "error": null
     }
   },
   "jobs": [
+    {
+      "title": "Pr Statistical Programmer(SDTM, ADAM, TLF)",
+      "company": "Syneos Health",
+      "url": "https://remoteOK.com/remote-jobs/remote-pr-statistical-programmersdtm-adam-tlf-syneos-health-1139461",
+      "source": "Remote OK",
+      "location": "Asia",
+      "eligibility": "Potential PH match",
+      "categories": [
+        "Virtual assistant"
+      ],
+      "posted": "2026-12-23T14:40:21+00:00",
+      "salary": "Not stated",
+      "kind": ""
+    },
     {
       "title": "Remote Office Assistant",
       "company": "Coalition Technologies ",
@@ -114,6 +170,34 @@
       "posted": "2026-12-02T20:02:27",
       "salary": "$20k -$35k",
       "kind": "freelance"
+    },
+    {
+      "title": "Work from Home CSR Needed Urgently $6k Monthly",
+      "company": "LaBottega USA",
+      "url": "https://remoteOK.com/remote-jobs/remote-work-from-home-csr-needed-urgently-6k-monthly-labottega-usa-1139468",
+      "source": "Remote OK",
+      "location": "Not stated",
+      "eligibility": "Location unclear",
+      "categories": [
+        "Virtual assistant"
+      ],
+      "posted": "2026-12-23T16:19:41+00:00",
+      "salary": "200000\u2013240000 (units per listing)",
+      "kind": ""
+    },
+    {
+      "title": "Information Technology Services Support Specialist",
+      "company": "PetVet Care Centers",
+      "url": "https://remoteOK.com/remote-jobs/remote-information-technology-services-support-specialist-petvet-care-centers-1139465",
+      "source": "Remote OK",
+      "location": "Memphis",
+      "eligibility": "Check region",
+      "categories": [
+        "Virtual assistant"
+      ],
+      "posted": "2026-12-23T16:00:15+00:00",
+      "salary": "26\u201332 (units per listing)",
+      "kind": ""
     },
     {
       "title": "Salesforce Administrator",
