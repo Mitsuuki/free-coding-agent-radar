@@ -1,6 +1,6 @@
 {
-  "updated": "2026-12-24T01:33:42.440841+00:00",
-  "eligible": 194,
+  "updated": "2026-12-24T10:38:46.753127+00:00",
+  "eligible": 197,
   "audits": [
     {
       "repo": "CodebuffAI/freebuff",
@@ -6486,17 +6486,17 @@
     {
       "repo": "mvschwarz/openrig",
       "url": "https://github.com/mvschwarz/openrig",
-      "checked": "2026-11-28T23:45:49.341901+00:00",
+      "checked": "2026-12-24T10:38:46.753127+00:00",
       "status": "Review required",
       "notes": [
         "No exact dependency versions checked; lockfiles and transitive dependencies are not covered."
       ],
       "checks": {
         "license": "Apache-2.0",
-        "last_push": "2026-11-28T23:38:55Z",
+        "last_push": "2026-12-24T10:35:15Z",
         "archived": false,
-        "stars": 9009,
-        "root_files": 28,
+        "stars": 9169,
+        "root_files": 29,
         "security_policy_root": true,
         "dependency_manifests": [
           "package-lock.json",
@@ -11912,7 +11912,7 @@
     {
       "repo": "openclaw/acpx",
       "url": "https://github.com/openclaw/acpx",
-      "checked": "2026-12-07T22:59:53.851450+00:00",
+      "checked": "2026-12-24T10:38:46.753127+00:00",
       "status": "Review required",
       "notes": [
         "npm install lifecycle hooks are declared; inspect before installation.",
@@ -11920,9 +11920,9 @@
       ],
       "checks": {
         "license": "MIT",
-        "last_push": "2026-12-07T22:58:35Z",
+        "last_push": "2026-12-24T04:13:06Z",
         "archived": false,
-        "stars": 3513,
+        "stars": 3565,
         "root_files": 39,
         "security_policy_root": true,
         "dependency_manifests": [
@@ -11943,7 +11943,7 @@
     {
       "repo": "hope0719/token-fbi",
       "url": "https://github.com/hope0719/token-fbi",
-      "checked": "2026-12-07T22:59:53.851450+00:00",
+      "checked": "2026-12-24T10:38:46.753127+00:00",
       "status": "Review required",
       "notes": [
         "License needs manual review.",
@@ -11951,10 +11951,10 @@
       ],
       "checks": {
         "license": "Not detected",
-        "last_push": "2026-12-07T09:28:45Z",
+        "last_push": "2026-12-24T03:38:01Z",
         "archived": false,
-        "stars": 139,
-        "root_files": 24,
+        "stars": 145,
+        "root_files": 26,
         "security_policy_root": false,
         "dependency_manifests": [
           "package.json"
@@ -21281,6 +21281,246 @@
         "unresolved_entries": 0,
         "pins_checked": 0,
         "known_advisory_matches": null
+      },
+      "errors": []
+    },
+    {
+      "repo": "AugmentedValueAcceleration/ava-supernova",
+      "url": "https://github.com/AugmentedValueAcceleration/ava-supernova",
+      "checked": "2026-12-24T10:38:46.753127+00:00",
+      "status": "Review required",
+      "notes": [
+        "Some dependency entries were outside the supported or bounded review."
+      ],
+      "checks": {
+        "license": "Apache-2.0",
+        "last_push": "2026-12-24T10:36:52Z",
+        "archived": false,
+        "stars": 12,
+        "root_files": 29,
+        "security_policy_root": true,
+        "dependency_manifests": [
+          "package-lock.json",
+          "package.json",
+          "pnpm-lock.yaml"
+        ],
+        "install_script_names": [],
+        "npm_lifecycle_hooks": [],
+        "exact_pins_found": 1,
+        "unresolved_entries": 11,
+        "pins_checked": 1,
+        "known_advisory_matches": 0
+      },
+      "errors": []
+    },
+    {
+      "repo": "lucasbabur/cutokyo",
+      "url": "https://github.com/lucasbabur/cutokyo",
+      "checked": "2026-12-24T10:38:46.753127+00:00",
+      "status": "Limited checks completed",
+      "notes": [],
+      "checks": {
+        "license": "Apache-2.0",
+        "last_push": "2026-12-24T10:38:22Z",
+        "archived": false,
+        "stars": 50,
+        "root_files": 40,
+        "security_policy_root": true,
+        "dependency_manifests": [
+          "Cargo.lock",
+          "Cargo.toml",
+          "package.json",
+          "pnpm-lock.yaml"
+        ],
+        "install_script_names": [],
+        "npm_lifecycle_hooks": [],
+        "exact_pins_found": 1,
+        "unresolved_entries": 0,
+        "pins_checked": 1,
+        "known_advisory_matches": 0
+      },
+      "errors": []
+    },
+    {
+      "repo": "rohitg00/awesome-claude-code-toolkit",
+      "url": "https://github.com/rohitg00/awesome-claude-code-toolkit",
+      "checked": "2026-12-24T10:38:46.753127+00:00",
+      "status": "Review required",
+      "notes": [
+        "No exact dependency versions checked; lockfiles and transitive dependencies are not covered."
+      ],
+      "checks": {
+        "license": "Apache-2.0",
+        "last_push": "2026-12-24T10:36:14Z",
+        "archived": false,
+        "stars": 2934,
+        "root_files": 20,
+        "security_policy_root": false,
+        "dependency_manifests": [],
+        "install_script_names": [],
+        "exact_pins_found": 0,
+        "unresolved_entries": 0,
+        "pins_checked": 0,
+        "known_advisory_matches": null
+      },
+      "errors": []
+    },
+    {
+      "repo": "apify/awesome-skills",
+      "url": "https://github.com/apify/awesome-skills",
+      "checked": "2026-12-24T10:38:46.753127+00:00",
+      "status": "Review required",
+      "notes": [
+        "No exact dependency versions checked; lockfiles and transitive dependencies are not covered."
+      ],
+      "checks": {
+        "license": "Apache-2.0",
+        "last_push": "2026-12-24T10:38:43Z",
+        "archived": false,
+        "stars": 322,
+        "root_files": 11,
+        "security_policy_root": true,
+        "dependency_manifests": [],
+        "install_script_names": [],
+        "exact_pins_found": 0,
+        "unresolved_entries": 0,
+        "pins_checked": 0,
+        "known_advisory_matches": null
+      },
+      "errors": []
+    },
+    {
+      "repo": "znzsofficial/NeLuaJ",
+      "url": "https://github.com/znzsofficial/NeLuaJ",
+      "checked": "2026-12-24T10:38:46.753127+00:00",
+      "status": "Review required",
+      "notes": [
+        "No exact dependency versions checked; lockfiles and transitive dependencies are not covered."
+      ],
+      "checks": {
+        "license": "Apache-2.0",
+        "last_push": "2026-12-24T10:36:09Z",
+        "archived": false,
+        "stars": 37,
+        "root_files": 27,
+        "security_policy_root": false,
+        "dependency_manifests": [],
+        "install_script_names": [],
+        "exact_pins_found": 0,
+        "unresolved_entries": 0,
+        "pins_checked": 0,
+        "known_advisory_matches": null
+      },
+      "errors": []
+    },
+    {
+      "repo": "2witstudios/PurePoint",
+      "url": "https://github.com/2witstudios/PurePoint",
+      "checked": "2026-12-24T10:38:46.753127+00:00",
+      "status": "Review required",
+      "notes": [
+        "No exact dependency versions checked; lockfiles and transitive dependencies are not covered."
+      ],
+      "checks": {
+        "license": "MIT",
+        "last_push": "2026-12-24T10:35:10Z",
+        "archived": false,
+        "stars": 27,
+        "root_files": 28,
+        "security_policy_root": true,
+        "dependency_manifests": [
+          "Cargo.lock",
+          "Cargo.toml"
+        ],
+        "install_script_names": [],
+        "exact_pins_found": 0,
+        "unresolved_entries": 0,
+        "pins_checked": 0,
+        "known_advisory_matches": null
+      },
+      "errors": []
+    },
+    {
+      "repo": "Indosaram/ferryx",
+      "url": "https://github.com/Indosaram/ferryx",
+      "checked": "2026-12-24T10:38:46.753127+00:00",
+      "status": "Review required",
+      "notes": [
+        "License needs manual review.",
+        "No exact dependency versions checked; lockfiles and transitive dependencies are not covered.",
+        "Some dependency entries were outside the supported or bounded review."
+      ],
+      "checks": {
+        "license": "NOASSERTION",
+        "last_push": "2026-12-24T10:35:18Z",
+        "archived": false,
+        "stars": 25,
+        "root_files": 42,
+        "security_policy_root": true,
+        "dependency_manifests": [
+          "package.json"
+        ],
+        "install_script_names": [],
+        "npm_lifecycle_hooks": [],
+        "exact_pins_found": 0,
+        "unresolved_entries": 2,
+        "pins_checked": 0,
+        "known_advisory_matches": null
+      },
+      "errors": []
+    },
+    {
+      "repo": "shynlee04/hmoc-steward-acp",
+      "url": "https://github.com/shynlee04/hmoc-steward-acp",
+      "checked": "2026-12-24T10:38:46.753127+00:00",
+      "status": "Review required",
+      "notes": [
+        "Some dependency entries were outside the supported or bounded review."
+      ],
+      "checks": {
+        "license": "MIT",
+        "last_push": "2026-12-24T10:35:38Z",
+        "archived": false,
+        "stars": 17,
+        "root_files": 20,
+        "security_policy_root": true,
+        "dependency_manifests": [
+          "package.json"
+        ],
+        "install_script_names": [],
+        "npm_lifecycle_hooks": [],
+        "exact_pins_found": 16,
+        "unresolved_entries": 2,
+        "pins_checked": 16,
+        "known_advisory_matches": 0
+      },
+      "errors": []
+    },
+    {
+      "repo": "cairn-workspace/cairn",
+      "url": "https://github.com/cairn-workspace/cairn",
+      "checked": "2026-12-24T10:38:46.753127+00:00",
+      "status": "Review required",
+      "notes": [
+        "Some dependency entries were outside the supported or bounded review."
+      ],
+      "checks": {
+        "license": "Apache-2.0",
+        "last_push": "2026-12-24T10:37:29Z",
+        "archived": false,
+        "stars": 7,
+        "root_files": 34,
+        "security_policy_root": true,
+        "dependency_manifests": [
+          "package.json",
+          "pnpm-lock.yaml"
+        ],
+        "install_script_names": [],
+        "npm_lifecycle_hooks": [],
+        "exact_pins_found": 9,
+        "unresolved_entries": 8,
+        "pins_checked": 9,
+        "known_advisory_matches": 0
       },
       "errors": []
     }

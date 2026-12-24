@@ -1,8 +1,8 @@
 {
-  "updated": "2026-12-24T01:33:45.569928+00:00",
+  "updated": "2026-12-24T10:38:50.997578+00:00",
   "feeds": {
     "Remote OK": {
-      "last_attempt": "2026-12-24T01:33:45.569928+00:00",
+      "last_attempt": "2026-12-24T10:38:50.997578+00:00",
       "jobs": [
         {
           "title": "Salesforce Administrator",
@@ -19,11 +19,11 @@
           "kind": ""
         }
       ],
-      "last_success": "2026-12-24T01:33:45.569928+00:00",
+      "last_success": "2026-12-24T10:38:50.997578+00:00",
       "error": null
     },
     "Remotive": {
-      "last_attempt": "2026-12-24T01:33:45.569928+00:00",
+      "last_attempt": "2026-12-24T10:38:50.997578+00:00",
       "jobs": [
         {
           "title": "Remote Office Assistant",
@@ -80,23 +80,9 @@
           "posted": "2026-12-02T20:02:27",
           "salary": "$20k -$35k",
           "kind": "freelance"
-        },
-        {
-          "title": "WordPress Theme & Plugin Developer",
-          "company": "Steward Web Development",
-          "url": "https://remotive.com/remote-jobs/software-development/wordpress-theme-plugin-developer-2091179",
-          "source": "Remotive",
-          "location": "Americas, LATAM, Canada, USA timezones",
-          "eligibility": "Check region",
-          "categories": [
-            "Web & tech"
-          ],
-          "posted": "2026-11-24T10:31:32",
-          "salary": "$57K - $67K",
-          "kind": "contract"
         }
       ],
-      "last_success": "2026-12-24T01:33:45.569928+00:00",
+      "last_success": "2026-12-24T10:38:50.997578+00:00",
       "error": null
     }
   },
@@ -170,20 +156,6 @@
       "posted": "2026-12-05T15:00:35",
       "salary": "$25k - $35k",
       "kind": "full_time"
-    },
-    {
-      "title": "WordPress Theme & Plugin Developer",
-      "company": "Steward Web Development",
-      "url": "https://remotive.com/remote-jobs/software-development/wordpress-theme-plugin-developer-2091179",
-      "source": "Remotive",
-      "location": "Americas, LATAM, Canada, USA timezones",
-      "eligibility": "Check region",
-      "categories": [
-        "Web & tech"
-      ],
-      "posted": "2026-11-24T10:31:32",
-      "salary": "$57K - $67K",
-      "kind": "contract"
     }
   ]
 }
