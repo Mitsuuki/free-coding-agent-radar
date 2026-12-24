@@ -1,6 +1,6 @@
 {
-  "updated": "2026-12-23T19:07:10.389470+00:00",
-  "eligible": 199,
+  "updated": "2026-12-24T01:33:42.440841+00:00",
+  "eligible": 194,
   "audits": [
     {
       "repo": "CodebuffAI/freebuff",
@@ -1275,17 +1275,17 @@
     {
       "repo": "AIPMAndy/FreeToken",
       "url": "https://github.com/AIPMAndy/FreeToken",
-      "checked": "2026-12-07T00:21:55.522311+00:00",
+      "checked": "2026-12-24T01:33:42.440841+00:00",
       "status": "Review required",
       "notes": [
         "No exact dependency versions checked; lockfiles and transitive dependencies are not covered."
       ],
       "checks": {
         "license": "MIT",
-        "last_push": "2026-11-29T06:29:49Z",
+        "last_push": "2026-12-16T14:02:14Z",
         "archived": false,
-        "stars": 215,
-        "root_files": 19,
+        "stars": 240,
+        "root_files": 21,
         "security_policy_root": false,
         "dependency_manifests": [],
         "install_script_names": [],
@@ -1325,16 +1325,16 @@
     {
       "repo": "pacocartones/free-llm-api-hub",
       "url": "https://github.com/pacocartones/free-llm-api-hub",
-      "checked": "2026-12-07T08:37:36.522727+00:00",
+      "checked": "2026-12-24T01:33:42.440841+00:00",
       "status": "Review required",
       "notes": [
         "Some dependency entries were outside the supported or bounded review."
       ],
       "checks": {
         "license": "MIT",
-        "last_push": "2026-12-07T02:36:57Z",
+        "last_push": "2026-12-24T00:36:13Z",
         "archived": false,
-        "stars": 143,
+        "stars": 217,
         "root_files": 35,
         "security_policy_root": true,
         "dependency_manifests": [
@@ -5989,17 +5989,17 @@
     {
       "repo": "memtomem/memtomem",
       "url": "https://github.com/memtomem/memtomem",
-      "checked": "2026-11-28T17:38:33.725998+00:00",
+      "checked": "2026-12-24T01:33:42.440841+00:00",
       "status": "Review required",
       "notes": [
         "No exact dependency versions checked; lockfiles and transitive dependencies are not covered."
       ],
       "checks": {
         "license": "Apache-2.0",
-        "last_push": "2026-11-28T17:32:48Z",
+        "last_push": "2026-12-24T01:27:53Z",
         "archived": false,
         "stars": 26,
-        "root_files": 23,
+        "root_files": 24,
         "security_policy_root": true,
         "dependency_manifests": [
           "pyproject.toml",
@@ -6681,17 +6681,17 @@
     {
       "repo": "ctxpipe-ai/ctxpipe",
       "url": "https://github.com/ctxpipe-ai/ctxpipe",
-      "checked": "2026-11-29T07:40:22.699906+00:00",
+      "checked": "2026-12-24T01:33:42.440841+00:00",
       "status": "Review required",
       "notes": [
         "Some dependency entries were outside the supported or bounded review."
       ],
       "checks": {
         "license": "MIT",
-        "last_push": "2026-11-29T07:33:53Z",
+        "last_push": "2026-12-24T01:32:15Z",
         "archived": false,
-        "stars": 28,
-        "root_files": 42,
+        "stars": 33,
+        "root_files": 43,
         "security_policy_root": false,
         "dependency_manifests": [
           "package.json",
@@ -6700,7 +6700,7 @@
         "install_script_names": [],
         "npm_lifecycle_hooks": [],
         "exact_pins_found": 3,
-        "unresolved_entries": 11,
+        "unresolved_entries": 12,
         "pins_checked": 3,
         "known_advisory_matches": 0
       },
@@ -11199,26 +11199,26 @@
     {
       "repo": "rohitg00/agentmemory",
       "url": "https://github.com/rohitg00/agentmemory",
-      "checked": "2026-12-07T00:21:55.522311+00:00",
+      "checked": "2026-12-24T01:33:42.440841+00:00",
       "status": "Review required",
       "notes": [
         "Some dependency entries were outside the supported or bounded review."
       ],
       "checks": {
         "license": "Apache-2.0",
-        "last_push": "2026-12-07T00:21:47Z",
+        "last_push": "2026-12-23T18:01:55Z",
         "archived": false,
-        "stars": 30794,
-        "root_files": 42,
+        "stars": 31068,
+        "root_files": 48,
         "security_policy_root": true,
         "dependency_manifests": [
           "package.json"
         ],
         "install_script_names": [],
         "npm_lifecycle_hooks": [],
-        "exact_pins_found": 4,
-        "unresolved_entries": 18,
-        "pins_checked": 4,
+        "exact_pins_found": 5,
+        "unresolved_entries": 23,
+        "pins_checked": 5,
         "known_advisory_matches": 0
       },
       "errors": []
@@ -11601,17 +11601,17 @@
     {
       "repo": "jekajeka2/crosswalk.to",
       "url": "https://github.com/jekajeka2/crosswalk.to",
-      "checked": "2026-12-07T08:37:36.522727+00:00",
+      "checked": "2026-12-24T01:33:42.440841+00:00",
       "status": "Review required",
       "notes": [
         "No exact dependency versions checked; lockfiles and transitive dependencies are not covered."
       ],
       "checks": {
         "license": "MIT",
-        "last_push": "2026-12-07T08:37:13Z",
+        "last_push": "2026-12-24T00:37:11Z",
         "archived": false,
-        "stars": 13,
-        "root_files": 40,
+        "stars": 29,
+        "root_files": 47,
         "security_policy_root": false,
         "dependency_manifests": [],
         "install_script_names": [],
@@ -11681,17 +11681,17 @@
     {
       "repo": "shihabshahrier/freelm",
       "url": "https://github.com/shihabshahrier/freelm",
-      "checked": "2026-12-07T22:59:53.851450+00:00",
+      "checked": "2026-12-24T01:33:42.440841+00:00",
       "status": "Review required",
       "notes": [
         "No exact dependency versions checked; lockfiles and transitive dependencies are not covered."
       ],
       "checks": {
         "license": "MIT",
-        "last_push": "2026-12-07T22:56:27Z",
+        "last_push": "2026-12-23T18:03:24Z",
         "archived": false,
-        "stars": 28,
-        "root_files": 19,
+        "stars": 41,
+        "root_files": 20,
         "security_policy_root": true,
         "dependency_manifests": [
           "pyproject.toml"
@@ -21139,6 +21139,144 @@
           "Cargo.toml"
         ],
         "install_script_names": [],
+        "exact_pins_found": 0,
+        "unresolved_entries": 0,
+        "pins_checked": 0,
+        "known_advisory_matches": null
+      },
+      "errors": []
+    },
+    {
+      "repo": "serrebidev/BlindPilot",
+      "url": "https://github.com/serrebidev/BlindPilot",
+      "checked": "2026-12-24T01:33:42.440841+00:00",
+      "status": "Review required",
+      "notes": [
+        "No exact dependency versions checked; lockfiles and transitive dependencies are not covered.",
+        "Some dependency entries were outside the supported or bounded review."
+      ],
+      "checks": {
+        "license": "MIT",
+        "last_push": "2026-12-24T01:30:28Z",
+        "archived": false,
+        "stars": 20,
+        "root_files": 112,
+        "security_policy_root": false,
+        "dependency_manifests": [
+          "requirements.txt"
+        ],
+        "install_script_names": [],
+        "exact_pins_found": 0,
+        "unresolved_entries": 17,
+        "pins_checked": 0,
+        "known_advisory_matches": null
+      },
+      "errors": []
+    },
+    {
+      "repo": "launchapp-dev/awesome-ai-coding-tools",
+      "url": "https://github.com/launchapp-dev/awesome-ai-coding-tools",
+      "checked": "2026-12-24T01:33:42.440841+00:00",
+      "status": "Review required",
+      "notes": [
+        "License needs manual review.",
+        "No exact dependency versions checked; lockfiles and transitive dependencies are not covered."
+      ],
+      "checks": {
+        "license": "NOASSERTION",
+        "last_push": "2026-12-24T01:31:24Z",
+        "archived": false,
+        "stars": 13,
+        "root_files": 4,
+        "security_policy_root": false,
+        "dependency_manifests": [],
+        "install_script_names": [],
+        "exact_pins_found": 0,
+        "unresolved_entries": 0,
+        "pins_checked": 0,
+        "known_advisory_matches": null
+      },
+      "errors": []
+    },
+    {
+      "repo": "tiagovilasboas/downshift-ai",
+      "url": "https://github.com/tiagovilasboas/downshift-ai",
+      "checked": "2026-12-24T01:33:42.440841+00:00",
+      "status": "Review required",
+      "notes": [
+        "Review installer scripts before running them.",
+        "No exact dependency versions checked; lockfiles and transitive dependencies are not covered."
+      ],
+      "checks": {
+        "license": "Apache-2.0",
+        "last_push": "2026-12-24T01:29:50Z",
+        "archived": false,
+        "stars": 11,
+        "root_files": 36,
+        "security_policy_root": false,
+        "dependency_manifests": [
+          "go.mod",
+          "go.sum"
+        ],
+        "install_script_names": [
+          "install.ps1",
+          "install.sh"
+        ],
+        "exact_pins_found": 0,
+        "unresolved_entries": 0,
+        "pins_checked": 0,
+        "known_advisory_matches": null
+      },
+      "errors": []
+    },
+    {
+      "repo": "wan-huiyan/agent-review-panel",
+      "url": "https://github.com/wan-huiyan/agent-review-panel",
+      "checked": "2026-12-24T01:33:42.440841+00:00",
+      "status": "Review required",
+      "notes": [
+        "No exact dependency versions checked; lockfiles and transitive dependencies are not covered.",
+        "Some dependency entries were outside the supported or bounded review."
+      ],
+      "checks": {
+        "license": "MIT",
+        "last_push": "2026-12-24T01:31:35Z",
+        "archived": false,
+        "stars": 40,
+        "root_files": 16,
+        "security_policy_root": false,
+        "dependency_manifests": [
+          "package.json"
+        ],
+        "install_script_names": [],
+        "npm_lifecycle_hooks": [],
+        "exact_pins_found": 0,
+        "unresolved_entries": 1,
+        "pins_checked": 0,
+        "known_advisory_matches": null
+      },
+      "errors": []
+    },
+    {
+      "repo": "zurfyx/jev-browser-skill",
+      "url": "https://github.com/zurfyx/jev-browser-skill",
+      "checked": "2026-12-24T01:33:42.440841+00:00",
+      "status": "Review required",
+      "notes": [
+        "No exact dependency versions checked; lockfiles and transitive dependencies are not covered."
+      ],
+      "checks": {
+        "license": "MIT",
+        "last_push": "2026-12-24T01:31:51Z",
+        "archived": false,
+        "stars": 8,
+        "root_files": 15,
+        "security_policy_root": false,
+        "dependency_manifests": [
+          "package.json"
+        ],
+        "install_script_names": [],
+        "npm_lifecycle_hooks": [],
         "exact_pins_found": 0,
         "unresolved_entries": 0,
         "pins_checked": 0,
