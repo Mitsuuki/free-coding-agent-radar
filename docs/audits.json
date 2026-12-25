@@ -1,6 +1,6 @@
 {
-  "updated": "2026-12-25T10:46:20.338765+00:00",
-  "eligible": 198,
+  "updated": "2026-12-25T18:49:10.637901+00:00",
+  "eligible": 196,
   "audits": [
     {
       "repo": "CodebuffAI/freebuff",
@@ -4377,7 +4377,7 @@
     {
       "repo": "sf8193/hydra",
       "url": "https://github.com/sf8193/hydra",
-      "checked": "2026-11-26T03:38:47.953293+00:00",
+      "checked": "2026-12-25T18:49:10.637901+00:00",
       "status": "Review required",
       "notes": [
         "No exact dependency versions checked; lockfiles and transitive dependencies are not covered.",
@@ -4385,10 +4385,10 @@
       ],
       "checks": {
         "license": "Apache-2.0",
-        "last_push": "2026-11-25T18:49:16Z",
+        "last_push": "2026-12-25T18:48:20Z",
         "archived": false,
         "stars": 11,
-        "root_files": 57,
+        "root_files": 58,
         "security_policy_root": false,
         "dependency_manifests": [
           "package.json"
@@ -4463,17 +4463,17 @@
     {
       "repo": "gufo-org/gufo",
       "url": "https://github.com/gufo-org/gufo",
-      "checked": "2026-11-26T17:03:36.608561+00:00",
+      "checked": "2026-12-25T18:49:10.637901+00:00",
       "status": "Review required",
       "notes": [
         "No exact dependency versions checked; lockfiles and transitive dependencies are not covered."
       ],
       "checks": {
         "license": "MIT",
-        "last_push": "2026-11-26T16:58:46Z",
+        "last_push": "2026-12-25T18:47:14Z",
         "archived": false,
-        "stars": 1286,
-        "root_files": 42,
+        "stars": 1774,
+        "root_files": 43,
         "security_policy_root": true,
         "dependency_manifests": [
           "Cargo.lock",
@@ -8530,7 +8530,7 @@
     {
       "repo": "BrokkAi/mjolnir",
       "url": "https://github.com/BrokkAi/mjolnir",
-      "checked": "2026-12-03T02:37:22.905728+00:00",
+      "checked": "2026-12-25T18:49:10.637901+00:00",
       "status": "Review required",
       "notes": [
         "Review installer scripts before running them.",
@@ -8538,15 +8538,12 @@
       ],
       "checks": {
         "license": "GPL-3.0",
-        "last_push": "2026-12-03T02:32:11Z",
+        "last_push": "2026-12-25T18:46:44Z",
         "archived": false,
-        "stars": 125,
-        "root_files": 66,
+        "stars": 144,
+        "root_files": 27,
         "security_policy_root": false,
-        "dependency_manifests": [
-          "Cargo.lock",
-          "Cargo.toml"
-        ],
+        "dependency_manifests": [],
         "install_script_names": [
           "install.ps1",
           "install.sh"
@@ -11224,16 +11221,16 @@
     {
       "repo": "Parcha-ai/agentrun",
       "url": "https://github.com/Parcha-ai/agentrun",
-      "checked": "2026-12-07T00:21:55.522311+00:00",
+      "checked": "2026-12-25T18:49:10.637901+00:00",
       "status": "Review required",
       "notes": [
         "Some dependency entries were outside the supported or bounded review."
       ],
       "checks": {
         "license": "Apache-2.0",
-        "last_push": "2026-12-07T00:19:51Z",
+        "last_push": "2026-12-25T18:43:23Z",
         "archived": false,
-        "stars": 1372,
+        "stars": 1422,
         "root_files": 34,
         "security_policy_root": true,
         "dependency_manifests": [
@@ -22203,6 +22200,231 @@
         ],
         "exact_pins_found": 0,
         "unresolved_entries": 0,
+        "pins_checked": 0,
+        "known_advisory_matches": null
+      },
+      "errors": []
+    },
+    {
+      "repo": "firecrawl/skills",
+      "url": "https://github.com/firecrawl/skills",
+      "checked": "2026-12-25T18:49:10.637901+00:00",
+      "status": "Review required",
+      "notes": [
+        "No exact dependency versions checked; lockfiles and transitive dependencies are not covered."
+      ],
+      "checks": {
+        "license": "ISC",
+        "last_push": "2026-12-25T18:45:41Z",
+        "archived": false,
+        "stars": 211,
+        "root_files": 13,
+        "security_policy_root": false,
+        "dependency_manifests": [],
+        "install_script_names": [],
+        "exact_pins_found": 0,
+        "unresolved_entries": 0,
+        "pins_checked": 0,
+        "known_advisory_matches": null
+      },
+      "errors": []
+    },
+    {
+      "repo": "imrj05/orbit-pi",
+      "url": "https://github.com/imrj05/orbit-pi",
+      "checked": "2026-12-25T18:49:10.637901+00:00",
+      "status": "Review required",
+      "notes": [
+        "No exact dependency versions checked; lockfiles and transitive dependencies are not covered."
+      ],
+      "checks": {
+        "license": "Apache-2.0",
+        "last_push": "2026-12-25T18:45:48Z",
+        "archived": false,
+        "stars": 204,
+        "root_files": 28,
+        "security_policy_root": true,
+        "dependency_manifests": [
+          "Cargo.lock",
+          "Cargo.toml"
+        ],
+        "install_script_names": [],
+        "exact_pins_found": 0,
+        "unresolved_entries": 0,
+        "pins_checked": 0,
+        "known_advisory_matches": null
+      },
+      "errors": []
+    },
+    {
+      "repo": "aiconnai/agentshield",
+      "url": "https://github.com/aiconnai/agentshield",
+      "checked": "2026-12-25T18:49:10.637901+00:00",
+      "status": "Review required",
+      "notes": [
+        "License needs manual review.",
+        "Review installer scripts before running them.",
+        "No exact dependency versions checked; lockfiles and transitive dependencies are not covered."
+      ],
+      "checks": {
+        "license": "NOASSERTION",
+        "last_push": "2026-12-25T18:48:35Z",
+        "archived": false,
+        "stars": 25,
+        "root_files": 40,
+        "security_policy_root": true,
+        "dependency_manifests": [
+          "Cargo.lock",
+          "Cargo.toml",
+          "pyproject.toml"
+        ],
+        "install_script_names": [
+          "install.sh"
+        ],
+        "exact_pins_found": 0,
+        "unresolved_entries": 0,
+        "pins_checked": 0,
+        "known_advisory_matches": null
+      },
+      "errors": []
+    },
+    {
+      "repo": "cuonghuunguyen/claude-code-ui",
+      "url": "https://github.com/cuonghuunguyen/claude-code-ui",
+      "checked": "2026-12-25T18:49:10.637901+00:00",
+      "status": "Review required",
+      "notes": [
+        "No exact dependency versions checked; lockfiles and transitive dependencies are not covered.",
+        "Some dependency entries were outside the supported or bounded review."
+      ],
+      "checks": {
+        "license": "MIT",
+        "last_push": "2026-12-25T18:46:42Z",
+        "archived": false,
+        "stars": 15,
+        "root_files": 25,
+        "security_policy_root": false,
+        "dependency_manifests": [
+          "package-lock.json",
+          "package.json"
+        ],
+        "install_script_names": [],
+        "npm_lifecycle_hooks": [],
+        "exact_pins_found": 0,
+        "unresolved_entries": 7,
+        "pins_checked": 0,
+        "known_advisory_matches": null
+      },
+      "errors": []
+    },
+    {
+      "repo": "entireio/entire-graph",
+      "url": "https://github.com/entireio/entire-graph",
+      "checked": "2026-12-25T18:49:10.637901+00:00",
+      "status": "Review required",
+      "notes": [
+        "No exact dependency versions checked; lockfiles and transitive dependencies are not covered."
+      ],
+      "checks": {
+        "license": "MIT",
+        "last_push": "2026-12-25T18:48:30Z",
+        "archived": false,
+        "stars": 164,
+        "root_files": 30,
+        "security_policy_root": false,
+        "dependency_manifests": [
+          "go.mod",
+          "go.sum"
+        ],
+        "install_script_names": [],
+        "exact_pins_found": 0,
+        "unresolved_entries": 0,
+        "pins_checked": 0,
+        "known_advisory_matches": null
+      },
+      "errors": []
+    },
+    {
+      "repo": "enhesa/big-agentic-brain",
+      "url": "https://github.com/enhesa/big-agentic-brain",
+      "checked": "2026-12-25T18:49:10.637901+00:00",
+      "status": "Review required",
+      "notes": [
+        "Some dependency entries were outside the supported or bounded review."
+      ],
+      "checks": {
+        "license": "Apache-2.0",
+        "last_push": "2026-12-25T18:45:50Z",
+        "archived": false,
+        "stars": 32,
+        "root_files": 42,
+        "security_policy_root": true,
+        "dependency_manifests": [
+          "package.json",
+          "pnpm-lock.yaml"
+        ],
+        "install_script_names": [],
+        "npm_lifecycle_hooks": [],
+        "exact_pins_found": 9,
+        "unresolved_entries": 2,
+        "pins_checked": 9,
+        "known_advisory_matches": 0
+      },
+      "errors": []
+    },
+    {
+      "repo": "huybndc/prompting-ui-mcp",
+      "url": "https://github.com/huybndc/prompting-ui-mcp",
+      "checked": "2026-12-25T18:49:10.637901+00:00",
+      "status": "Review required",
+      "notes": [
+        "No exact dependency versions checked; lockfiles and transitive dependencies are not covered.",
+        "Some dependency entries were outside the supported or bounded review."
+      ],
+      "checks": {
+        "license": "Apache-2.0",
+        "last_push": "2026-12-25T18:45:23Z",
+        "archived": false,
+        "stars": 26,
+        "root_files": 17,
+        "security_policy_root": false,
+        "dependency_manifests": [
+          "package-lock.json",
+          "package.json"
+        ],
+        "install_script_names": [],
+        "npm_lifecycle_hooks": [],
+        "exact_pins_found": 0,
+        "unresolved_entries": 18,
+        "pins_checked": 0,
+        "known_advisory_matches": null
+      },
+      "errors": []
+    },
+    {
+      "repo": "enforra/enforra",
+      "url": "https://github.com/enforra/enforra",
+      "checked": "2026-12-25T18:49:10.637901+00:00",
+      "status": "Review required",
+      "notes": [
+        "No exact dependency versions checked; lockfiles and transitive dependencies are not covered.",
+        "Some dependency entries were outside the supported or bounded review."
+      ],
+      "checks": {
+        "license": "Apache-2.0",
+        "last_push": "2026-12-25T18:46:03Z",
+        "archived": false,
+        "stars": 15,
+        "root_files": 30,
+        "security_policy_root": true,
+        "dependency_manifests": [
+          "package.json",
+          "pnpm-lock.yaml"
+        ],
+        "install_script_names": [],
+        "npm_lifecycle_hooks": [],
+        "exact_pins_found": 0,
+        "unresolved_entries": 7,
         "pins_checked": 0,
         "known_advisory_matches": null
       },
