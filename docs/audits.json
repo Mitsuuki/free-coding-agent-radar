@@ -1,6 +1,6 @@
 {
-  "updated": "2026-12-25T01:26:33.836038+00:00",
-  "eligible": 195,
+  "updated": "2026-12-25T10:46:20.338765+00:00",
+  "eligible": 198,
   "audits": [
     {
       "repo": "CodebuffAI/freebuff",
@@ -1901,7 +1901,7 @@
     {
       "repo": "wh000wh000/awesome-jev-live",
       "url": "https://github.com/wh000wh000/awesome-jev-live",
-      "checked": "2026-12-10T03:19:08.229178+00:00",
+      "checked": "2026-12-25T10:46:20.338765+00:00",
       "status": "Review required",
       "notes": [
         "License needs manual review.",
@@ -1909,9 +1909,9 @@
       ],
       "checks": {
         "license": "NOASSERTION",
-        "last_push": "2026-12-10T03:03:13Z",
+        "last_push": "2026-12-25T10:43:49Z",
         "archived": false,
-        "stars": 381,
+        "stars": 347,
         "root_files": 12,
         "security_policy_root": false,
         "dependency_manifests": [],
@@ -1982,7 +1982,7 @@
     {
       "repo": "ReviewStage/vespin",
       "url": "https://github.com/ReviewStage/vespin",
-      "checked": "2026-12-10T18:33:53.090719+00:00",
+      "checked": "2026-12-25T10:46:20.338765+00:00",
       "status": "Review required",
       "notes": [
         "npm install lifecycle hooks are declared; inspect before installation.",
@@ -1990,10 +1990,10 @@
       ],
       "checks": {
         "license": "Apache-2.0",
-        "last_push": "2026-12-10T18:33:51Z",
+        "last_push": "2026-12-25T10:17:11Z",
         "archived": false,
-        "stars": 90,
-        "root_files": 44,
+        "stars": 146,
+        "root_files": 42,
         "security_policy_root": true,
         "dependency_manifests": [
           "package.json",
@@ -2004,7 +2004,7 @@
           "prepare"
         ],
         "exact_pins_found": 9,
-        "unresolved_entries": 3,
+        "unresolved_entries": 4,
         "pins_checked": 9,
         "known_advisory_matches": 0
       },
@@ -2239,7 +2239,7 @@
     {
       "repo": "xinrui-z/free-llm",
       "url": "https://github.com/xinrui-z/free-llm",
-      "checked": "2026-12-10T18:33:53.090719+00:00",
+      "checked": "2026-12-25T10:46:20.338765+00:00",
       "status": "Review required",
       "notes": [
         "npm install lifecycle hooks are declared; inspect before installation.",
@@ -2248,9 +2248,9 @@
       ],
       "checks": {
         "license": "MIT",
-        "last_push": "2026-12-04T10:35:10Z",
+        "last_push": "2026-12-24T10:57:01Z",
         "archived": false,
-        "stars": 29,
+        "stars": 31,
         "root_files": 14,
         "security_policy_root": false,
         "dependency_manifests": [
@@ -2297,16 +2297,16 @@
     {
       "repo": "zz1358m/Awesome-Gradient-Free-LLMOpt",
       "url": "https://github.com/zz1358m/Awesome-Gradient-Free-LLMOpt",
-      "checked": "2026-12-10T18:33:53.090719+00:00",
+      "checked": "2026-12-25T10:46:20.338765+00:00",
       "status": "Review required",
       "notes": [
         "No exact dependency versions checked; lockfiles and transitive dependencies are not covered."
       ],
       "checks": {
         "license": "Apache-2.0",
-        "last_push": "2026-12-07T12:30:15Z",
+        "last_push": "2026-12-23T06:14:10Z",
         "archived": false,
-        "stars": 20,
+        "stars": 21,
         "root_files": 11,
         "security_policy_root": false,
         "dependency_manifests": [],
@@ -21963,6 +21963,242 @@
         "dependency_manifests": [],
         "install_script_names": [
           "install.ps1",
+          "install.sh"
+        ],
+        "exact_pins_found": 0,
+        "unresolved_entries": 0,
+        "pins_checked": 0,
+        "known_advisory_matches": null
+      },
+      "errors": []
+    },
+    {
+      "repo": "MerkyorLynn/Lynn",
+      "url": "https://github.com/MerkyorLynn/Lynn",
+      "checked": "2026-12-25T10:46:20.338765+00:00",
+      "status": "Review required",
+      "notes": [
+        "Some dependency entries were outside the supported or bounded review."
+      ],
+      "checks": {
+        "license": "Apache-2.0",
+        "last_push": "2026-12-25T10:44:29Z",
+        "archived": false,
+        "stars": 73,
+        "root_files": 45,
+        "security_policy_root": true,
+        "dependency_manifests": [
+          "package-lock.json",
+          "package.json"
+        ],
+        "install_script_names": [],
+        "npm_lifecycle_hooks": [],
+        "exact_pins_found": 1,
+        "unresolved_entries": 55,
+        "pins_checked": 1,
+        "known_advisory_matches": 0
+      },
+      "errors": []
+    },
+    {
+      "repo": "nifrajs/nifra",
+      "url": "https://github.com/nifrajs/nifra",
+      "checked": "2026-12-25T10:46:20.338765+00:00",
+      "status": "Review required",
+      "notes": [
+        "npm install lifecycle hooks are declared; inspect before installation.",
+        "Some dependency entries were outside the supported or bounded review."
+      ],
+      "checks": {
+        "license": "MIT",
+        "last_push": "2026-12-25T10:43:47Z",
+        "archived": false,
+        "stars": 13,
+        "root_files": 52,
+        "security_policy_root": true,
+        "dependency_manifests": [
+          "package.json"
+        ],
+        "install_script_names": [],
+        "npm_lifecycle_hooks": [
+          "postinstall",
+          "prepare"
+        ],
+        "exact_pins_found": 7,
+        "unresolved_entries": 33,
+        "pins_checked": 7,
+        "known_advisory_matches": 0
+      },
+      "errors": []
+    },
+    {
+      "repo": "knacklabs/symphonyforge",
+      "url": "https://github.com/knacklabs/symphonyforge",
+      "checked": "2026-12-25T10:46:20.338765+00:00",
+      "status": "Review required",
+      "notes": [
+        "No exact dependency versions checked; lockfiles and transitive dependencies are not covered."
+      ],
+      "checks": {
+        "license": "MIT",
+        "last_push": "2026-12-25T10:41:28Z",
+        "archived": false,
+        "stars": 9,
+        "root_files": 27,
+        "security_policy_root": false,
+        "dependency_manifests": [
+          "pyproject.toml",
+          "uv.lock"
+        ],
+        "install_script_names": [],
+        "exact_pins_found": 0,
+        "unresolved_entries": 0,
+        "pins_checked": 0,
+        "known_advisory_matches": null
+      },
+      "errors": []
+    },
+    {
+      "repo": "spiceai/spiceai",
+      "url": "https://github.com/spiceai/spiceai",
+      "checked": "2026-12-25T10:46:20.338765+00:00",
+      "status": "Review required",
+      "notes": [
+        "No exact dependency versions checked; lockfiles and transitive dependencies are not covered."
+      ],
+      "checks": {
+        "license": "Apache-2.0",
+        "last_push": "2026-12-25T10:43:37Z",
+        "archived": false,
+        "stars": 3150,
+        "root_files": 50,
+        "security_policy_root": true,
+        "dependency_manifests": [
+          "Cargo.lock",
+          "Cargo.toml"
+        ],
+        "install_script_names": [],
+        "exact_pins_found": 0,
+        "unresolved_entries": 0,
+        "pins_checked": 0,
+        "known_advisory_matches": null
+      },
+      "errors": []
+    },
+    {
+      "repo": "openonion/connectonion",
+      "url": "https://github.com/openonion/connectonion",
+      "checked": "2026-12-25T10:46:20.338765+00:00",
+      "status": "Review required",
+      "notes": [
+        "Review installer scripts before running them.",
+        "No exact dependency versions checked; lockfiles and transitive dependencies are not covered."
+      ],
+      "checks": {
+        "license": "Apache-2.0",
+        "last_push": "2026-12-25T10:44:40Z",
+        "archived": false,
+        "stars": 1576,
+        "root_files": 27,
+        "security_policy_root": true,
+        "dependency_manifests": [
+          "pyproject.toml",
+          "uv.lock"
+        ],
+        "install_script_names": [
+          "install.sh"
+        ],
+        "exact_pins_found": 0,
+        "unresolved_entries": 0,
+        "pins_checked": 0,
+        "known_advisory_matches": null
+      },
+      "errors": []
+    },
+    {
+      "repo": "bifrost-proxy/bifrost",
+      "url": "https://github.com/bifrost-proxy/bifrost",
+      "checked": "2026-12-25T10:46:20.338765+00:00",
+      "status": "Review required",
+      "notes": [
+        "Review installer scripts before running them.",
+        "No exact dependency versions checked; lockfiles and transitive dependencies are not covered.",
+        "Some dependency entries were outside the supported or bounded review."
+      ],
+      "checks": {
+        "license": "MIT",
+        "last_push": "2026-12-25T10:45:38Z",
+        "archived": false,
+        "stars": 189,
+        "root_files": 47,
+        "security_policy_root": false,
+        "dependency_manifests": [
+          "Cargo.lock",
+          "Cargo.toml",
+          "package.json",
+          "pnpm-lock.yaml"
+        ],
+        "install_script_names": [
+          "install.sh"
+        ],
+        "npm_lifecycle_hooks": [],
+        "exact_pins_found": 0,
+        "unresolved_entries": 2,
+        "pins_checked": 0,
+        "known_advisory_matches": null
+      },
+      "errors": []
+    },
+    {
+      "repo": "jingyi0605/dsh-more-agents",
+      "url": "https://github.com/jingyi0605/dsh-more-agents",
+      "checked": "2026-12-25T10:46:20.338765+00:00",
+      "status": "Review required",
+      "notes": [
+        "Published advisories match one or more checked dependency versions; review upgrades before use.",
+        "Some dependency entries were outside the supported or bounded review."
+      ],
+      "checks": {
+        "license": "GPL-3.0",
+        "last_push": "2026-12-25T10:45:11Z",
+        "archived": false,
+        "stars": 93,
+        "root_files": 27,
+        "security_policy_root": false,
+        "dependency_manifests": [
+          "package.json",
+          "pnpm-lock.yaml"
+        ],
+        "install_script_names": [],
+        "npm_lifecycle_hooks": [],
+        "exact_pins_found": 36,
+        "unresolved_entries": 45,
+        "pins_checked": 36,
+        "known_advisory_matches": 1
+      },
+      "errors": []
+    },
+    {
+      "repo": "ufna/zerus",
+      "url": "https://github.com/ufna/zerus",
+      "checked": "2026-12-25T10:46:20.338765+00:00",
+      "status": "Review required",
+      "notes": [
+        "Review installer scripts before running them.",
+        "No exact dependency versions checked; lockfiles and transitive dependencies are not covered."
+      ],
+      "checks": {
+        "license": "MIT",
+        "last_push": "2026-12-25T10:44:14Z",
+        "archived": false,
+        "stars": 32,
+        "root_files": 39,
+        "security_policy_root": true,
+        "dependency_manifests": [
+          "Cargo.lock",
+          "Cargo.toml"
+        ],
+        "install_script_names": [
           "install.sh"
         ],
         "exact_pins_found": 0,
