@@ -1,6 +1,6 @@
 {
-  "updated": "2026-12-24T18:55:00.312199+00:00",
-  "eligible": 198,
+  "updated": "2026-12-25T01:26:33.836038+00:00",
+  "eligible": 195,
   "audits": [
     {
       "repo": "CodebuffAI/freebuff",
@@ -1838,19 +1838,17 @@
     {
       "repo": "getpaseo/paseo",
       "url": "https://github.com/getpaseo/paseo",
-      "checked": "2026-12-10T03:19:08.229178+00:00",
+      "checked": "2026-12-25T01:26:33.836038+00:00",
       "status": "Review required",
       "notes": [
         "License needs manual review.",
-        "npm install lifecycle hooks are declared; inspect before installation.",
-        "Published advisories match one or more checked dependency versions; review upgrades before use.",
-        "Some dependency entries were outside the supported or bounded review."
+        "npm install lifecycle hooks are declared; inspect before installation."
       ],
       "checks": {
         "license": "NOASSERTION",
-        "last_push": "2026-12-10T03:19:08Z",
+        "last_push": "2026-12-25T01:24:16Z",
         "archived": false,
-        "stars": 27674,
+        "stars": 28834,
         "root_files": 44,
         "security_policy_root": true,
         "dependency_manifests": [
@@ -1862,10 +1860,10 @@
           "postinstall",
           "prepare"
         ],
-        "exact_pins_found": 7,
-        "unresolved_entries": 14,
-        "pins_checked": 7,
-        "known_advisory_matches": 1
+        "exact_pins_found": 21,
+        "unresolved_entries": 0,
+        "pins_checked": 21,
+        "known_advisory_matches": 0
       },
       "errors": []
     },
@@ -12649,14 +12647,14 @@
     {
       "repo": "fallow-rs/fallow",
       "url": "https://github.com/fallow-rs/fallow",
-      "checked": "2026-12-09T11:40:02.087941+00:00",
+      "checked": "2026-12-25T01:26:33.836038+00:00",
       "status": "Limited checks completed",
       "notes": [],
       "checks": {
         "license": "MIT",
-        "last_push": "2026-12-09T11:39:13Z",
+        "last_push": "2026-12-25T01:25:00Z",
         "archived": false,
-        "stars": 5481,
+        "stars": 5591,
         "root_files": 65,
         "security_policy_root": true,
         "dependency_manifests": [
@@ -12874,17 +12872,17 @@
     {
       "repo": "brycewang-stanford/StatsPAI",
       "url": "https://github.com/brycewang-stanford/StatsPAI",
-      "checked": "2026-12-10T03:19:08.229178+00:00",
+      "checked": "2026-12-25T01:26:33.836038+00:00",
       "status": "Review required",
       "notes": [
         "No exact dependency versions checked; lockfiles and transitive dependencies are not covered."
       ],
       "checks": {
         "license": "MIT",
-        "last_push": "2026-12-10T03:14:30Z",
+        "last_push": "2026-12-24T18:15:49Z",
         "archived": false,
-        "stars": 398,
-        "root_files": 47,
+        "stars": 400,
+        "root_files": 55,
         "security_policy_root": true,
         "dependency_manifests": [
           "pyproject.toml"
@@ -21720,6 +21718,257 @@
         "unresolved_entries": 0,
         "pins_checked": 2,
         "known_advisory_matches": 0
+      },
+      "errors": []
+    },
+    {
+      "repo": "PathGuided/modulator",
+      "url": "https://github.com/PathGuided/modulator",
+      "checked": "2026-12-25T01:26:33.836038+00:00",
+      "status": "Review required",
+      "notes": [
+        "No exact dependency versions checked; lockfiles and transitive dependencies are not covered."
+      ],
+      "checks": {
+        "license": "Apache-2.0",
+        "last_push": "2026-12-25T01:23:45Z",
+        "archived": false,
+        "stars": 163,
+        "root_files": 19,
+        "security_policy_root": false,
+        "dependency_manifests": [
+          "package.json"
+        ],
+        "install_script_names": [],
+        "npm_lifecycle_hooks": [],
+        "exact_pins_found": 0,
+        "unresolved_entries": 0,
+        "pins_checked": 0,
+        "known_advisory_matches": null
+      },
+      "errors": []
+    },
+    {
+      "repo": "Consiliency/Code-Index-MCP",
+      "url": "https://github.com/Consiliency/Code-Index-MCP",
+      "checked": "2026-12-25T01:26:33.836038+00:00",
+      "status": "Review required",
+      "notes": [
+        "No exact dependency versions checked; lockfiles and transitive dependencies are not covered."
+      ],
+      "checks": {
+        "license": "MIT",
+        "last_push": "2026-12-25T01:20:37Z",
+        "archived": false,
+        "stars": 61,
+        "root_files": 86,
+        "security_policy_root": true,
+        "dependency_manifests": [
+          "package-lock.json",
+          "pyproject.toml",
+          "uv.lock"
+        ],
+        "install_script_names": [],
+        "exact_pins_found": 0,
+        "unresolved_entries": 0,
+        "pins_checked": 0,
+        "known_advisory_matches": null
+      },
+      "errors": []
+    },
+    {
+      "repo": "vercel-labs/zerolang",
+      "url": "https://github.com/vercel-labs/zerolang",
+      "checked": "2026-12-25T01:26:33.836038+00:00",
+      "status": "Review required",
+      "notes": [
+        "npm install lifecycle hooks are declared; inspect before installation.",
+        "Some dependency entries were outside the supported or bounded review."
+      ],
+      "checks": {
+        "license": "Apache-2.0",
+        "last_push": "2026-12-25T01:23:22Z",
+        "archived": false,
+        "stars": 6042,
+        "root_files": 23,
+        "security_policy_root": false,
+        "dependency_manifests": [
+          "package.json",
+          "pnpm-lock.yaml"
+        ],
+        "install_script_names": [],
+        "npm_lifecycle_hooks": [
+          "postinstall"
+        ],
+        "exact_pins_found": 1,
+        "unresolved_entries": 2,
+        "pins_checked": 1,
+        "known_advisory_matches": 0
+      },
+      "errors": []
+    },
+    {
+      "repo": "laolaoshiren/claude-code-skills-zh",
+      "url": "https://github.com/laolaoshiren/claude-code-skills-zh",
+      "checked": "2026-12-25T01:26:33.836038+00:00",
+      "status": "Review required",
+      "notes": [
+        "No exact dependency versions checked; lockfiles and transitive dependencies are not covered."
+      ],
+      "checks": {
+        "license": "MIT",
+        "last_push": "2026-12-25T01:25:44Z",
+        "archived": false,
+        "stars": 949,
+        "root_files": 10,
+        "security_policy_root": false,
+        "dependency_manifests": [],
+        "install_script_names": [],
+        "exact_pins_found": 0,
+        "unresolved_entries": 0,
+        "pins_checked": 0,
+        "known_advisory_matches": null
+      },
+      "errors": []
+    },
+    {
+      "repo": "intentic/intentic",
+      "url": "https://github.com/intentic/intentic",
+      "checked": "2026-12-25T01:26:33.836038+00:00",
+      "status": "Review required",
+      "notes": [
+        "npm install lifecycle hooks are declared; inspect before installation.",
+        "No exact dependency versions checked; lockfiles and transitive dependencies are not covered.",
+        "Some dependency entries were outside the supported or bounded review."
+      ],
+      "checks": {
+        "license": "MIT",
+        "last_push": "2026-12-25T01:21:07Z",
+        "archived": false,
+        "stars": 108,
+        "root_files": 43,
+        "security_policy_root": true,
+        "dependency_manifests": [
+          "package.json",
+          "pnpm-lock.yaml"
+        ],
+        "install_script_names": [],
+        "npm_lifecycle_hooks": [
+          "prepare"
+        ],
+        "exact_pins_found": 0,
+        "unresolved_entries": 14,
+        "pins_checked": 0,
+        "known_advisory_matches": null
+      },
+      "errors": []
+    },
+    {
+      "repo": "lifeidle/muse-glimmer-1.5-30b-benchmarks",
+      "url": "https://github.com/lifeidle/muse-glimmer-1.5-30b-benchmarks",
+      "checked": "2026-12-25T01:26:33.836038+00:00",
+      "status": "Review required",
+      "notes": [
+        "License needs manual review.",
+        "No exact dependency versions checked; lockfiles and transitive dependencies are not covered."
+      ],
+      "checks": {
+        "license": "Not detected",
+        "last_push": "2026-12-25T01:19:54Z",
+        "archived": false,
+        "stars": 37,
+        "root_files": 3,
+        "security_policy_root": false,
+        "dependency_manifests": [],
+        "install_script_names": [],
+        "exact_pins_found": 0,
+        "unresolved_entries": 0,
+        "pins_checked": 0,
+        "known_advisory_matches": null
+      },
+      "errors": []
+    },
+    {
+      "repo": "woojubb/robota",
+      "url": "https://github.com/woojubb/robota",
+      "checked": "2026-12-25T01:26:33.836038+00:00",
+      "status": "Review required",
+      "notes": [
+        "npm install lifecycle hooks are declared; inspect before installation.",
+        "Published advisories match one or more checked dependency versions; review upgrades before use.",
+        "Some dependency entries were outside the supported or bounded review."
+      ],
+      "checks": {
+        "license": "AGPL-3.0",
+        "last_push": "2026-12-25T01:26:15Z",
+        "archived": false,
+        "stars": 22,
+        "root_files": 57,
+        "security_policy_root": true,
+        "dependency_manifests": [
+          "package.json",
+          "pnpm-lock.yaml"
+        ],
+        "install_script_names": [],
+        "npm_lifecycle_hooks": [
+          "prepare"
+        ],
+        "exact_pins_found": 5,
+        "unresolved_entries": 25,
+        "pins_checked": 5,
+        "known_advisory_matches": 1
+      },
+      "errors": []
+    },
+    {
+      "repo": "starci183/starci-harness",
+      "url": "https://github.com/starci183/starci-harness",
+      "checked": "2026-12-25T01:26:33.836038+00:00",
+      "status": "Review required",
+      "notes": [
+        "No exact dependency versions checked; lockfiles and transitive dependencies are not covered."
+      ],
+      "checks": {
+        "license": "MIT",
+        "last_push": "2026-12-25T01:26:31Z",
+        "archived": false,
+        "stars": 19,
+        "root_files": 24,
+        "security_policy_root": true,
+        "dependency_manifests": [],
+        "install_script_names": [],
+        "exact_pins_found": 0,
+        "unresolved_entries": 0,
+        "pins_checked": 0,
+        "known_advisory_matches": null
+      },
+      "errors": []
+    },
+    {
+      "repo": "116-Labs/okfmem",
+      "url": "https://github.com/116-Labs/okfmem",
+      "checked": "2026-12-25T01:26:33.836038+00:00",
+      "status": "Review required",
+      "notes": [
+        "Review installer scripts before running them.",
+        "No exact dependency versions checked; lockfiles and transitive dependencies are not covered."
+      ],
+      "checks": {
+        "license": "Apache-2.0",
+        "last_push": "2026-12-25T01:26:33Z",
+        "archived": false,
+        "stars": 7,
+        "root_files": 51,
+        "security_policy_root": false,
+        "dependency_manifests": [],
+        "install_script_names": [
+          "install.ps1",
+          "install.sh"
+        ],
+        "exact_pins_found": 0,
+        "unresolved_entries": 0,
+        "pins_checked": 0,
+        "known_advisory_matches": null
       },
       "errors": []
     }
