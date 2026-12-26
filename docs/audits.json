@@ -1,6 +1,6 @@
 {
-  "updated": "2026-12-26T17:43:58.965595+00:00",
-  "eligible": 195,
+  "updated": "2026-12-26T22:00:43.493329+00:00",
+  "eligible": 194,
   "audits": [
     {
       "repo": "CodebuffAI/freebuff",
@@ -3247,7 +3247,7 @@
     {
       "repo": "paperclipai/paperclip",
       "url": "https://github.com/paperclipai/paperclip",
-      "checked": "2026-12-14T05:44:24.961093+00:00",
+      "checked": "2026-12-26T22:00:43.493329+00:00",
       "status": "Review required",
       "notes": [
         "npm install lifecycle hooks are declared; inspect before installation.",
@@ -3255,9 +3255,9 @@
       ],
       "checks": {
         "license": "MIT",
-        "last_push": "2026-12-14T05:41:20Z",
+        "last_push": "2026-12-26T21:55:54Z",
         "archived": false,
-        "stars": 121662,
+        "stars": 124574,
         "root_files": 51,
         "security_policy_root": true,
         "dependency_manifests": [
@@ -12016,19 +12016,18 @@
     {
       "repo": "PyModel/antigravity-mcp",
       "url": "https://github.com/PyModel/antigravity-mcp",
-      "checked": "2026-12-08T11:00:04.271185+00:00",
+      "checked": "2026-12-26T22:00:43.493329+00:00",
       "status": "Review required",
       "notes": [
         "npm install lifecycle hooks are declared; inspect before installation.",
-        "No exact dependency versions checked; lockfiles and transitive dependencies are not covered.",
         "Some dependency entries were outside the supported or bounded review."
       ],
       "checks": {
         "license": "MIT",
-        "last_push": "2026-12-08T10:59:28Z",
+        "last_push": "2026-12-26T21:55:42Z",
         "archived": false,
-        "stars": 44,
-        "root_files": 30,
+        "stars": 172,
+        "root_files": 45,
         "security_policy_root": true,
         "dependency_manifests": [
           "package-lock.json",
@@ -12038,10 +12037,10 @@
         "npm_lifecycle_hooks": [
           "prepare"
         ],
-        "exact_pins_found": 0,
-        "unresolved_entries": 12,
-        "pins_checked": 0,
-        "known_advisory_matches": null
+        "exact_pins_found": 1,
+        "unresolved_entries": 13,
+        "pins_checked": 1,
+        "known_advisory_matches": 0
       },
       "errors": []
     },
@@ -13733,17 +13732,17 @@
     {
       "repo": "open-free-llm-api/openlapwing",
       "url": "https://github.com/open-free-llm-api/openlapwing",
-      "checked": "2026-12-12T22:26:57.697843+00:00",
+      "checked": "2026-12-26T22:00:43.493329+00:00",
       "status": "Review required",
       "notes": [
         "No exact dependency versions checked; lockfiles and transitive dependencies are not covered."
       ],
       "checks": {
         "license": "MIT",
-        "last_push": "2026-12-12T17:46:39Z",
+        "last_push": "2026-12-24T18:18:49Z",
         "archived": false,
-        "stars": 23,
-        "root_files": 23,
+        "stars": 63,
+        "root_files": 24,
         "security_policy_root": true,
         "dependency_manifests": [
           "go.mod",
@@ -23235,6 +23234,263 @@
         "unresolved_entries": 0,
         "pins_checked": 0,
         "known_advisory_matches": null
+      },
+      "errors": []
+    },
+    {
+      "repo": "RandyNorthrup/muse-spark-code",
+      "url": "https://github.com/RandyNorthrup/muse-spark-code",
+      "checked": "2026-12-26T22:00:43.493329+00:00",
+      "status": "Review required",
+      "notes": [
+        "npm install lifecycle hooks are declared; inspect before installation.",
+        "Some dependency entries were outside the supported or bounded review."
+      ],
+      "checks": {
+        "license": "MIT",
+        "last_push": "2026-12-26T22:00:09Z",
+        "archived": false,
+        "stars": 24,
+        "root_files": 73,
+        "security_policy_root": true,
+        "dependency_manifests": [
+          "package-lock.json",
+          "package.json"
+        ],
+        "install_script_names": [],
+        "npm_lifecycle_hooks": [
+          "prepare"
+        ],
+        "exact_pins_found": 96,
+        "unresolved_entries": 0,
+        "pins_checked": 40,
+        "known_advisory_matches": 0
+      },
+      "errors": []
+    },
+    {
+      "repo": "tobocop2/lilbee",
+      "url": "https://github.com/tobocop2/lilbee",
+      "checked": "2026-12-26T22:00:43.493329+00:00",
+      "status": "Review required",
+      "notes": [
+        "No exact dependency versions checked; lockfiles and transitive dependencies are not covered."
+      ],
+      "checks": {
+        "license": "MIT",
+        "last_push": "2026-12-26T21:59:10Z",
+        "archived": false,
+        "stars": 74,
+        "root_files": 44,
+        "security_policy_root": true,
+        "dependency_manifests": [
+          "pyproject.toml",
+          "uv.lock"
+        ],
+        "install_script_names": [],
+        "exact_pins_found": 0,
+        "unresolved_entries": 0,
+        "pins_checked": 0,
+        "known_advisory_matches": null
+      },
+      "errors": []
+    },
+    {
+      "repo": "first-fluke/oh-my-agent",
+      "url": "https://github.com/first-fluke/oh-my-agent",
+      "checked": "2026-12-26T22:00:43.493329+00:00",
+      "status": "Review required",
+      "notes": [
+        "License needs manual review.",
+        "Some dependency entries were outside the supported or bounded review."
+      ],
+      "checks": {
+        "license": "NOASSERTION",
+        "last_push": "2026-12-26T21:59:50Z",
+        "archived": false,
+        "stars": 1550,
+        "root_files": 43,
+        "security_policy_root": true,
+        "dependency_manifests": [
+          "package.json"
+        ],
+        "install_script_names": [],
+        "npm_lifecycle_hooks": [],
+        "exact_pins_found": 2,
+        "unresolved_entries": 4,
+        "pins_checked": 2,
+        "known_advisory_matches": 0
+      },
+      "errors": []
+    },
+    {
+      "repo": "mochow13/keen-code",
+      "url": "https://github.com/mochow13/keen-code",
+      "checked": "2026-12-26T22:00:43.493329+00:00",
+      "status": "Review required",
+      "notes": [
+        "No exact dependency versions checked; lockfiles and transitive dependencies are not covered."
+      ],
+      "checks": {
+        "license": "MIT",
+        "last_push": "2026-12-26T21:58:34Z",
+        "archived": false,
+        "stars": 92,
+        "root_files": 23,
+        "security_policy_root": false,
+        "dependency_manifests": [
+          "go.mod",
+          "go.sum"
+        ],
+        "install_script_names": [],
+        "exact_pins_found": 0,
+        "unresolved_entries": 0,
+        "pins_checked": 0,
+        "known_advisory_matches": null
+      },
+      "errors": []
+    },
+    {
+      "repo": "colinsurprenant/director",
+      "url": "https://github.com/colinsurprenant/director",
+      "checked": "2026-12-26T22:00:43.493329+00:00",
+      "status": "Review required",
+      "notes": [
+        "Review installer scripts before running them.",
+        "No exact dependency versions checked; lockfiles and transitive dependencies are not covered."
+      ],
+      "checks": {
+        "license": "Apache-2.0",
+        "last_push": "2026-12-26T21:56:30Z",
+        "archived": false,
+        "stars": 17,
+        "root_files": 16,
+        "security_policy_root": false,
+        "dependency_manifests": [
+          "go.mod",
+          "go.sum"
+        ],
+        "install_script_names": [
+          "install.sh"
+        ],
+        "exact_pins_found": 0,
+        "unresolved_entries": 0,
+        "pins_checked": 0,
+        "known_advisory_matches": null
+      },
+      "errors": []
+    },
+    {
+      "repo": "YosefHayim/ai-browser-bridge",
+      "url": "https://github.com/YosefHayim/ai-browser-bridge",
+      "checked": "2026-12-26T22:00:43.493329+00:00",
+      "status": "Review required",
+      "notes": [
+        "License needs manual review.",
+        "npm install lifecycle hooks are declared; inspect before installation."
+      ],
+      "checks": {
+        "license": "Not detected",
+        "last_push": "2026-12-26T21:59:36Z",
+        "archived": false,
+        "stars": 15,
+        "root_files": 14,
+        "security_policy_root": false,
+        "dependency_manifests": [
+          "package.json",
+          "pnpm-lock.yaml"
+        ],
+        "install_script_names": [],
+        "npm_lifecycle_hooks": [
+          "prepare"
+        ],
+        "exact_pins_found": 8,
+        "unresolved_entries": 0,
+        "pins_checked": 8,
+        "known_advisory_matches": 0
+      },
+      "errors": []
+    },
+    {
+      "repo": "permacommons/chabeau",
+      "url": "https://github.com/permacommons/chabeau",
+      "checked": "2026-12-26T22:00:43.493329+00:00",
+      "status": "Review required",
+      "notes": [
+        "No exact dependency versions checked; lockfiles and transitive dependencies are not covered."
+      ],
+      "checks": {
+        "license": "CC0-1.0",
+        "last_push": "2026-12-26T21:59:19Z",
+        "archived": false,
+        "stars": 42,
+        "root_files": 20,
+        "security_policy_root": false,
+        "dependency_manifests": [
+          "Cargo.lock",
+          "Cargo.toml"
+        ],
+        "install_script_names": [],
+        "exact_pins_found": 0,
+        "unresolved_entries": 0,
+        "pins_checked": 0,
+        "known_advisory_matches": null
+      },
+      "errors": []
+    },
+    {
+      "repo": "socodehq/socode",
+      "url": "https://github.com/socodehq/socode",
+      "checked": "2026-12-26T22:00:43.493329+00:00",
+      "status": "Review required",
+      "notes": [
+        "No exact dependency versions checked; lockfiles and transitive dependencies are not covered."
+      ],
+      "checks": {
+        "license": "Apache-2.0",
+        "last_push": "2026-12-26T21:56:13Z",
+        "archived": false,
+        "stars": 24,
+        "root_files": 20,
+        "security_policy_root": true,
+        "dependency_manifests": [],
+        "install_script_names": [],
+        "exact_pins_found": 0,
+        "unresolved_entries": 0,
+        "pins_checked": 0,
+        "known_advisory_matches": null
+      },
+      "errors": []
+    },
+    {
+      "repo": "BSH2409/hunkyard",
+      "url": "https://github.com/BSH2409/hunkyard",
+      "checked": "2026-12-26T22:00:43.493329+00:00",
+      "status": "Review required",
+      "notes": [
+        "Review installer scripts before running them."
+      ],
+      "checks": {
+        "license": "MIT",
+        "last_push": "2026-12-26T21:54:13Z",
+        "archived": false,
+        "stars": 6,
+        "root_files": 40,
+        "security_policy_root": true,
+        "dependency_manifests": [
+          "go.mod",
+          "go.sum",
+          "package-lock.json",
+          "package.json"
+        ],
+        "install_script_names": [
+          "install.sh"
+        ],
+        "npm_lifecycle_hooks": [],
+        "exact_pins_found": 13,
+        "unresolved_entries": 0,
+        "pins_checked": 13,
+        "known_advisory_matches": 0
       },
       "errors": []
     }
