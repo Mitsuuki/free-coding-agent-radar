@@ -1,9 +1,23 @@
 {
-  "updated": "2026-12-26T10:15:47.988980+00:00",
+  "updated": "2026-12-26T17:44:02.164738+00:00",
   "feeds": {
     "Remote OK": {
-      "last_attempt": "2026-12-26T10:15:47.988980+00:00",
+      "last_attempt": "2026-12-26T17:44:02.164738+00:00",
       "jobs": [
+        {
+          "title": "CDA II",
+          "company": "Syneos Health",
+          "url": "https://remoteOK.com/remote-jobs/remote-cda-ii-syneos-health-1139528",
+          "source": "Remote OK",
+          "location": "Asia",
+          "eligibility": "Potential PH match",
+          "categories": [
+            "Virtual assistant"
+          ],
+          "posted": "2026-12-25T14:40:21+00:00",
+          "salary": "Not stated",
+          "kind": ""
+        },
         {
           "title": "Work from Home CSR Needed Urgently $6k Monthly",
           "company": "LaBottega USA",
@@ -61,11 +75,11 @@
           "kind": ""
         }
       ],
-      "last_success": "2026-12-26T10:15:47.988980+00:00",
+      "last_success": "2026-12-26T17:44:02.164738+00:00",
       "error": null
     },
     "Remotive": {
-      "last_attempt": "2026-12-26T10:15:47.988980+00:00",
+      "last_attempt": "2026-12-26T17:44:02.164738+00:00",
       "jobs": [
         {
           "title": "Remote Office Assistant",
@@ -124,11 +138,25 @@
           "kind": "freelance"
         }
       ],
-      "last_success": "2026-12-26T10:15:47.988980+00:00",
+      "last_success": "2026-12-26T17:44:02.164738+00:00",
       "error": null
     }
   },
   "jobs": [
+    {
+      "title": "CDA II",
+      "company": "Syneos Health",
+      "url": "https://remoteOK.com/remote-jobs/remote-cda-ii-syneos-health-1139528",
+      "source": "Remote OK",
+      "location": "Asia",
+      "eligibility": "Potential PH match",
+      "categories": [
+        "Virtual assistant"
+      ],
+      "posted": "2026-12-25T14:40:21+00:00",
+      "salary": "Not stated",
+      "kind": ""
+    },
     {
       "title": "Pr Statistical Programmer(SDTM, ADAM, TLF)",
       "company": "Syneos Health",

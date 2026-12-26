@@ -1,5 +1,5 @@
 {
-  "updated": "2026-12-26T10:15:43.951613+00:00",
+  "updated": "2026-12-26T17:43:58.965595+00:00",
   "eligible": 195,
   "audits": [
     {
@@ -1132,7 +1132,7 @@
     {
       "repo": "manaflow-ai/cmux",
       "url": "https://github.com/manaflow-ai/cmux",
-      "checked": "2026-12-07T08:37:36.522727+00:00",
+      "checked": "2026-12-26T17:43:58.965595+00:00",
       "status": "Review required",
       "notes": [
         "License needs manual review.",
@@ -1140,9 +1140,9 @@
       ],
       "checks": {
         "license": "NOASSERTION",
-        "last_push": "2026-12-07T08:37:08Z",
+        "last_push": "2026-12-26T17:43:35Z",
         "archived": false,
-        "stars": 29098,
+        "stars": 29332,
         "root_files": 110,
         "security_policy_root": true,
         "dependency_manifests": [
@@ -8653,15 +8653,15 @@
     {
       "repo": "MarkusNeusinger/anyplot",
       "url": "https://github.com/MarkusNeusinger/anyplot",
-      "checked": "2026-12-03T02:37:22.905728+00:00",
+      "checked": "2026-12-26T17:43:58.965595+00:00",
       "status": "Limited checks completed",
       "notes": [],
       "checks": {
         "license": "MIT",
-        "last_push": "2026-12-03T02:37:23Z",
+        "last_push": "2026-12-26T17:42:28Z",
         "archived": false,
         "stars": 30,
-        "root_files": 41,
+        "root_files": 40,
         "security_policy_root": true,
         "dependency_manifests": [
           "package-lock.json",
@@ -22952,6 +22952,289 @@
         "unresolved_entries": 7,
         "pins_checked": 5,
         "known_advisory_matches": 0
+      },
+      "errors": []
+    },
+    {
+      "repo": "open-kitty/spec-kitty",
+      "url": "https://github.com/open-kitty/spec-kitty",
+      "checked": "2026-12-26T17:43:58.965595+00:00",
+      "status": "Limited checks completed",
+      "notes": [],
+      "checks": {
+        "license": "MIT",
+        "last_push": "2026-12-26T17:41:28Z",
+        "archived": false,
+        "stars": 1797,
+        "root_files": 46,
+        "security_policy_root": false,
+        "dependency_manifests": [
+          "package-lock.json",
+          "package.json",
+          "pyproject.toml",
+          "uv.lock"
+        ],
+        "install_script_names": [],
+        "npm_lifecycle_hooks": [],
+        "exact_pins_found": 1,
+        "unresolved_entries": 0,
+        "pins_checked": 1,
+        "known_advisory_matches": 0
+      },
+      "errors": []
+    },
+    {
+      "repo": "h0x91b/dev-3.0",
+      "url": "https://github.com/h0x91b/dev-3.0",
+      "checked": "2026-12-26T17:43:58.965595+00:00",
+      "status": "Review required",
+      "notes": [
+        "Published advisories match one or more checked dependency versions; review upgrades before use.",
+        "Some dependency entries were outside the supported or bounded review."
+      ],
+      "checks": {
+        "license": "Apache-2.0",
+        "last_push": "2026-12-26T17:39:32Z",
+        "archived": false,
+        "stars": 348,
+        "root_files": 54,
+        "security_policy_root": false,
+        "dependency_manifests": [
+          "package.json"
+        ],
+        "install_script_names": [],
+        "npm_lifecycle_hooks": [],
+        "exact_pins_found": 37,
+        "unresolved_entries": 17,
+        "pins_checked": 37,
+        "known_advisory_matches": 7
+      },
+      "errors": []
+    },
+    {
+      "repo": "flisk-sh/flisk-cli",
+      "url": "https://github.com/flisk-sh/flisk-cli",
+      "checked": "2026-12-26T17:43:58.965595+00:00",
+      "status": "Review required",
+      "notes": [
+        "Review installer scripts before running them.",
+        "npm install lifecycle hooks are declared; inspect before installation.",
+        "No exact dependency versions checked; lockfiles and transitive dependencies are not covered.",
+        "Some dependency entries were outside the supported or bounded review."
+      ],
+      "checks": {
+        "license": "MIT",
+        "last_push": "2026-12-26T17:38:04Z",
+        "archived": false,
+        "stars": 9,
+        "root_files": 34,
+        "security_policy_root": false,
+        "dependency_manifests": [
+          "package.json"
+        ],
+        "install_script_names": [
+          "install.sh"
+        ],
+        "npm_lifecycle_hooks": [
+          "prepare"
+        ],
+        "exact_pins_found": 0,
+        "unresolved_entries": 7,
+        "pins_checked": 0,
+        "known_advisory_matches": null
+      },
+      "errors": []
+    },
+    {
+      "repo": "kalil0321/reverse-api-engineer",
+      "url": "https://github.com/kalil0321/reverse-api-engineer",
+      "checked": "2026-12-26T17:43:58.965595+00:00",
+      "status": "Review required",
+      "notes": [
+        "No exact dependency versions checked; lockfiles and transitive dependencies are not covered."
+      ],
+      "checks": {
+        "license": "MIT",
+        "last_push": "2026-12-26T17:40:30Z",
+        "archived": false,
+        "stars": 12520,
+        "root_files": 18,
+        "security_policy_root": false,
+        "dependency_manifests": [
+          "pyproject.toml",
+          "uv.lock"
+        ],
+        "install_script_names": [],
+        "exact_pins_found": 0,
+        "unresolved_entries": 0,
+        "pins_checked": 0,
+        "known_advisory_matches": null
+      },
+      "errors": []
+    },
+    {
+      "repo": "zzet/gortex",
+      "url": "https://github.com/zzet/gortex",
+      "checked": "2026-12-26T17:43:58.965595+00:00",
+      "status": "Review required",
+      "notes": [
+        "No exact dependency versions checked; lockfiles and transitive dependencies are not covered."
+      ],
+      "checks": {
+        "license": "Apache-2.0",
+        "last_push": "2026-12-26T17:40:37Z",
+        "archived": false,
+        "stars": 3054,
+        "root_files": 31,
+        "security_policy_root": true,
+        "dependency_manifests": [
+          "go.mod",
+          "go.sum"
+        ],
+        "install_script_names": [],
+        "exact_pins_found": 0,
+        "unresolved_entries": 0,
+        "pins_checked": 0,
+        "known_advisory_matches": null
+      },
+      "errors": []
+    },
+    {
+      "repo": "nexu-io/open-design",
+      "url": "https://github.com/nexu-io/open-design",
+      "checked": "2026-12-26T17:43:58.965595+00:00",
+      "status": "Review required",
+      "notes": [
+        "npm install lifecycle hooks are declared; inspect before installation.",
+        "Some dependency entries were outside the supported or bounded review."
+      ],
+      "checks": {
+        "license": "Apache-2.0",
+        "last_push": "2026-12-26T17:37:48Z",
+        "archived": false,
+        "stars": 113620,
+        "root_files": 53,
+        "security_policy_root": false,
+        "dependency_manifests": [
+          "package.json",
+          "pnpm-lock.yaml"
+        ],
+        "install_script_names": [],
+        "npm_lifecycle_hooks": [
+          "postinstall"
+        ],
+        "exact_pins_found": 3,
+        "unresolved_entries": 7,
+        "pins_checked": 3,
+        "known_advisory_matches": 0
+      },
+      "errors": []
+    },
+    {
+      "repo": "Mangi-11/Eta",
+      "url": "https://github.com/Mangi-11/Eta",
+      "checked": "2026-12-26T17:43:58.965595+00:00",
+      "status": "Review required",
+      "notes": [
+        "No exact dependency versions checked; lockfiles and transitive dependencies are not covered."
+      ],
+      "checks": {
+        "license": "GPL-3.0",
+        "last_push": "2026-12-26T17:40:06Z",
+        "archived": false,
+        "stars": 3900,
+        "root_files": 15,
+        "security_policy_root": false,
+        "dependency_manifests": [],
+        "install_script_names": [],
+        "exact_pins_found": 0,
+        "unresolved_entries": 0,
+        "pins_checked": 0,
+        "known_advisory_matches": null
+      },
+      "errors": []
+    },
+    {
+      "repo": "cmdr-chara/blood-anything",
+      "url": "https://github.com/cmdr-chara/blood-anything",
+      "checked": "2026-12-26T17:43:58.965595+00:00",
+      "status": "Review required",
+      "notes": [
+        "License needs manual review.",
+        "No exact dependency versions checked; lockfiles and transitive dependencies are not covered."
+      ],
+      "checks": {
+        "license": "Not detected",
+        "last_push": "2026-12-26T17:43:43Z",
+        "archived": false,
+        "stars": 45,
+        "root_files": 9,
+        "security_policy_root": false,
+        "dependency_manifests": [],
+        "install_script_names": [],
+        "exact_pins_found": 0,
+        "unresolved_entries": 0,
+        "pins_checked": 0,
+        "known_advisory_matches": null
+      },
+      "errors": []
+    },
+    {
+      "repo": "syuchua/zpi",
+      "url": "https://github.com/syuchua/zpi",
+      "checked": "2026-12-26T17:43:58.965595+00:00",
+      "status": "Review required",
+      "notes": [
+        "Review installer scripts before running them.",
+        "No exact dependency versions checked; lockfiles and transitive dependencies are not covered."
+      ],
+      "checks": {
+        "license": "MIT",
+        "last_push": "2026-12-26T17:43:21Z",
+        "archived": false,
+        "stars": 36,
+        "root_files": 22,
+        "security_policy_root": false,
+        "dependency_manifests": [],
+        "install_script_names": [
+          "install.ps1",
+          "install.sh"
+        ],
+        "exact_pins_found": 0,
+        "unresolved_entries": 0,
+        "pins_checked": 0,
+        "known_advisory_matches": null
+      },
+      "errors": []
+    },
+    {
+      "repo": "lucas-rus/seamlock",
+      "url": "https://github.com/lucas-rus/seamlock",
+      "checked": "2026-12-26T17:43:58.965595+00:00",
+      "status": "Review required",
+      "notes": [
+        "Review installer scripts before running them.",
+        "No exact dependency versions checked; lockfiles and transitive dependencies are not covered."
+      ],
+      "checks": {
+        "license": "Apache-2.0",
+        "last_push": "2026-12-26T17:43:26Z",
+        "archived": false,
+        "stars": 16,
+        "root_files": 24,
+        "security_policy_root": true,
+        "dependency_manifests": [
+          "Cargo.lock",
+          "Cargo.toml"
+        ],
+        "install_script_names": [
+          "install.ps1",
+          "install.sh"
+        ],
+        "exact_pins_found": 0,
+        "unresolved_entries": 0,
+        "pins_checked": 0,
+        "known_advisory_matches": null
       },
       "errors": []
     }
