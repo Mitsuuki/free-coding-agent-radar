@@ -1,6 +1,6 @@
 {
-  "updated": "2026-12-25T18:49:10.637901+00:00",
-  "eligible": 196,
+  "updated": "2026-12-26T01:18:26.730255+00:00",
+  "eligible": 190,
   "audits": [
     {
       "repo": "CodebuffAI/freebuff",
@@ -1950,19 +1950,18 @@
     {
       "repo": "akhayam99/goodboy",
       "url": "https://github.com/akhayam99/goodboy",
-      "checked": "2026-11-23T01:49:19.898505+00:00",
+      "checked": "2026-12-26T01:18:26.730255+00:00",
       "status": "Review required",
       "notes": [
-        "License needs manual review.",
         "npm install lifecycle hooks are declared; inspect before installation.",
         "Some dependency entries were outside the supported or bounded review."
       ],
       "checks": {
-        "license": "NOASSERTION",
-        "last_push": "2026-11-23T01:49:03Z",
+        "license": "MIT",
+        "last_push": "2026-12-26T01:14:42Z",
         "archived": false,
-        "stars": 119,
-        "root_files": 39,
+        "stars": 132,
+        "root_files": 38,
         "security_policy_root": true,
         "dependency_manifests": [
           "package.json",
@@ -5528,19 +5527,18 @@
     {
       "repo": "myk-org/pi-config",
       "url": "https://github.com/myk-org/pi-config",
-      "checked": "2026-11-27T23:32:07.655702+00:00",
+      "checked": "2026-12-26T01:18:26.730255+00:00",
       "status": "Review required",
       "notes": [
         "License needs manual review.",
-        "No exact dependency versions checked; lockfiles and transitive dependencies are not covered.",
         "Some dependency entries were outside the supported or bounded review."
       ],
       "checks": {
         "license": "Not detected",
-        "last_push": "2026-11-27T23:31:38Z",
+        "last_push": "2026-12-26T01:15:05Z",
         "archived": false,
-        "stars": 9,
-        "root_files": 42,
+        "stars": 10,
+        "root_files": 41,
         "security_policy_root": false,
         "dependency_manifests": [
           "package.json",
@@ -5549,10 +5547,10 @@
         ],
         "install_script_names": [],
         "npm_lifecycle_hooks": [],
-        "exact_pins_found": 0,
-        "unresolved_entries": 12,
-        "pins_checked": 0,
-        "known_advisory_matches": null
+        "exact_pins_found": 3,
+        "unresolved_entries": 14,
+        "pins_checked": 3,
+        "known_advisory_matches": 0
       },
       "errors": []
     },
@@ -6768,7 +6766,7 @@
     {
       "repo": "sbluemin/fleet-harness",
       "url": "https://github.com/sbluemin/fleet-harness",
-      "checked": "2026-11-29T07:40:22.699906+00:00",
+      "checked": "2026-12-26T01:18:26.730255+00:00",
       "status": "Review required",
       "notes": [
         "npm install lifecycle hooks are declared; inspect before installation.",
@@ -6776,10 +6774,10 @@
       ],
       "checks": {
         "license": "MIT",
-        "last_push": "2026-11-29T07:38:14Z",
+        "last_push": "2026-12-26T01:16:05Z",
         "archived": false,
         "stars": 18,
-        "root_files": 20,
+        "root_files": 21,
         "security_policy_root": false,
         "dependency_manifests": [
           "package.json",
@@ -11032,16 +11030,16 @@
     {
       "repo": "JustVugg/colibri",
       "url": "https://github.com/JustVugg/colibri",
-      "checked": "2026-12-06T17:58:43.558721+00:00",
+      "checked": "2026-12-26T01:18:26.730255+00:00",
       "status": "Review required",
       "notes": [
         "No exact dependency versions checked; lockfiles and transitive dependencies are not covered."
       ],
       "checks": {
         "license": "Apache-2.0",
-        "last_push": "2026-12-06T17:52:51Z",
+        "last_push": "2026-12-26T01:12:01Z",
         "archived": false,
-        "stars": 55066,
+        "stars": 57670,
         "root_files": 39,
         "security_policy_root": false,
         "dependency_manifests": [
@@ -13385,16 +13383,16 @@
     {
       "repo": "surendranb/free-inference",
       "url": "https://github.com/surendranb/free-inference",
-      "checked": "2026-12-11T10:56:42.032632+00:00",
+      "checked": "2026-12-26T01:18:26.730255+00:00",
       "status": "Review required",
       "notes": [
         "No exact dependency versions checked; lockfiles and transitive dependencies are not covered."
       ],
       "checks": {
         "license": "MIT",
-        "last_push": "2026-12-10T19:11:11Z",
+        "last_push": "2026-12-25T12:23:39Z",
         "archived": false,
-        "stars": 11,
+        "stars": 15,
         "root_files": 16,
         "security_policy_root": false,
         "dependency_manifests": [],
@@ -13629,16 +13627,16 @@
     {
       "repo": "RomeroYang/free-llm-api-deals",
       "url": "https://github.com/RomeroYang/free-llm-api-deals",
-      "checked": "2026-12-12T05:57:28.837427+00:00",
+      "checked": "2026-12-26T01:18:26.730255+00:00",
       "status": "Review required",
       "notes": [
         "No exact dependency versions checked; lockfiles and transitive dependencies are not covered."
       ],
       "checks": {
         "license": "CC-BY-4.0",
-        "last_push": "2026-12-12T04:06:25Z",
+        "last_push": "2026-12-25T04:06:22Z",
         "archived": false,
-        "stars": 11,
+        "stars": 13,
         "root_files": 6,
         "security_policy_root": false,
         "dependency_manifests": [],
@@ -22425,6 +22423,173 @@
         "npm_lifecycle_hooks": [],
         "exact_pins_found": 0,
         "unresolved_entries": 7,
+        "pins_checked": 0,
+        "known_advisory_matches": null
+      },
+      "errors": []
+    },
+    {
+      "repo": "shrec/AIWorkHub",
+      "url": "https://github.com/shrec/AIWorkHub",
+      "checked": "2026-12-26T01:18:26.730255+00:00",
+      "status": "Review required",
+      "notes": [
+        "No exact dependency versions checked; lockfiles and transitive dependencies are not covered."
+      ],
+      "checks": {
+        "license": "MIT",
+        "last_push": "2026-12-26T01:11:47Z",
+        "archived": false,
+        "stars": 12,
+        "root_files": 37,
+        "security_policy_root": true,
+        "dependency_manifests": [
+          "pyproject.toml"
+        ],
+        "install_script_names": [],
+        "exact_pins_found": 0,
+        "unresolved_entries": 0,
+        "pins_checked": 0,
+        "known_advisory_matches": null
+      },
+      "errors": []
+    },
+    {
+      "repo": "CopilotKit/OpenBot",
+      "url": "https://github.com/CopilotKit/OpenBot",
+      "checked": "2026-12-26T01:18:26.730255+00:00",
+      "status": "Review required",
+      "notes": [
+        "Some dependency entries were outside the supported or bounded review."
+      ],
+      "checks": {
+        "license": "MIT",
+        "last_push": "2026-12-26T01:13:25Z",
+        "archived": false,
+        "stars": 16844,
+        "root_files": 60,
+        "security_policy_root": false,
+        "dependency_manifests": [
+          "package.json"
+        ],
+        "install_script_names": [],
+        "npm_lifecycle_hooks": [],
+        "exact_pins_found": 10,
+        "unresolved_entries": 5,
+        "pins_checked": 10,
+        "known_advisory_matches": 0
+      },
+      "errors": []
+    },
+    {
+      "repo": "reason-machines/reason-network",
+      "url": "https://github.com/reason-machines/reason-network",
+      "checked": "2026-12-26T01:18:26.730255+00:00",
+      "status": "Review required",
+      "notes": [
+        "Review installer scripts before running them.",
+        "No exact dependency versions checked; lockfiles and transitive dependencies are not covered."
+      ],
+      "checks": {
+        "license": "Apache-2.0",
+        "last_push": "2026-12-26T01:17:10Z",
+        "archived": false,
+        "stars": 1938,
+        "root_files": 19,
+        "security_policy_root": true,
+        "dependency_manifests": [
+          "Cargo.lock",
+          "Cargo.toml"
+        ],
+        "install_script_names": [
+          "install.ps1",
+          "install.sh"
+        ],
+        "exact_pins_found": 0,
+        "unresolved_entries": 0,
+        "pins_checked": 0,
+        "known_advisory_matches": null
+      },
+      "errors": []
+    },
+    {
+      "repo": "antifailure/antifailure",
+      "url": "https://github.com/antifailure/antifailure",
+      "checked": "2026-12-26T01:18:26.730255+00:00",
+      "status": "Review required",
+      "notes": [
+        "Review installer scripts before running them.",
+        "No exact dependency versions checked; lockfiles and transitive dependencies are not covered."
+      ],
+      "checks": {
+        "license": "MIT",
+        "last_push": "2026-12-26T01:16:41Z",
+        "archived": false,
+        "stars": 49,
+        "root_files": 48,
+        "security_policy_root": true,
+        "dependency_manifests": [],
+        "install_script_names": [
+          "install.ps1",
+          "install.sh"
+        ],
+        "exact_pins_found": 0,
+        "unresolved_entries": 0,
+        "pins_checked": 0,
+        "known_advisory_matches": null
+      },
+      "errors": []
+    },
+    {
+      "repo": "httpsphl/botloft",
+      "url": "https://github.com/httpsphl/botloft",
+      "checked": "2026-12-26T01:18:26.730255+00:00",
+      "status": "Review required",
+      "notes": [
+        "License needs manual review.",
+        "No exact dependency versions checked; lockfiles and transitive dependencies are not covered."
+      ],
+      "checks": {
+        "license": "NOASSERTION",
+        "last_push": "2026-12-26T01:12:47Z",
+        "archived": false,
+        "stars": 17,
+        "root_files": 17,
+        "security_policy_root": true,
+        "dependency_manifests": [
+          "Cargo.lock",
+          "Cargo.toml"
+        ],
+        "install_script_names": [],
+        "exact_pins_found": 0,
+        "unresolved_entries": 0,
+        "pins_checked": 0,
+        "known_advisory_matches": null
+      },
+      "errors": []
+    },
+    {
+      "repo": "manaspros/preci",
+      "url": "https://github.com/manaspros/preci",
+      "checked": "2026-12-26T01:18:26.730255+00:00",
+      "status": "Review required",
+      "notes": [
+        "No exact dependency versions checked; lockfiles and transitive dependencies are not covered."
+      ],
+      "checks": {
+        "license": "Apache-2.0",
+        "last_push": "2026-12-26T01:14:45Z",
+        "archived": false,
+        "stars": 11,
+        "root_files": 27,
+        "security_policy_root": true,
+        "dependency_manifests": [
+          "Cargo.lock",
+          "Cargo.toml"
+        ],
+        "install_script_names": [],
+        "exact_pins_found": 0,
+        "unresolved_entries": 0,
         "pins_checked": 0,
         "known_advisory_matches": null
       },
