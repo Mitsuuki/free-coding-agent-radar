@@ -1,20 +1,20 @@
 {
-  "updated": "2026-12-27T13:35:34.444101+00:00",
-  "eligible": 189,
+  "updated": "2026-12-27T19:51:58.294057+00:00",
+  "eligible": 190,
   "audits": [
     {
       "repo": "CodebuffAI/freebuff",
       "url": "https://github.com/CodebuffAI/freebuff",
-      "checked": "2026-12-16T21:13:01.221610+00:00",
+      "checked": "2026-12-27T19:51:58.294057+00:00",
       "status": "Review required",
       "notes": [
         "Some dependency entries were outside the supported or bounded review."
       ],
       "checks": {
         "license": "Apache-2.0",
-        "last_push": "2026-12-16T19:50:59Z",
+        "last_push": "2026-12-27T19:45:12Z",
         "archived": false,
-        "stars": 14766,
+        "stars": 15184,
         "root_files": 30,
         "security_policy_root": true,
         "dependency_manifests": [
@@ -32,7 +32,7 @@
     {
       "repo": "happier-dev/happier",
       "url": "https://github.com/happier-dev/happier",
-      "checked": "2026-12-16T21:13:01.221610+00:00",
+      "checked": "2026-12-27T19:51:58.294057+00:00",
       "status": "Review required",
       "notes": [
         "npm install lifecycle hooks are declared; inspect before installation.",
@@ -41,9 +41,9 @@
       ],
       "checks": {
         "license": "MIT",
-        "last_push": "2026-12-16T21:11:28Z",
+        "last_push": "2026-12-27T19:51:50Z",
         "archived": false,
-        "stars": 2803,
+        "stars": 2925,
         "root_files": 39,
         "security_policy_root": false,
         "dependency_manifests": [
@@ -64,7 +64,7 @@
     {
       "repo": "susomejias/rembric",
       "url": "https://github.com/susomejias/rembric",
-      "checked": "2026-12-16T21:13:01.221610+00:00",
+      "checked": "2026-12-27T19:51:58.294057+00:00",
       "status": "Review required",
       "notes": [
         "Review installer scripts before running them.",
@@ -76,7 +76,7 @@
         "license": "MIT",
         "last_push": "2026-11-27T02:26:34Z",
         "archived": false,
-        "stars": 15,
+        "stars": 16,
         "root_files": 49,
         "security_policy_root": true,
         "dependency_manifests": [
@@ -4142,16 +4142,16 @@
     {
       "repo": "pydantic/pydantic-ai",
       "url": "https://github.com/pydantic/pydantic-ai",
-      "checked": "2026-12-17T01:49:12.738482+00:00",
+      "checked": "2026-12-27T19:51:58.294057+00:00",
       "status": "Review required",
       "notes": [
         "No exact dependency versions checked; lockfiles and transitive dependencies are not covered."
       ],
       "checks": {
         "license": "MIT",
-        "last_push": "2026-12-17T01:48:46Z",
+        "last_push": "2026-12-27T19:51:33Z",
         "archived": false,
-        "stars": 21734,
+        "stars": 21968,
         "root_files": 30,
         "security_policy_root": true,
         "dependency_manifests": [
@@ -15263,7 +15263,7 @@
     {
       "repo": "supercorp-ai/supercov",
       "url": "https://github.com/supercorp-ai/supercov",
-      "checked": "2026-12-16T21:13:01.221610+00:00",
+      "checked": "2026-12-27T19:51:58.294057+00:00",
       "status": "Review required",
       "notes": [
         "Published advisories match one or more checked dependency versions; review upgrades before use.",
@@ -15271,10 +15271,10 @@
       ],
       "checks": {
         "license": "MIT",
-        "last_push": "2026-12-16T21:09:21Z",
+        "last_push": "2026-12-27T19:50:13Z",
         "archived": false,
-        "stars": 183,
-        "root_files": 43,
+        "stars": 187,
+        "root_files": 45,
         "security_policy_root": true,
         "dependency_manifests": [
           "Cargo.lock",
@@ -15845,7 +15845,7 @@
     {
       "repo": "LodyAI/Lody",
       "url": "https://github.com/LodyAI/Lody",
-      "checked": "2026-12-17T10:02:32.457143+00:00",
+      "checked": "2026-12-27T19:51:58.294057+00:00",
       "status": "Review required",
       "notes": [
         "npm install lifecycle hooks are declared; inspect before installation.",
@@ -15853,10 +15853,10 @@
       ],
       "checks": {
         "license": "Apache-2.0",
-        "last_push": "2026-12-17T10:01:44Z",
+        "last_push": "2026-12-27T19:51:19Z",
         "archived": false,
-        "stars": 1954,
-        "root_files": 36,
+        "stars": 2225,
+        "root_files": 38,
         "security_policy_root": true,
         "dependency_manifests": [
           "package.json",
@@ -23949,6 +23949,165 @@
         "npm_lifecycle_hooks": [],
         "exact_pins_found": 0,
         "unresolved_entries": 11,
+        "pins_checked": 0,
+        "known_advisory_matches": null
+      },
+      "errors": []
+    },
+    {
+      "repo": "jablonkai/skills",
+      "url": "https://github.com/jablonkai/skills",
+      "checked": "2026-12-27T19:51:58.294057+00:00",
+      "status": "Review required",
+      "notes": [
+        "No exact dependency versions checked; lockfiles and transitive dependencies are not covered."
+      ],
+      "checks": {
+        "license": "GPL-3.0",
+        "last_push": "2026-12-27T19:49:26Z",
+        "archived": false,
+        "stars": 7,
+        "root_files": 6,
+        "security_policy_root": false,
+        "dependency_manifests": [],
+        "install_script_names": [],
+        "exact_pins_found": 0,
+        "unresolved_entries": 0,
+        "pins_checked": 0,
+        "known_advisory_matches": null
+      },
+      "errors": []
+    },
+    {
+      "repo": "junhoyeo/tokscale",
+      "url": "https://github.com/junhoyeo/tokscale",
+      "checked": "2026-12-27T19:51:58.294057+00:00",
+      "status": "Review required",
+      "notes": [
+        "No exact dependency versions checked; lockfiles and transitive dependencies are not covered.",
+        "Some dependency entries were outside the supported or bounded review."
+      ],
+      "checks": {
+        "license": "MIT",
+        "last_push": "2026-12-27T19:50:02Z",
+        "archived": false,
+        "stars": 6105,
+        "root_files": 33,
+        "security_policy_root": false,
+        "dependency_manifests": [
+          "Cargo.lock",
+          "Cargo.toml",
+          "package.json"
+        ],
+        "install_script_names": [],
+        "npm_lifecycle_hooks": [],
+        "exact_pins_found": 0,
+        "unresolved_entries": 3,
+        "pins_checked": 0,
+        "known_advisory_matches": null
+      },
+      "errors": []
+    },
+    {
+      "repo": "guregodevo/memdoor",
+      "url": "https://github.com/guregodevo/memdoor",
+      "checked": "2026-12-27T19:51:58.294057+00:00",
+      "status": "Review required",
+      "notes": [
+        "No exact dependency versions checked; lockfiles and transitive dependencies are not covered."
+      ],
+      "checks": {
+        "license": "Apache-2.0",
+        "last_push": "2026-12-27T19:51:04Z",
+        "archived": false,
+        "stars": 461,
+        "root_files": 33,
+        "security_policy_root": false,
+        "dependency_manifests": [
+          "go.mod",
+          "go.sum"
+        ],
+        "install_script_names": [],
+        "exact_pins_found": 0,
+        "unresolved_entries": 0,
+        "pins_checked": 0,
+        "known_advisory_matches": null
+      },
+      "errors": []
+    },
+    {
+      "repo": "framerslab/paracosm",
+      "url": "https://github.com/framerslab/paracosm",
+      "checked": "2026-12-27T19:51:58.294057+00:00",
+      "status": "Review required",
+      "notes": [
+        "Some dependency entries were outside the supported or bounded review."
+      ],
+      "checks": {
+        "license": "Apache-2.0",
+        "last_push": "2026-12-27T19:51:25Z",
+        "archived": false,
+        "stars": 41,
+        "root_files": 28,
+        "security_policy_root": false,
+        "dependency_manifests": [
+          "package-lock.json",
+          "package.json"
+        ],
+        "install_script_names": [],
+        "npm_lifecycle_hooks": [],
+        "exact_pins_found": 2,
+        "unresolved_entries": 15,
+        "pins_checked": 2,
+        "known_advisory_matches": 0
+      },
+      "errors": []
+    },
+    {
+      "repo": "tolboy/telegram-mcp-tdlib",
+      "url": "https://github.com/tolboy/telegram-mcp-tdlib",
+      "checked": "2026-12-27T19:51:58.294057+00:00",
+      "status": "Review required",
+      "notes": [
+        "No exact dependency versions checked; lockfiles and transitive dependencies are not covered."
+      ],
+      "checks": {
+        "license": "Apache-2.0",
+        "last_push": "2026-12-27T19:49:46Z",
+        "archived": false,
+        "stars": 14,
+        "root_files": 27,
+        "security_policy_root": true,
+        "dependency_manifests": [],
+        "install_script_names": [],
+        "exact_pins_found": 0,
+        "unresolved_entries": 0,
+        "pins_checked": 0,
+        "known_advisory_matches": null
+      },
+      "errors": []
+    },
+    {
+      "repo": "abdumutalipabay0/itwalks",
+      "url": "https://github.com/abdumutalipabay0/itwalks",
+      "checked": "2026-12-27T19:51:58.294057+00:00",
+      "status": "Review required",
+      "notes": [
+        "No exact dependency versions checked; lockfiles and transitive dependencies are not covered."
+      ],
+      "checks": {
+        "license": "MIT",
+        "last_push": "2026-12-27T19:51:10Z",
+        "archived": false,
+        "stars": 6,
+        "root_files": 21,
+        "security_policy_root": false,
+        "dependency_manifests": [
+          "pyproject.toml"
+        ],
+        "install_script_names": [],
+        "exact_pins_found": 0,
+        "unresolved_entries": 0,
         "pins_checked": 0,
         "known_advisory_matches": null
       },
