@@ -1,6 +1,6 @@
 {
-  "updated": "2026-12-26T22:00:43.493329+00:00",
-  "eligible": 194,
+  "updated": "2026-12-27T05:57:58.233591+00:00",
+  "eligible": 190,
   "audits": [
     {
       "repo": "CodebuffAI/freebuff",
@@ -3718,7 +3718,7 @@
     {
       "repo": "anomalyco/opencode",
       "url": "https://github.com/anomalyco/opencode",
-      "checked": "2026-12-15T02:07:05.883272+00:00",
+      "checked": "2026-12-27T05:57:58.233591+00:00",
       "status": "Review required",
       "notes": [
         "Review installer scripts before running them.",
@@ -3728,9 +3728,9 @@
       ],
       "checks": {
         "license": "MIT",
-        "last_push": "2026-12-15T02:00:12Z",
+        "last_push": "2026-12-27T05:50:46Z",
         "archived": false,
-        "stars": 233109,
+        "stars": 236665,
         "root_files": 56,
         "security_policy_root": true,
         "dependency_manifests": [
@@ -4404,7 +4404,7 @@
     {
       "repo": "cheaper-inference/OmniRoute",
       "url": "https://github.com/cheaper-inference/OmniRoute",
-      "checked": "2026-12-16T11:47:40.568287+00:00",
+      "checked": "2026-12-27T05:57:58.233591+00:00",
       "status": "Review required",
       "notes": [
         "npm install lifecycle hooks are declared; inspect before installation.",
@@ -4412,10 +4412,10 @@
       ],
       "checks": {
         "license": "MIT",
-        "last_push": "2026-12-16T11:46:47Z",
+        "last_push": "2026-12-27T01:47:04Z",
         "archived": false,
-        "stars": 94379,
-        "root_files": 97,
+        "stars": 96795,
+        "root_files": 98,
         "security_policy_root": true,
         "dependency_manifests": [
           "package-lock.json",
@@ -4426,8 +4426,8 @@
           "postinstall",
           "prepare"
         ],
-        "exact_pins_found": 44,
-        "unresolved_entries": 133,
+        "exact_pins_found": 45,
+        "unresolved_entries": 132,
         "pins_checked": 40,
         "known_advisory_matches": 0
       },
@@ -14650,16 +14650,16 @@
     {
       "repo": "gptme/gptme",
       "url": "https://github.com/gptme/gptme",
-      "checked": "2026-12-15T02:07:05.883272+00:00",
+      "checked": "2026-12-27T05:57:58.233591+00:00",
       "status": "Review required",
       "notes": [
         "No exact dependency versions checked; lockfiles and transitive dependencies are not covered."
       ],
       "checks": {
         "license": "MIT",
-        "last_push": "2026-12-15T02:03:12Z",
+        "last_push": "2026-12-27T05:56:33Z",
         "archived": false,
-        "stars": 4511,
+        "stars": 4593,
         "root_files": 26,
         "security_policy_root": true,
         "dependency_manifests": [
@@ -15013,20 +15013,19 @@
     {
       "repo": "yanstd888/awesome-free-ai",
       "url": "https://github.com/yanstd888/awesome-free-ai",
-      "checked": "2026-12-16T11:47:40.568287+00:00",
+      "checked": "2026-12-27T05:57:58.233591+00:00",
       "status": "Review required",
       "notes": [
-        "License needs manual review.",
         "No exact dependency versions checked; lockfiles and transitive dependencies are not covered.",
         "Some dependency entries were outside the supported or bounded review."
       ],
       "checks": {
-        "license": "NOASSERTION",
-        "last_push": "2026-12-16T11:36:41Z",
+        "license": "MIT",
+        "last_push": "2026-12-26T10:39:14Z",
         "archived": false,
-        "stars": 12,
-        "root_files": 22,
-        "security_policy_root": false,
+        "stars": 81,
+        "root_files": 32,
+        "security_policy_root": true,
         "dependency_manifests": [
           "package-lock.json",
           "package.json"
@@ -15238,16 +15237,16 @@
     {
       "repo": "Harlan144/Agents4Bio",
       "url": "https://github.com/Harlan144/Agents4Bio",
-      "checked": "2026-12-16T11:47:40.568287+00:00",
+      "checked": "2026-12-27T05:57:58.233591+00:00",
       "status": "Review required",
       "notes": [
         "No exact dependency versions checked; lockfiles and transitive dependencies are not covered."
       ],
       "checks": {
         "license": "MIT",
-        "last_push": "2026-12-16T11:40:10Z",
+        "last_push": "2026-12-27T05:23:34Z",
         "archived": false,
-        "stars": 8,
+        "stars": 12,
         "root_files": 28,
         "security_policy_root": true,
         "dependency_manifests": [
@@ -23490,6 +23489,192 @@
         "exact_pins_found": 13,
         "unresolved_entries": 0,
         "pins_checked": 13,
+        "known_advisory_matches": 0
+      },
+      "errors": []
+    },
+    {
+      "repo": "ZingerLittleBee/Heeler",
+      "url": "https://github.com/ZingerLittleBee/Heeler",
+      "checked": "2026-12-27T05:57:58.233591+00:00",
+      "status": "Review required",
+      "notes": [
+        "No exact dependency versions checked; lockfiles and transitive dependencies are not covered."
+      ],
+      "checks": {
+        "license": "Apache-2.0",
+        "last_push": "2026-12-27T05:51:52Z",
+        "archived": false,
+        "stars": 1056,
+        "root_files": 34,
+        "security_policy_root": false,
+        "dependency_manifests": [],
+        "install_script_names": [],
+        "exact_pins_found": 0,
+        "unresolved_entries": 0,
+        "pins_checked": 0,
+        "known_advisory_matches": null
+      },
+      "errors": []
+    },
+    {
+      "repo": "walidboulanouar/freefall",
+      "url": "https://github.com/walidboulanouar/freefall",
+      "checked": "2026-12-27T05:57:58.233591+00:00",
+      "status": "Review required",
+      "notes": [
+        "No exact dependency versions checked; lockfiles and transitive dependencies are not covered."
+      ],
+      "checks": {
+        "license": "MIT",
+        "last_push": "2026-12-27T05:53:38Z",
+        "archived": false,
+        "stars": 44752,
+        "root_files": 21,
+        "security_policy_root": true,
+        "dependency_manifests": [
+          "pyproject.toml"
+        ],
+        "install_script_names": [],
+        "exact_pins_found": 0,
+        "unresolved_entries": 0,
+        "pins_checked": 0,
+        "known_advisory_matches": null
+      },
+      "errors": []
+    },
+    {
+      "repo": "ShaikhWarsi/free-ai-tools",
+      "url": "https://github.com/ShaikhWarsi/free-ai-tools",
+      "checked": "2026-12-27T05:57:58.233591+00:00",
+      "status": "Review required",
+      "notes": [
+        "No exact dependency versions checked; lockfiles and transitive dependencies are not covered."
+      ],
+      "checks": {
+        "license": "MIT",
+        "last_push": "2026-12-27T05:53:03Z",
+        "archived": false,
+        "stars": 1164,
+        "root_files": 5,
+        "security_policy_root": false,
+        "dependency_manifests": [],
+        "install_script_names": [],
+        "exact_pins_found": 0,
+        "unresolved_entries": 0,
+        "pins_checked": 0,
+        "known_advisory_matches": null
+      },
+      "errors": []
+    },
+    {
+      "repo": "arturogarrido/claudinho",
+      "url": "https://github.com/arturogarrido/claudinho",
+      "checked": "2026-12-27T05:57:58.233591+00:00",
+      "status": "Review required",
+      "notes": [
+        "No exact dependency versions checked; lockfiles and transitive dependencies are not covered.",
+        "Some dependency entries were outside the supported or bounded review."
+      ],
+      "checks": {
+        "license": "MIT",
+        "last_push": "2026-12-27T05:54:30Z",
+        "archived": false,
+        "stars": 38,
+        "root_files": 26,
+        "security_policy_root": true,
+        "dependency_manifests": [
+          "package.json",
+          "pnpm-lock.yaml"
+        ],
+        "install_script_names": [],
+        "npm_lifecycle_hooks": [],
+        "exact_pins_found": 0,
+        "unresolved_entries": 1,
+        "pins_checked": 0,
+        "known_advisory_matches": null
+      },
+      "errors": []
+    },
+    {
+      "repo": "Tolgrim-arch/PixelAI-Tools",
+      "url": "https://github.com/Tolgrim-arch/PixelAI-Tools",
+      "checked": "2026-12-27T05:57:58.233591+00:00",
+      "status": "Review required",
+      "notes": [
+        "Review installer scripts before running them.",
+        "No exact dependency versions checked; lockfiles and transitive dependencies are not covered."
+      ],
+      "checks": {
+        "license": "MIT",
+        "last_push": "2026-12-27T05:55:52Z",
+        "archived": false,
+        "stars": 12,
+        "root_files": 52,
+        "security_policy_root": false,
+        "dependency_manifests": [
+          "pyproject.toml"
+        ],
+        "install_script_names": [
+          "setup.py"
+        ],
+        "exact_pins_found": 0,
+        "unresolved_entries": 0,
+        "pins_checked": 0,
+        "known_advisory_matches": null
+      },
+      "errors": []
+    },
+    {
+      "repo": "getminga/minga",
+      "url": "https://github.com/getminga/minga",
+      "checked": "2026-12-27T05:57:58.233591+00:00",
+      "status": "Review required",
+      "notes": [
+        "No exact dependency versions checked; lockfiles and transitive dependencies are not covered."
+      ],
+      "checks": {
+        "license": "MIT",
+        "last_push": "2026-12-27T05:56:30Z",
+        "archived": false,
+        "stars": 37,
+        "root_files": 47,
+        "security_policy_root": false,
+        "dependency_manifests": [],
+        "install_script_names": [],
+        "exact_pins_found": 0,
+        "unresolved_entries": 0,
+        "pins_checked": 0,
+        "known_advisory_matches": null
+      },
+      "errors": []
+    },
+    {
+      "repo": "crewship-ai/crewship",
+      "url": "https://github.com/crewship-ai/crewship",
+      "checked": "2026-12-27T05:57:58.233591+00:00",
+      "status": "Review required",
+      "notes": [
+        "Some dependency entries were outside the supported or bounded review."
+      ],
+      "checks": {
+        "license": "Apache-2.0",
+        "last_push": "2026-12-27T05:51:34Z",
+        "archived": false,
+        "stars": 7,
+        "root_files": 91,
+        "security_policy_root": true,
+        "dependency_manifests": [
+          "go.mod",
+          "go.sum",
+          "package.json",
+          "pnpm-lock.yaml"
+        ],
+        "install_script_names": [],
+        "npm_lifecycle_hooks": [],
+        "exact_pins_found": 37,
+        "unresolved_entries": 86,
+        "pins_checked": 37,
         "known_advisory_matches": 0
       },
       "errors": []
