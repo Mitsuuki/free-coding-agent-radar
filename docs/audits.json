@@ -1,6 +1,6 @@
 {
-  "updated": "2026-12-28T01:19:34.046835+00:00",
-  "eligible": 193,
+  "updated": "2026-12-28T11:49:27.867712+00:00",
+  "eligible": 190,
   "audits": [
     {
       "repo": "CodebuffAI/freebuff",
@@ -717,7 +717,7 @@
     {
       "repo": "Belkins/ai-dive-deep",
       "url": "https://github.com/Belkins/ai-dive-deep",
-      "checked": "2026-12-16T21:13:01.221610+00:00",
+      "checked": "2026-12-28T11:49:27.867712+00:00",
       "status": "Review required",
       "notes": [
         "No exact dependency versions checked; lockfiles and transitive dependencies are not covered.",
@@ -725,9 +725,9 @@
       ],
       "checks": {
         "license": "MIT",
-        "last_push": "2026-12-16T21:11:19Z",
+        "last_push": "2026-12-28T11:48:33Z",
         "archived": false,
-        "stars": 309,
+        "stars": 310,
         "root_files": 27,
         "security_policy_root": true,
         "dependency_manifests": [
@@ -2819,7 +2819,7 @@
     {
       "repo": "langfuse/langfuse",
       "url": "https://github.com/langfuse/langfuse",
-      "checked": "2026-12-14T05:44:24.961093+00:00",
+      "checked": "2026-12-28T11:49:27.867712+00:00",
       "status": "Review required",
       "notes": [
         "License needs manual review.",
@@ -2828,10 +2828,10 @@
       ],
       "checks": {
         "license": "NOASSERTION",
-        "last_push": "2026-12-14T05:32:15Z",
+        "last_push": "2026-12-28T11:47:48Z",
         "archived": false,
-        "stars": 38563,
-        "root_files": 51,
+        "stars": 39138,
+        "root_files": 52,
         "security_policy_root": true,
         "dependency_manifests": [
           "package.json",
@@ -2916,17 +2916,17 @@
     {
       "repo": "Nimbleway/webrouter",
       "url": "https://github.com/Nimbleway/webrouter",
-      "checked": "2026-12-14T05:44:24.961093+00:00",
+      "checked": "2026-12-28T11:49:27.867712+00:00",
       "status": "Review required",
       "notes": [
         "Some dependency entries were outside the supported or bounded review."
       ],
       "checks": {
         "license": "Apache-2.0",
-        "last_push": "2026-12-13T13:36:14Z",
+        "last_push": "2026-12-28T11:45:19Z",
         "archived": false,
-        "stars": 1565,
-        "root_files": 38,
+        "stars": 380,
+        "root_files": 43,
         "security_policy_root": true,
         "dependency_manifests": [
           "pyproject.toml",
@@ -2934,7 +2934,7 @@
           "uv.lock"
         ],
         "install_script_names": [],
-        "exact_pins_found": 84,
+        "exact_pins_found": 83,
         "unresolved_entries": 12,
         "pins_checked": 40,
         "known_advisory_matches": 0
@@ -5415,7 +5415,7 @@
     {
       "repo": "avibe-bot/avibe",
       "url": "https://github.com/avibe-bot/avibe",
-      "checked": "2026-11-27T23:32:07.655702+00:00",
+      "checked": "2026-12-28T11:49:27.867712+00:00",
       "status": "Review required",
       "notes": [
         "Review installer scripts before running them.",
@@ -5424,10 +5424,10 @@
       ],
       "checks": {
         "license": "MIT",
-        "last_push": "2026-11-27T23:27:07Z",
+        "last_push": "2026-12-28T11:49:22Z",
         "archived": false,
-        "stars": 654,
-        "root_files": 50,
+        "stars": 666,
+        "root_files": 52,
         "security_policy_root": true,
         "dependency_manifests": [
           "pyproject.toml",
@@ -5439,7 +5439,7 @@
           "install.sh"
         ],
         "exact_pins_found": 0,
-        "unresolved_entries": 10,
+        "unresolved_entries": 9,
         "pins_checked": 0,
         "known_advisory_matches": null
       },
@@ -6039,7 +6039,7 @@
     {
       "repo": "guihuashaoxiang/FreeLLM-API-KeyHub",
       "url": "https://github.com/guihuashaoxiang/FreeLLM-API-KeyHub",
-      "checked": "2026-12-17T17:57:31.952355+00:00",
+      "checked": "2026-12-28T11:49:27.867712+00:00",
       "status": "Review required",
       "notes": [
         "License needs manual review.",
@@ -6047,9 +6047,9 @@
       ],
       "checks": {
         "license": "Not detected",
-        "last_push": "2026-12-17T07:34:13Z",
+        "last_push": "2026-12-26T08:02:52Z",
         "archived": false,
-        "stars": 306,
+        "stars": 318,
         "root_files": 9,
         "security_policy_root": false,
         "dependency_manifests": [],
@@ -15710,17 +15710,17 @@
     {
       "repo": "horon-ai/agent",
       "url": "https://github.com/horon-ai/agent",
-      "checked": "2026-12-17T01:49:12.738482+00:00",
+      "checked": "2026-12-28T11:49:27.867712+00:00",
       "status": "Review required",
       "notes": [
         "No exact dependency versions checked; lockfiles and transitive dependencies are not covered."
       ],
       "checks": {
         "license": "MIT",
-        "last_push": "2026-12-17T01:46:39Z",
+        "last_push": "2026-12-28T11:48:16Z",
         "archived": false,
-        "stars": 14,
-        "root_files": 21,
+        "stars": 15,
+        "root_files": 22,
         "security_policy_root": false,
         "dependency_manifests": [
           "Cargo.lock",
@@ -24357,6 +24357,177 @@
         "npm_lifecycle_hooks": [],
         "exact_pins_found": 0,
         "unresolved_entries": 5,
+        "pins_checked": 0,
+        "known_advisory_matches": null
+      },
+      "errors": []
+    },
+    {
+      "repo": "Wilson1030/riglock",
+      "url": "https://github.com/Wilson1030/riglock",
+      "checked": "2026-12-28T11:49:27.867712+00:00",
+      "status": "Review required",
+      "notes": [
+        "Review installer scripts before running them.",
+        "No exact dependency versions checked; lockfiles and transitive dependencies are not covered.",
+        "Some dependency entries were outside the supported or bounded review."
+      ],
+      "checks": {
+        "license": "MIT",
+        "last_push": "2026-12-28T11:49:26Z",
+        "archived": false,
+        "stars": 149,
+        "root_files": 28,
+        "security_policy_root": true,
+        "dependency_manifests": [
+          "package-lock.json",
+          "package.json",
+          "pyproject.toml"
+        ],
+        "install_script_names": [
+          "install.ps1",
+          "install.sh"
+        ],
+        "npm_lifecycle_hooks": [],
+        "exact_pins_found": 0,
+        "unresolved_entries": 4,
+        "pins_checked": 0,
+        "known_advisory_matches": null
+      },
+      "errors": []
+    },
+    {
+      "repo": "sandbaseai/sandbase",
+      "url": "https://github.com/sandbaseai/sandbase",
+      "checked": "2026-12-28T11:49:27.867712+00:00",
+      "status": "Review required",
+      "notes": [
+        "No exact dependency versions checked; lockfiles and transitive dependencies are not covered."
+      ],
+      "checks": {
+        "license": "Apache-2.0",
+        "last_push": "2026-12-28T11:45:29Z",
+        "archived": false,
+        "stars": 23,
+        "root_files": 20,
+        "security_policy_root": true,
+        "dependency_manifests": [],
+        "install_script_names": [],
+        "exact_pins_found": 0,
+        "unresolved_entries": 0,
+        "pins_checked": 0,
+        "known_advisory_matches": null
+      },
+      "errors": []
+    },
+    {
+      "repo": "kriasoft/react-starter-kit",
+      "url": "https://github.com/kriasoft/react-starter-kit",
+      "checked": "2026-12-28T11:49:27.867712+00:00",
+      "status": "Review required",
+      "notes": [
+        "npm install lifecycle hooks are declared; inspect before installation.",
+        "No exact dependency versions checked; lockfiles and transitive dependencies are not covered.",
+        "Some dependency entries were outside the supported or bounded review."
+      ],
+      "checks": {
+        "license": "MIT",
+        "last_push": "2026-12-28T11:44:25Z",
+        "archived": false,
+        "stars": 23752,
+        "root_files": 28,
+        "security_policy_root": false,
+        "dependency_manifests": [
+          "package.json"
+        ],
+        "install_script_names": [],
+        "npm_lifecycle_hooks": [
+          "postinstall",
+          "prepare"
+        ],
+        "exact_pins_found": 0,
+        "unresolved_entries": 8,
+        "pins_checked": 0,
+        "known_advisory_matches": null
+      },
+      "errors": []
+    },
+    {
+      "repo": "bytesbay/pi-gpui",
+      "url": "https://github.com/bytesbay/pi-gpui",
+      "checked": "2026-12-28T11:49:27.867712+00:00",
+      "status": "Review required",
+      "notes": [
+        "No exact dependency versions checked; lockfiles and transitive dependencies are not covered."
+      ],
+      "checks": {
+        "license": "MIT",
+        "last_push": "2026-12-28T11:49:12Z",
+        "archived": false,
+        "stars": 314,
+        "root_files": 23,
+        "security_policy_root": false,
+        "dependency_manifests": [
+          "Cargo.lock",
+          "Cargo.toml"
+        ],
+        "install_script_names": [],
+        "exact_pins_found": 0,
+        "unresolved_entries": 0,
+        "pins_checked": 0,
+        "known_advisory_matches": null
+      },
+      "errors": []
+    },
+    {
+      "repo": "Atharva-Kanherkar/bridge-harness",
+      "url": "https://github.com/Atharva-Kanherkar/bridge-harness",
+      "checked": "2026-12-28T11:49:27.867712+00:00",
+      "status": "Review required",
+      "notes": [
+        "Some dependency entries were outside the supported or bounded review."
+      ],
+      "checks": {
+        "license": "MIT",
+        "last_push": "2026-12-28T11:49:22Z",
+        "archived": false,
+        "stars": 7,
+        "root_files": 48,
+        "security_policy_root": true,
+        "dependency_manifests": [
+          "package.json"
+        ],
+        "install_script_names": [],
+        "npm_lifecycle_hooks": [],
+        "exact_pins_found": 9,
+        "unresolved_entries": 88,
+        "pins_checked": 9,
+        "known_advisory_matches": 0
+      },
+      "errors": []
+    },
+    {
+      "repo": "SLMAgentsLab/SLMAgents",
+      "url": "https://github.com/SLMAgentsLab/SLMAgents",
+      "checked": "2026-12-28T11:49:27.867712+00:00",
+      "status": "Review required",
+      "notes": [
+        "No exact dependency versions checked; lockfiles and transitive dependencies are not covered.",
+        "Some dependency entries were outside the supported or bounded review."
+      ],
+      "checks": {
+        "license": "MIT",
+        "last_push": "2026-12-28T11:49:24Z",
+        "archived": false,
+        "stars": 6,
+        "root_files": 72,
+        "security_policy_root": true,
+        "dependency_manifests": [
+          "requirements.txt"
+        ],
+        "install_script_names": [],
+        "exact_pins_found": 0,
+        "unresolved_entries": 32,
         "pins_checked": 0,
         "known_advisory_matches": null
       },

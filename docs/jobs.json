@@ -1,9 +1,23 @@
 {
-  "updated": "2026-12-28T01:19:36.924670+00:00",
+  "updated": "2026-12-28T11:49:30.745216+00:00",
   "feeds": {
     "Remote OK": {
-      "last_attempt": "2026-12-27T19:52:01.614450+00:00",
+      "last_attempt": "2026-12-28T11:49:30.745216+00:00",
       "jobs": [
+        {
+          "title": "Content Orchestrator",
+          "company": "Mission Inbox",
+          "url": "https://remoteOK.com/remote-jobs/remote-content-orchestrator-mission-inbox-1139538",
+          "source": "Remote OK",
+          "location": "Not stated",
+          "eligibility": "Location unclear",
+          "categories": [
+            "Virtual assistant"
+          ],
+          "posted": "2026-12-27T00:00:09+00:00",
+          "salary": "24000\u201324000 (units per listing)",
+          "kind": ""
+        },
         {
           "title": "Full Stack Software Engineer",
           "company": "SkyCell AG",
@@ -75,11 +89,11 @@
           "kind": ""
         }
       ],
-      "last_success": "2026-12-27T19:52:01.614450+00:00",
+      "last_success": "2026-12-28T11:49:30.745216+00:00",
       "error": null
     },
     "Remotive": {
-      "last_attempt": "2026-12-27T19:52:01.614450+00:00",
+      "last_attempt": "2026-12-28T11:49:30.745216+00:00",
       "jobs": [
         {
           "title": "Remote Office Assistant",
@@ -138,7 +152,7 @@
           "kind": "freelance"
         }
       ],
-      "last_success": "2026-12-27T19:52:01.614450+00:00",
+      "last_success": "2026-12-28T11:49:30.745216+00:00",
       "error": null
     }
   },
@@ -198,6 +212,20 @@
       "posted": "2026-12-02T20:02:27",
       "salary": "$20k -$35k",
       "kind": "freelance"
+    },
+    {
+      "title": "Content Orchestrator",
+      "company": "Mission Inbox",
+      "url": "https://remoteOK.com/remote-jobs/remote-content-orchestrator-mission-inbox-1139538",
+      "source": "Remote OK",
+      "location": "Not stated",
+      "eligibility": "Location unclear",
+      "categories": [
+        "Virtual assistant"
+      ],
+      "posted": "2026-12-27T00:00:09+00:00",
+      "salary": "24000\u201324000 (units per listing)",
+      "kind": ""
     },
     {
       "title": "Full Stack Software Engineer",
