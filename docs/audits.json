@@ -1,6 +1,6 @@
 {
-  "updated": "2026-12-27T19:51:58.294057+00:00",
-  "eligible": 190,
+  "updated": "2026-12-28T01:19:34.046835+00:00",
+  "eligible": 193,
   "audits": [
     {
       "repo": "CodebuffAI/freebuff",
@@ -4115,17 +4115,17 @@
     {
       "repo": "thedotmack/claude-mem",
       "url": "https://github.com/thedotmack/claude-mem",
-      "checked": "2026-12-15T23:24:54.056427+00:00",
+      "checked": "2026-12-28T01:19:34.046835+00:00",
       "status": "Review required",
       "notes": [
         "Some dependency entries were outside the supported or bounded review."
       ],
       "checks": {
         "license": "Apache-2.0",
-        "last_push": "2026-12-15T23:12:33Z",
+        "last_push": "2026-12-28T01:19:28Z",
         "archived": false,
-        "stars": 123027,
-        "root_files": 42,
+        "stars": 124344,
+        "root_files": 46,
         "security_policy_root": false,
         "dependency_manifests": [
           "package.json"
@@ -10578,7 +10578,7 @@
     {
       "repo": "Gaurav-Gosain/tuios",
       "url": "https://github.com/Gaurav-Gosain/tuios",
-      "checked": "2026-12-06T00:14:25.362859+00:00",
+      "checked": "2026-12-28T01:19:34.046835+00:00",
       "status": "Review required",
       "notes": [
         "Review installer scripts before running them.",
@@ -10586,10 +10586,10 @@
       ],
       "checks": {
         "license": "MIT",
-        "last_push": "2026-12-06T00:08:40Z",
+        "last_push": "2026-12-28T01:17:42Z",
         "archived": false,
-        "stars": 6906,
-        "root_files": 54,
+        "stars": 7058,
+        "root_files": 57,
         "security_policy_root": true,
         "dependency_manifests": [
           "go.mod",
@@ -11964,7 +11964,7 @@
     {
       "repo": "gtapps/hermitd",
       "url": "https://github.com/gtapps/hermitd",
-      "checked": "2026-12-07T22:59:53.851450+00:00",
+      "checked": "2026-12-28T01:19:34.046835+00:00",
       "status": "Review required",
       "notes": [
         "No exact dependency versions checked; lockfiles and transitive dependencies are not covered.",
@@ -11972,11 +11972,11 @@
       ],
       "checks": {
         "license": "MIT",
-        "last_push": "2026-12-07T22:58:02Z",
+        "last_push": "2026-12-28T01:15:26Z",
         "archived": false,
-        "stars": 88,
-        "root_files": 23,
-        "security_policy_root": false,
+        "stars": 93,
+        "root_files": 24,
+        "security_policy_root": true,
         "dependency_manifests": [
           "package.json"
         ],
@@ -24108,6 +24108,255 @@
         "install_script_names": [],
         "exact_pins_found": 0,
         "unresolved_entries": 0,
+        "pins_checked": 0,
+        "known_advisory_matches": null
+      },
+      "errors": []
+    },
+    {
+      "repo": "yldm-ai/kaji",
+      "url": "https://github.com/yldm-ai/kaji",
+      "checked": "2026-12-28T01:19:34.046835+00:00",
+      "status": "Review required",
+      "notes": [
+        "License needs manual review.",
+        "No exact dependency versions checked; lockfiles and transitive dependencies are not covered."
+      ],
+      "checks": {
+        "license": "Not detected",
+        "last_push": "2026-12-28T01:18:48Z",
+        "archived": false,
+        "stars": 6,
+        "root_files": 17,
+        "security_policy_root": false,
+        "dependency_manifests": [],
+        "install_script_names": [],
+        "exact_pins_found": 0,
+        "unresolved_entries": 0,
+        "pins_checked": 0,
+        "known_advisory_matches": null
+      },
+      "errors": []
+    },
+    {
+      "repo": "FleetingEcho/lazygitGo",
+      "url": "https://github.com/FleetingEcho/lazygitGo",
+      "checked": "2026-12-28T01:19:34.046835+00:00",
+      "status": "Review required",
+      "notes": [
+        "No exact dependency versions checked; lockfiles and transitive dependencies are not covered."
+      ],
+      "checks": {
+        "license": "MIT",
+        "last_push": "2026-12-28T01:15:02Z",
+        "archived": false,
+        "stars": 104,
+        "root_files": 22,
+        "security_policy_root": false,
+        "dependency_manifests": [
+          "go.mod",
+          "go.sum",
+          "package.json"
+        ],
+        "install_script_names": [],
+        "npm_lifecycle_hooks": [],
+        "exact_pins_found": 0,
+        "unresolved_entries": 0,
+        "pins_checked": 0,
+        "known_advisory_matches": null
+      },
+      "errors": []
+    },
+    {
+      "repo": "ashlrai/spool",
+      "url": "https://github.com/ashlrai/spool",
+      "checked": "2026-12-28T01:19:34.046835+00:00",
+      "status": "Review required",
+      "notes": [
+        "No exact dependency versions checked; lockfiles and transitive dependencies are not covered."
+      ],
+      "checks": {
+        "license": "MIT",
+        "last_push": "2026-12-28T01:18:11Z",
+        "archived": false,
+        "stars": 11,
+        "root_files": 28,
+        "security_policy_root": false,
+        "dependency_manifests": [
+          "Cargo.lock",
+          "Cargo.toml"
+        ],
+        "install_script_names": [],
+        "exact_pins_found": 0,
+        "unresolved_entries": 0,
+        "pins_checked": 0,
+        "known_advisory_matches": null
+      },
+      "errors": []
+    },
+    {
+      "repo": "iprotsiuk/garage",
+      "url": "https://github.com/iprotsiuk/garage",
+      "checked": "2026-12-28T01:19:34.046835+00:00",
+      "status": "Review required",
+      "notes": [
+        "No exact dependency versions checked; lockfiles and transitive dependencies are not covered."
+      ],
+      "checks": {
+        "license": "MIT",
+        "last_push": "2026-12-28T01:17:47Z",
+        "archived": false,
+        "stars": 42,
+        "root_files": 28,
+        "security_policy_root": true,
+        "dependency_manifests": [],
+        "install_script_names": [],
+        "exact_pins_found": 0,
+        "unresolved_entries": 0,
+        "pins_checked": 0,
+        "known_advisory_matches": null
+      },
+      "errors": []
+    },
+    {
+      "repo": "mission-kit/agent-kit",
+      "url": "https://github.com/mission-kit/agent-kit",
+      "checked": "2026-12-28T01:19:34.046835+00:00",
+      "status": "Review required",
+      "notes": [
+        "Review installer scripts before running them.",
+        "No exact dependency versions checked; lockfiles and transitive dependencies are not covered.",
+        "Some dependency entries were outside the supported or bounded review."
+      ],
+      "checks": {
+        "license": "Apache-2.0",
+        "last_push": "2026-12-28T01:17:37Z",
+        "archived": false,
+        "stars": 34,
+        "root_files": 43,
+        "security_policy_root": true,
+        "dependency_manifests": [
+          "package.json",
+          "pnpm-lock.yaml"
+        ],
+        "install_script_names": [
+          "install.md"
+        ],
+        "npm_lifecycle_hooks": [],
+        "exact_pins_found": 0,
+        "unresolved_entries": 4,
+        "pins_checked": 0,
+        "known_advisory_matches": null
+      },
+      "errors": []
+    },
+    {
+      "repo": "rperez93/collab-a2a",
+      "url": "https://github.com/rperez93/collab-a2a",
+      "checked": "2026-12-28T01:19:34.046835+00:00",
+      "status": "Review required",
+      "notes": [
+        "Review installer scripts before running them.",
+        "No exact dependency versions checked; lockfiles and transitive dependencies are not covered."
+      ],
+      "checks": {
+        "license": "MIT",
+        "last_push": "2026-12-28T01:16:25Z",
+        "archived": false,
+        "stars": 19,
+        "root_files": 16,
+        "security_policy_root": false,
+        "dependency_manifests": [
+          "pyproject.toml"
+        ],
+        "install_script_names": [
+          "install.sh"
+        ],
+        "exact_pins_found": 0,
+        "unresolved_entries": 0,
+        "pins_checked": 0,
+        "known_advisory_matches": null
+      },
+      "errors": []
+    },
+    {
+      "repo": "lifeidle/mistral-5-nano-nemochonk-95b-benchmarks",
+      "url": "https://github.com/lifeidle/mistral-5-nano-nemochonk-95b-benchmarks",
+      "checked": "2026-12-28T01:19:34.046835+00:00",
+      "status": "Review required",
+      "notes": [
+        "License needs manual review.",
+        "No exact dependency versions checked; lockfiles and transitive dependencies are not covered."
+      ],
+      "checks": {
+        "license": "Not detected",
+        "last_push": "2026-12-28T01:16:37Z",
+        "archived": false,
+        "stars": 16,
+        "root_files": 3,
+        "security_policy_root": false,
+        "dependency_manifests": [],
+        "install_script_names": [],
+        "exact_pins_found": 0,
+        "unresolved_entries": 0,
+        "pins_checked": 0,
+        "known_advisory_matches": null
+      },
+      "errors": []
+    },
+    {
+      "repo": "wrenyard/wrenyard",
+      "url": "https://github.com/wrenyard/wrenyard",
+      "checked": "2026-12-28T01:19:34.046835+00:00",
+      "status": "Review required",
+      "notes": [
+        "Some dependency entries were outside the supported or bounded review."
+      ],
+      "checks": {
+        "license": "MIT",
+        "last_push": "2026-12-28T01:14:41Z",
+        "archived": false,
+        "stars": 11,
+        "root_files": 24,
+        "security_policy_root": true,
+        "dependency_manifests": [
+          "package.json",
+          "pnpm-lock.yaml"
+        ],
+        "install_script_names": [],
+        "npm_lifecycle_hooks": [],
+        "exact_pins_found": 2,
+        "unresolved_entries": 6,
+        "pins_checked": 2,
+        "known_advisory_matches": 0
+      },
+      "errors": []
+    },
+    {
+      "repo": "masta-g3/pi-agent-hub",
+      "url": "https://github.com/masta-g3/pi-agent-hub",
+      "checked": "2026-12-28T01:19:34.046835+00:00",
+      "status": "Review required",
+      "notes": [
+        "License needs manual review.",
+        "No exact dependency versions checked; lockfiles and transitive dependencies are not covered.",
+        "Some dependency entries were outside the supported or bounded review."
+      ],
+      "checks": {
+        "license": "NOASSERTION",
+        "last_push": "2026-12-28T01:19:29Z",
+        "archived": false,
+        "stars": 7,
+        "root_files": 17,
+        "security_policy_root": false,
+        "dependency_manifests": [
+          "package-lock.json",
+          "package.json"
+        ],
+        "install_script_names": [],
+        "npm_lifecycle_hooks": [],
+        "exact_pins_found": 0,
+        "unresolved_entries": 5,
         "pins_checked": 0,
         "known_advisory_matches": null
       },
