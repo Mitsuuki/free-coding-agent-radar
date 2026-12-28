@@ -1,6 +1,6 @@
 {
-  "updated": "2026-12-28T11:49:27.867712+00:00",
-  "eligible": 190,
+  "updated": "2026-12-28T22:40:45.454009+00:00",
+  "eligible": 188,
   "audits": [
     {
       "repo": "CodebuffAI/freebuff",
@@ -1470,17 +1470,17 @@
     {
       "repo": "agent-of-empires/agent-of-empires",
       "url": "https://github.com/agent-of-empires/agent-of-empires",
-      "checked": "2026-11-22T19:49:02.856006+00:00",
+      "checked": "2026-12-28T22:40:45.454009+00:00",
       "status": "Review required",
       "notes": [
         "No exact dependency versions checked; lockfiles and transitive dependencies are not covered."
       ],
       "checks": {
         "license": "MIT",
-        "last_push": "2026-11-22T19:43:55Z",
+        "last_push": "2026-12-28T22:40:24Z",
         "archived": false,
-        "stars": 4697,
-        "root_files": 47,
+        "stars": 5520,
+        "root_files": 58,
         "security_policy_root": false,
         "dependency_manifests": [
           "Cargo.lock",
@@ -1719,16 +1719,16 @@
     {
       "repo": "ParadevAI/Paradev",
       "url": "https://github.com/ParadevAI/Paradev",
-      "checked": "2026-12-10T03:19:08.229178+00:00",
+      "checked": "2026-12-28T22:40:45.454009+00:00",
       "status": "Review required",
       "notes": [
         "npm install lifecycle hooks are declared; inspect before installation."
       ],
       "checks": {
         "license": "MIT",
-        "last_push": "2026-12-10T03:15:40Z",
+        "last_push": "2026-12-28T22:40:46Z",
         "archived": false,
-        "stars": 17333,
+        "stars": 17762,
         "root_files": 42,
         "security_policy_root": true,
         "dependency_manifests": [
@@ -9637,17 +9637,17 @@
     {
       "repo": "vstorm-co/agenticos",
       "url": "https://github.com/vstorm-co/agenticos",
-      "checked": "2026-12-04T22:35:41.256575+00:00",
+      "checked": "2026-12-28T22:40:45.454009+00:00",
       "status": "Review required",
       "notes": [
         "No exact dependency versions checked; lockfiles and transitive dependencies are not covered."
       ],
       "checks": {
         "license": "Apache-2.0",
-        "last_push": "2026-12-04T22:34:49Z",
+        "last_push": "2026-12-28T22:35:19Z",
         "archived": false,
-        "stars": 973,
-        "root_files": 70,
+        "stars": 1108,
+        "root_files": 75,
         "security_policy_root": true,
         "dependency_manifests": [],
         "install_script_names": [],
@@ -24528,6 +24528,251 @@
         "install_script_names": [],
         "exact_pins_found": 0,
         "unresolved_entries": 32,
+        "pins_checked": 0,
+        "known_advisory_matches": null
+      },
+      "errors": []
+    },
+    {
+      "repo": "Shubhamsaboo/awesome-llm-apps",
+      "url": "https://github.com/Shubhamsaboo/awesome-llm-apps",
+      "checked": "2026-12-28T22:40:45.454009+00:00",
+      "status": "Review required",
+      "notes": [
+        "No exact dependency versions checked; lockfiles and transitive dependencies are not covered."
+      ],
+      "checks": {
+        "license": "Apache-2.0",
+        "last_push": "2026-12-28T22:40:30Z",
+        "archived": false,
+        "stars": 149806,
+        "root_files": 22,
+        "security_policy_root": true,
+        "dependency_manifests": [],
+        "install_script_names": [],
+        "exact_pins_found": 0,
+        "unresolved_entries": 0,
+        "pins_checked": 0,
+        "known_advisory_matches": null
+      },
+      "errors": []
+    },
+    {
+      "repo": "trailhq/Trail-Code",
+      "url": "https://github.com/trailhq/Trail-Code",
+      "checked": "2026-12-28T22:40:45.454009+00:00",
+      "status": "Review required",
+      "notes": [
+        "npm install lifecycle hooks are declared; inspect before installation.",
+        "No exact dependency versions checked; lockfiles and transitive dependencies are not covered.",
+        "Some dependency entries were outside the supported or bounded review."
+      ],
+      "checks": {
+        "license": "MIT",
+        "last_push": "2026-12-28T22:38:51Z",
+        "archived": false,
+        "stars": 11895,
+        "root_files": 34,
+        "security_policy_root": true,
+        "dependency_manifests": [
+          "package-lock.json",
+          "package.json"
+        ],
+        "install_script_names": [],
+        "npm_lifecycle_hooks": [
+          "postinstall",
+          "prepare"
+        ],
+        "exact_pins_found": 0,
+        "unresolved_entries": 31,
+        "pins_checked": 0,
+        "known_advisory_matches": null
+      },
+      "errors": []
+    },
+    {
+      "repo": "memrohq/memro",
+      "url": "https://github.com/memrohq/memro",
+      "checked": "2026-12-28T22:40:45.454009+00:00",
+      "status": "Review required",
+      "notes": [
+        "License needs manual review.",
+        "No exact dependency versions checked; lockfiles and transitive dependencies are not covered."
+      ],
+      "checks": {
+        "license": "NOASSERTION",
+        "last_push": "2026-12-28T22:38:04Z",
+        "archived": false,
+        "stars": 40,
+        "root_files": 35,
+        "security_policy_root": true,
+        "dependency_manifests": [],
+        "install_script_names": [],
+        "exact_pins_found": 0,
+        "unresolved_entries": 0,
+        "pins_checked": 0,
+        "known_advisory_matches": null
+      },
+      "errors": []
+    },
+    {
+      "repo": "HazAT/ultimate",
+      "url": "https://github.com/HazAT/ultimate",
+      "checked": "2026-12-28T22:40:45.454009+00:00",
+      "status": "Review required",
+      "notes": [
+        "No exact dependency versions checked; lockfiles and transitive dependencies are not covered."
+      ],
+      "checks": {
+        "license": "MIT",
+        "last_push": "2026-12-28T22:39:38Z",
+        "archived": false,
+        "stars": 704,
+        "root_files": 11,
+        "security_policy_root": false,
+        "dependency_manifests": [
+          "package.json"
+        ],
+        "install_script_names": [],
+        "npm_lifecycle_hooks": [],
+        "exact_pins_found": 0,
+        "unresolved_entries": 0,
+        "pins_checked": 0,
+        "known_advisory_matches": null
+      },
+      "errors": []
+    },
+    {
+      "repo": "ad-repo/nullplayer",
+      "url": "https://github.com/ad-repo/nullplayer",
+      "checked": "2026-12-28T22:40:45.454009+00:00",
+      "status": "Review required",
+      "notes": [
+        "License needs manual review.",
+        "No exact dependency versions checked; lockfiles and transitive dependencies are not covered."
+      ],
+      "checks": {
+        "license": "NOASSERTION",
+        "last_push": "2026-12-28T22:39:59Z",
+        "archived": false,
+        "stars": 195,
+        "root_files": 25,
+        "security_policy_root": true,
+        "dependency_manifests": [],
+        "install_script_names": [],
+        "exact_pins_found": 0,
+        "unresolved_entries": 0,
+        "pins_checked": 0,
+        "known_advisory_matches": null
+      },
+      "errors": []
+    },
+    {
+      "repo": "metiutek/editorvideo-ai",
+      "url": "https://github.com/metiutek/editorvideo-ai",
+      "checked": "2026-12-28T22:40:45.454009+00:00",
+      "status": "Review required",
+      "notes": [
+        "No exact dependency versions checked; lockfiles and transitive dependencies are not covered."
+      ],
+      "checks": {
+        "license": "MIT",
+        "last_push": "2026-12-28T22:37:26Z",
+        "archived": false,
+        "stars": 51,
+        "root_files": 20,
+        "security_policy_root": false,
+        "dependency_manifests": [
+          "pyproject.toml"
+        ],
+        "install_script_names": [],
+        "exact_pins_found": 0,
+        "unresolved_entries": 0,
+        "pins_checked": 0,
+        "known_advisory_matches": null
+      },
+      "errors": []
+    },
+    {
+      "repo": "Tantrh/sharbh",
+      "url": "https://github.com/Tantrh/sharbh",
+      "checked": "2026-12-28T22:40:45.454009+00:00",
+      "status": "Review required",
+      "notes": [
+        "No exact dependency versions checked; lockfiles and transitive dependencies are not covered."
+      ],
+      "checks": {
+        "license": "Apache-2.0",
+        "last_push": "2026-12-28T22:40:17Z",
+        "archived": false,
+        "stars": 29,
+        "root_files": 71,
+        "security_policy_root": true,
+        "dependency_manifests": [
+          "Cargo.lock",
+          "Cargo.toml"
+        ],
+        "install_script_names": [],
+        "exact_pins_found": 0,
+        "unresolved_entries": 0,
+        "pins_checked": 0,
+        "known_advisory_matches": null
+      },
+      "errors": []
+    },
+    {
+      "repo": "tofutools/tclaude",
+      "url": "https://github.com/tofutools/tclaude",
+      "checked": "2026-12-28T22:40:45.454009+00:00",
+      "status": "Review required",
+      "notes": [
+        "No exact dependency versions checked; lockfiles and transitive dependencies are not covered."
+      ],
+      "checks": {
+        "license": "MIT",
+        "last_push": "2026-12-28T22:38:44Z",
+        "archived": false,
+        "stars": 12,
+        "root_files": 23,
+        "security_policy_root": false,
+        "dependency_manifests": [
+          "go.mod",
+          "go.sum"
+        ],
+        "install_script_names": [],
+        "exact_pins_found": 0,
+        "unresolved_entries": 0,
+        "pins_checked": 0,
+        "known_advisory_matches": null
+      },
+      "errors": []
+    },
+    {
+      "repo": "heuristicolab/ctxfw",
+      "url": "https://github.com/heuristicolab/ctxfw",
+      "checked": "2026-12-28T22:40:45.454009+00:00",
+      "status": "Review required",
+      "notes": [
+        "Review installer scripts before running them.",
+        "No exact dependency versions checked; lockfiles and transitive dependencies are not covered.",
+        "Some dependency entries were outside the supported or bounded review."
+      ],
+      "checks": {
+        "license": "Apache-2.0",
+        "last_push": "2026-12-28T22:34:30Z",
+        "archived": false,
+        "stars": 10,
+        "root_files": 31,
+        "security_policy_root": true,
+        "dependency_manifests": [
+          "pyproject.toml",
+          "requirements.txt"
+        ],
+        "install_script_names": [
+          "install.sh"
+        ],
+        "exact_pins_found": 0,
+        "unresolved_entries": 11,
         "pins_checked": 0,
         "known_advisory_matches": null
       },
