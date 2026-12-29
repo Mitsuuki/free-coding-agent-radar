@@ -1,6 +1,6 @@
 {
-  "updated": "2026-12-28T22:40:45.454009+00:00",
-  "eligible": 188,
+  "updated": "2026-12-29T07:22:12.204653+00:00",
+  "eligible": 179,
   "audits": [
     {
       "repo": "CodebuffAI/freebuff",
@@ -24773,6 +24773,335 @@
         ],
         "exact_pins_found": 0,
         "unresolved_entries": 11,
+        "pins_checked": 0,
+        "known_advisory_matches": null
+      },
+      "errors": []
+    },
+    {
+      "repo": "raullenchai/Rapid-MLX",
+      "url": "https://github.com/raullenchai/Rapid-MLX",
+      "checked": "2026-12-29T07:22:12.204653+00:00",
+      "status": "Review required",
+      "notes": [
+        "Review installer scripts before running them.",
+        "No exact dependency versions checked; lockfiles and transitive dependencies are not covered."
+      ],
+      "checks": {
+        "license": "Apache-2.0",
+        "last_push": "2026-12-29T07:19:37Z",
+        "archived": false,
+        "stars": 4309,
+        "root_files": 40,
+        "security_policy_root": true,
+        "dependency_manifests": [
+          "pyproject.toml"
+        ],
+        "install_script_names": [
+          "install.sh"
+        ],
+        "exact_pins_found": 0,
+        "unresolved_entries": 0,
+        "pins_checked": 0,
+        "known_advisory_matches": null
+      },
+      "errors": []
+    },
+    {
+      "repo": "kensaurus/skills",
+      "url": "https://github.com/kensaurus/skills",
+      "checked": "2026-12-29T07:22:12.204653+00:00",
+      "status": "Review required",
+      "notes": [
+        "Review installer scripts before running them.",
+        "No exact dependency versions checked; lockfiles and transitive dependencies are not covered."
+      ],
+      "checks": {
+        "license": "MIT",
+        "last_push": "2026-12-29T07:17:53Z",
+        "archived": false,
+        "stars": 11,
+        "root_files": 44,
+        "security_policy_root": true,
+        "dependency_manifests": [
+          "package.json"
+        ],
+        "install_script_names": [
+          "install.sh"
+        ],
+        "npm_lifecycle_hooks": [],
+        "exact_pins_found": 0,
+        "unresolved_entries": 0,
+        "pins_checked": 0,
+        "known_advisory_matches": null
+      },
+      "errors": []
+    },
+    {
+      "repo": "maxritter/qualitylayer",
+      "url": "https://github.com/maxritter/qualitylayer",
+      "checked": "2026-12-29T07:22:12.204653+00:00",
+      "status": "Review required",
+      "notes": [
+        "License needs manual review.",
+        "Review installer scripts before running them.",
+        "No exact dependency versions checked; lockfiles and transitive dependencies are not covered."
+      ],
+      "checks": {
+        "license": "NOASSERTION",
+        "last_push": "2026-12-29T07:22:05Z",
+        "archived": false,
+        "stars": 2196,
+        "root_files": 18,
+        "security_policy_root": true,
+        "dependency_manifests": [],
+        "install_script_names": [
+          "install.ps1",
+          "install.sh"
+        ],
+        "exact_pins_found": 0,
+        "unresolved_entries": 0,
+        "pins_checked": 0,
+        "known_advisory_matches": null
+      },
+      "errors": []
+    },
+    {
+      "repo": "onur-aslan/sdd",
+      "url": "https://github.com/onur-aslan/sdd",
+      "checked": "2026-12-29T07:22:12.204653+00:00",
+      "status": "Review required",
+      "notes": [
+        "No exact dependency versions checked; lockfiles and transitive dependencies are not covered."
+      ],
+      "checks": {
+        "license": "MIT",
+        "last_push": "2026-12-29T07:21:45Z",
+        "archived": false,
+        "stars": 16,
+        "root_files": 15,
+        "security_policy_root": false,
+        "dependency_manifests": [
+          "package.json"
+        ],
+        "install_script_names": [],
+        "npm_lifecycle_hooks": [],
+        "exact_pins_found": 0,
+        "unresolved_entries": 0,
+        "pins_checked": 0,
+        "known_advisory_matches": null
+      },
+      "errors": []
+    },
+    {
+      "repo": "duoyuli/Janus",
+      "url": "https://github.com/duoyuli/Janus",
+      "checked": "2026-12-29T07:22:12.204653+00:00",
+      "status": "Review required",
+      "notes": [
+        "No exact dependency versions checked; lockfiles and transitive dependencies are not covered."
+      ],
+      "checks": {
+        "license": "MIT",
+        "last_push": "2026-12-29T07:21:37Z",
+        "archived": false,
+        "stars": 6,
+        "root_files": 18,
+        "security_policy_root": false,
+        "dependency_manifests": [],
+        "install_script_names": [],
+        "exact_pins_found": 0,
+        "unresolved_entries": 0,
+        "pins_checked": 0,
+        "known_advisory_matches": null
+      },
+      "errors": []
+    },
+    {
+      "repo": "arafathusayn/herdsman",
+      "url": "https://github.com/arafathusayn/herdsman",
+      "checked": "2026-12-29T07:22:12.204653+00:00",
+      "status": "Review required",
+      "notes": [
+        "No exact dependency versions checked; lockfiles and transitive dependencies are not covered."
+      ],
+      "checks": {
+        "license": "GPL-3.0",
+        "last_push": "2026-12-29T07:21:11Z",
+        "archived": false,
+        "stars": 6,
+        "root_files": 32,
+        "security_policy_root": true,
+        "dependency_manifests": [
+          "go.mod",
+          "go.sum"
+        ],
+        "install_script_names": [],
+        "exact_pins_found": 0,
+        "unresolved_entries": 0,
+        "pins_checked": 0,
+        "known_advisory_matches": null
+      },
+      "errors": []
+    },
+    {
+      "repo": "fournarin/claymation",
+      "url": "https://github.com/fournarin/claymation",
+      "checked": "2026-12-29T07:22:12.204653+00:00",
+      "status": "Review required",
+      "notes": [
+        "Some dependency entries were outside the supported or bounded review."
+      ],
+      "checks": {
+        "license": "MIT",
+        "last_push": "2026-12-29T07:20:00Z",
+        "archived": false,
+        "stars": 1336,
+        "root_files": 17,
+        "security_policy_root": false,
+        "dependency_manifests": [
+          "package.json"
+        ],
+        "install_script_names": [],
+        "npm_lifecycle_hooks": [],
+        "exact_pins_found": 2,
+        "unresolved_entries": 2,
+        "pins_checked": 2,
+        "known_advisory_matches": 0
+      },
+      "errors": []
+    },
+    {
+      "repo": "vegardjorg/ravenseat",
+      "url": "https://github.com/vegardjorg/ravenseat",
+      "checked": "2026-12-29T07:22:12.204653+00:00",
+      "status": "Review required",
+      "notes": [
+        "Review installer scripts before running them.",
+        "Published advisories match one or more checked dependency versions; review upgrades before use.",
+        "Some dependency entries were outside the supported or bounded review."
+      ],
+      "checks": {
+        "license": "MIT",
+        "last_push": "2026-12-29T07:21:12Z",
+        "archived": false,
+        "stars": 282,
+        "root_files": 24,
+        "security_policy_root": false,
+        "dependency_manifests": [
+          "package-lock.json",
+          "package.json"
+        ],
+        "install_script_names": [
+          "INSTALL.md"
+        ],
+        "npm_lifecycle_hooks": [],
+        "exact_pins_found": 1,
+        "unresolved_entries": 4,
+        "pins_checked": 1,
+        "known_advisory_matches": 1
+      },
+      "errors": []
+    },
+    {
+      "repo": "with-hide/hide",
+      "url": "https://github.com/with-hide/hide",
+      "checked": "2026-12-29T07:22:12.204653+00:00",
+      "status": "Review required",
+      "notes": [
+        "License needs manual review.",
+        "No exact dependency versions checked; lockfiles and transitive dependencies are not covered."
+      ],
+      "checks": {
+        "license": "NOASSERTION",
+        "last_push": "2026-12-29T07:22:03Z",
+        "archived": false,
+        "stars": 183,
+        "root_files": 59,
+        "security_policy_root": true,
+        "dependency_manifests": [
+          "Cargo.lock",
+          "Cargo.toml",
+          "pnpm-lock.yaml"
+        ],
+        "install_script_names": [],
+        "exact_pins_found": 0,
+        "unresolved_entries": 0,
+        "pins_checked": 0,
+        "known_advisory_matches": null
+      },
+      "errors": []
+    },
+    {
+      "repo": "70b185/Aggregat",
+      "url": "https://github.com/70b185/Aggregat",
+      "checked": "2026-12-29T07:22:12.204653+00:00",
+      "status": "Review required",
+      "notes": [
+        "No exact dependency versions checked; lockfiles and transitive dependencies are not covered."
+      ],
+      "checks": {
+        "license": "CC0-1.0",
+        "last_push": "2026-12-29T07:20:02Z",
+        "archived": false,
+        "stars": 25,
+        "root_files": 28,
+        "security_policy_root": false,
+        "dependency_manifests": [],
+        "install_script_names": [],
+        "exact_pins_found": 0,
+        "unresolved_entries": 0,
+        "pins_checked": 0,
+        "known_advisory_matches": null
+      },
+      "errors": []
+    },
+    {
+      "repo": "nodetool-ai/retake",
+      "url": "https://github.com/nodetool-ai/retake",
+      "checked": "2026-12-29T07:22:12.204653+00:00",
+      "status": "Review required",
+      "notes": [
+        "No exact dependency versions checked; lockfiles and transitive dependencies are not covered."
+      ],
+      "checks": {
+        "license": "MIT",
+        "last_push": "2026-12-29T07:19:10Z",
+        "archived": false,
+        "stars": 25,
+        "root_files": 22,
+        "security_policy_root": false,
+        "dependency_manifests": [],
+        "install_script_names": [],
+        "exact_pins_found": 0,
+        "unresolved_entries": 0,
+        "pins_checked": 0,
+        "known_advisory_matches": null
+      },
+      "errors": []
+    },
+    {
+      "repo": "aijacob/unbot",
+      "url": "https://github.com/aijacob/unbot",
+      "checked": "2026-12-29T07:22:12.204653+00:00",
+      "status": "Review required",
+      "notes": [
+        "No exact dependency versions checked; lockfiles and transitive dependencies are not covered."
+      ],
+      "checks": {
+        "license": "Apache-2.0",
+        "last_push": "2026-12-29T07:19:48Z",
+        "archived": false,
+        "stars": 9,
+        "root_files": 20,
+        "security_policy_root": false,
+        "dependency_manifests": [
+          "package.json"
+        ],
+        "install_script_names": [],
+        "npm_lifecycle_hooks": [],
+        "exact_pins_found": 0,
+        "unresolved_entries": 0,
         "pins_checked": 0,
         "known_advisory_matches": null
       },
