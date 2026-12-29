@@ -1,6 +1,6 @@
 {
-  "updated": "2026-12-29T07:22:12.204653+00:00",
-  "eligible": 179,
+  "updated": "2026-12-29T17:23:07.942433+00:00",
+  "eligible": 175,
   "audits": [
     {
       "repo": "CodebuffAI/freebuff",
@@ -1443,17 +1443,17 @@
     {
       "repo": "kenn-io/agentsview",
       "url": "https://github.com/kenn-io/agentsview",
-      "checked": "2026-11-22T19:49:02.856006+00:00",
+      "checked": "2026-12-29T17:23:07.942433+00:00",
       "status": "Review required",
       "notes": [
         "No exact dependency versions checked; lockfiles and transitive dependencies are not covered."
       ],
       "checks": {
         "license": "MIT",
-        "last_push": "2026-11-22T19:42:54Z",
+        "last_push": "2026-12-29T17:22:01Z",
         "archived": false,
-        "stars": 6502,
-        "root_files": 50,
+        "stars": 6823,
+        "root_files": 52,
         "security_policy_root": true,
         "dependency_manifests": [
           "go.mod",
@@ -3504,17 +3504,17 @@
     {
       "repo": "lidge-jun/opencodex",
       "url": "https://github.com/lidge-jun/opencodex",
-      "checked": "2026-12-17T17:57:31.952355+00:00",
+      "checked": "2026-12-29T17:23:07.942433+00:00",
       "status": "Review required",
       "notes": [
         "Some dependency entries were outside the supported or bounded review."
       ],
       "checks": {
         "license": "MIT",
-        "last_push": "2026-12-17T17:57:06Z",
+        "last_push": "2026-12-29T17:22:48Z",
         "archived": false,
-        "stars": 19115,
-        "root_files": 38,
+        "stars": 19253,
+        "root_files": 39,
         "security_policy_root": true,
         "dependency_manifests": [
           "package.json"
@@ -5696,7 +5696,7 @@
     {
       "repo": "BytePioneer-AI/codex-host",
       "url": "https://github.com/BytePioneer-AI/codex-host",
-      "checked": "2026-12-17T10:02:32.457143+00:00",
+      "checked": "2026-12-29T17:23:07.942433+00:00",
       "status": "Review required",
       "notes": [
         "npm install lifecycle hooks are declared; inspect before installation.",
@@ -5705,9 +5705,9 @@
       ],
       "checks": {
         "license": "LGPL-3.0",
-        "last_push": "2026-12-17T09:55:54Z",
+        "last_push": "2026-12-29T17:10:04Z",
         "archived": false,
-        "stars": 4213,
+        "stars": 4643,
         "root_files": 37,
         "security_policy_root": false,
         "dependency_manifests": [
@@ -8843,7 +8843,7 @@
     {
       "repo": "sandbox-quantum/switch",
       "url": "https://github.com/sandbox-quantum/switch",
-      "checked": "2026-12-04T04:31:00.255694+00:00",
+      "checked": "2026-12-29T17:23:07.942433+00:00",
       "status": "Review required",
       "notes": [
         "License needs manual review.",
@@ -8851,10 +8851,10 @@
       ],
       "checks": {
         "license": "NOASSERTION",
-        "last_push": "2026-12-04T04:26:42Z",
+        "last_push": "2026-12-29T15:53:18Z",
         "archived": false,
-        "stars": 5103,
-        "root_files": 35,
+        "stars": 5565,
+        "root_files": 38,
         "security_policy_root": true,
         "dependency_manifests": [],
         "install_script_names": [],
@@ -11700,17 +11700,17 @@
     {
       "repo": "kunalgoesbyken/gostman",
       "url": "https://github.com/kunalgoesbyken/gostman",
-      "checked": "2026-12-07T22:59:53.851450+00:00",
+      "checked": "2026-12-29T17:23:07.942433+00:00",
       "status": "Review required",
       "notes": [
         "No exact dependency versions checked; lockfiles and transitive dependencies are not covered."
       ],
       "checks": {
         "license": "MIT",
-        "last_push": "2026-12-07T22:55:56Z",
+        "last_push": "2026-12-29T17:21:02Z",
         "archived": false,
-        "stars": 103,
-        "root_files": 57,
+        "stars": 112,
+        "root_files": 70,
         "security_policy_root": true,
         "dependency_manifests": [
           "go.mod",
@@ -13956,7 +13956,7 @@
     {
       "repo": "billy-enrizky/openbrowser-ai",
       "url": "https://github.com/billy-enrizky/openbrowser-ai",
-      "checked": "2026-12-12T22:26:57.697843+00:00",
+      "checked": "2026-12-29T17:23:07.942433+00:00",
       "status": "Review required",
       "notes": [
         "Review installer scripts before running them.",
@@ -13964,10 +13964,10 @@
       ],
       "checks": {
         "license": "MIT",
-        "last_push": "2026-12-12T22:19:41Z",
+        "last_push": "2026-12-29T17:21:02Z",
         "archived": false,
-        "stars": 431,
-        "root_files": 38,
+        "stars": 465,
+        "root_files": 43,
         "security_policy_root": true,
         "dependency_manifests": [
           "pyproject.toml",
@@ -15991,18 +15991,19 @@
     {
       "repo": "nexu-io/opentv",
       "url": "https://github.com/nexu-io/opentv",
-      "checked": "2026-12-17T17:57:31.952355+00:00",
+      "checked": "2026-12-29T17:23:07.942433+00:00",
       "status": "Review required",
       "notes": [
         "Review installer scripts before running them.",
+        "npm install lifecycle hooks are declared; inspect before installation.",
         "Some dependency entries were outside the supported or bounded review."
       ],
       "checks": {
         "license": "Apache-2.0",
-        "last_push": "2026-12-17T17:56:39Z",
+        "last_push": "2026-12-29T17:20:54Z",
         "archived": false,
-        "stars": 951,
-        "root_files": 46,
+        "stars": 2851,
+        "root_files": 56,
         "security_policy_root": true,
         "dependency_manifests": [
           "package-lock.json",
@@ -16011,10 +16012,12 @@
         "install_script_names": [
           "install.md"
         ],
-        "npm_lifecycle_hooks": [],
-        "exact_pins_found": 8,
-        "unresolved_entries": 39,
-        "pins_checked": 8,
+        "npm_lifecycle_hooks": [
+          "postinstall"
+        ],
+        "exact_pins_found": 9,
+        "unresolved_entries": 43,
+        "pins_checked": 9,
         "known_advisory_matches": 0
       },
       "errors": []
@@ -25095,6 +25098,155 @@
         "stars": 9,
         "root_files": 20,
         "security_policy_root": false,
+        "dependency_manifests": [
+          "package.json"
+        ],
+        "install_script_names": [],
+        "npm_lifecycle_hooks": [],
+        "exact_pins_found": 0,
+        "unresolved_entries": 0,
+        "pins_checked": 0,
+        "known_advisory_matches": null
+      },
+      "errors": []
+    },
+    {
+      "repo": "Matlan1/localm",
+      "url": "https://github.com/Matlan1/localm",
+      "checked": "2026-12-29T17:23:07.942433+00:00",
+      "status": "Review required",
+      "notes": [
+        "Review installer scripts before running them.",
+        "No exact dependency versions checked; lockfiles and transitive dependencies are not covered.",
+        "Some dependency entries were outside the supported or bounded review."
+      ],
+      "checks": {
+        "license": "AGPL-3.0",
+        "last_push": "2026-12-29T17:22:18Z",
+        "archived": false,
+        "stars": 10,
+        "root_files": 46,
+        "security_policy_root": true,
+        "dependency_manifests": [
+          "package-lock.json",
+          "package.json",
+          "pyproject.toml",
+          "uv.lock"
+        ],
+        "install_script_names": [
+          "install.sh",
+          "setup.bat",
+          "setup.sh"
+        ],
+        "npm_lifecycle_hooks": [],
+        "exact_pins_found": 0,
+        "unresolved_entries": 5,
+        "pins_checked": 0,
+        "known_advisory_matches": null
+      },
+      "errors": []
+    },
+    {
+      "repo": "stoneskin/open-memex",
+      "url": "https://github.com/stoneskin/open-memex",
+      "checked": "2026-12-29T17:23:07.942433+00:00",
+      "status": "Review required",
+      "notes": [
+        "npm install lifecycle hooks are declared; inspect before installation.",
+        "No exact dependency versions checked; lockfiles and transitive dependencies are not covered.",
+        "Some dependency entries were outside the supported or bounded review."
+      ],
+      "checks": {
+        "license": "Apache-2.0",
+        "last_push": "2026-12-29T17:22:22Z",
+        "archived": false,
+        "stars": 6,
+        "root_files": 21,
+        "security_policy_root": false,
+        "dependency_manifests": [
+          "package-lock.json",
+          "package.json"
+        ],
+        "install_script_names": [],
+        "npm_lifecycle_hooks": [
+          "postinstall"
+        ],
+        "exact_pins_found": 0,
+        "unresolved_entries": 9,
+        "pins_checked": 0,
+        "known_advisory_matches": null
+      },
+      "errors": []
+    },
+    {
+      "repo": "miskibin/synkopa",
+      "url": "https://github.com/miskibin/synkopa",
+      "checked": "2026-12-29T17:23:07.942433+00:00",
+      "status": "Review required",
+      "notes": [
+        "No exact dependency versions checked; lockfiles and transitive dependencies are not covered."
+      ],
+      "checks": {
+        "license": "AGPL-3.0",
+        "last_push": "2026-12-29T17:21:51Z",
+        "archived": false,
+        "stars": 433,
+        "root_files": 30,
+        "security_policy_root": false,
+        "dependency_manifests": [
+          "Cargo.lock",
+          "Cargo.toml"
+        ],
+        "install_script_names": [],
+        "exact_pins_found": 0,
+        "unresolved_entries": 0,
+        "pins_checked": 0,
+        "known_advisory_matches": null
+      },
+      "errors": []
+    },
+    {
+      "repo": "powerdragonfire/platformio.mcp",
+      "url": "https://github.com/powerdragonfire/platformio.mcp",
+      "checked": "2026-12-29T17:23:07.942433+00:00",
+      "status": "Review required",
+      "notes": [
+        "No exact dependency versions checked; lockfiles and transitive dependencies are not covered."
+      ],
+      "checks": {
+        "license": "MIT",
+        "last_push": "2026-12-29T17:18:43Z",
+        "archived": false,
+        "stars": 11,
+        "root_files": 28,
+        "security_policy_root": true,
+        "dependency_manifests": [
+          "pyproject.toml",
+          "uv.lock"
+        ],
+        "install_script_names": [],
+        "exact_pins_found": 0,
+        "unresolved_entries": 0,
+        "pins_checked": 0,
+        "known_advisory_matches": null
+      },
+      "errors": []
+    },
+    {
+      "repo": "tisankanj/slop-check",
+      "url": "https://github.com/tisankanj/slop-check",
+      "checked": "2026-12-29T17:23:07.942433+00:00",
+      "status": "Review required",
+      "notes": [
+        "No exact dependency versions checked; lockfiles and transitive dependencies are not covered."
+      ],
+      "checks": {
+        "license": "MIT",
+        "last_push": "2026-12-29T17:17:57Z",
+        "archived": false,
+        "stars": 9,
+        "root_files": 20,
+        "security_policy_root": true,
         "dependency_manifests": [
           "package.json"
         ],
