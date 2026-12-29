@@ -1,6 +1,6 @@
 {
-  "updated": "2026-12-29T17:23:07.942433+00:00",
-  "eligible": 175,
+  "updated": "2026-12-29T23:45:39.483315+00:00",
+  "eligible": 179,
   "audits": [
     {
       "repo": "CodebuffAI/freebuff",
@@ -2630,17 +2630,17 @@
     {
       "repo": "ruodou233/free-token-eggs",
       "url": "https://github.com/ruodou233/free-token-eggs",
-      "checked": "2026-12-17T22:14:05.818936+00:00",
+      "checked": "2026-12-29T23:45:39.483315+00:00",
       "status": "Review required",
       "notes": [
         "No exact dependency versions checked; lockfiles and transitive dependencies are not covered."
       ],
       "checks": {
         "license": "MIT",
-        "last_push": "2026-12-17T18:12:11Z",
+        "last_push": "2026-12-27T22:32:03Z",
         "archived": false,
-        "stars": 11,
-        "root_files": 6,
+        "stars": 12,
+        "root_files": 8,
         "security_policy_root": false,
         "dependency_manifests": [],
         "install_script_names": [],
@@ -5472,17 +5472,17 @@
     {
       "repo": "app-vitals/shipwright",
       "url": "https://github.com/app-vitals/shipwright",
-      "checked": "2026-12-16T21:13:01.221610+00:00",
+      "checked": "2026-12-29T23:45:39.483315+00:00",
       "status": "Review required",
       "notes": [
         "Some dependency entries were outside the supported or bounded review."
       ],
       "checks": {
         "license": "MIT",
-        "last_push": "2026-12-16T21:07:44Z",
+        "last_push": "2026-12-29T23:45:39Z",
         "archived": false,
-        "stars": 18,
-        "root_files": 77,
+        "stars": 19,
+        "root_files": 87,
         "security_policy_root": true,
         "dependency_manifests": [
           "package.json"
@@ -6909,7 +6909,7 @@
     {
       "repo": "constellation-works/orbit",
       "url": "https://github.com/constellation-works/orbit",
-      "checked": "2026-11-29T07:40:22.699906+00:00",
+      "checked": "2026-12-29T23:45:39.483315+00:00",
       "status": "Review required",
       "notes": [
         "Review installer scripts before running them.",
@@ -6917,10 +6917,10 @@
       ],
       "checks": {
         "license": "MIT",
-        "last_push": "2026-11-29T07:39:40Z",
+        "last_push": "2026-12-29T23:42:01Z",
         "archived": false,
-        "stars": 24,
-        "root_files": 39,
+        "stars": 25,
+        "root_files": 43,
         "security_policy_root": true,
         "dependency_manifests": [
           "Cargo.lock",
@@ -16231,17 +16231,17 @@
     {
       "repo": "hebbianai/dure",
       "url": "https://github.com/hebbianai/dure",
-      "checked": "2026-12-17T17:57:31.952355+00:00",
+      "checked": "2026-12-29T23:45:39.483315+00:00",
       "status": "Review required",
       "notes": [
         "Some dependency entries were outside the supported or bounded review."
       ],
       "checks": {
         "license": "Apache-2.0",
-        "last_push": "2026-12-17T17:56:21Z",
+        "last_push": "2026-12-29T23:45:14Z",
         "archived": false,
-        "stars": 46,
-        "root_files": 46,
+        "stars": 47,
+        "root_files": 47,
         "security_policy_root": true,
         "dependency_manifests": [
           "package.json",
@@ -16249,9 +16249,9 @@
         ],
         "install_script_names": [],
         "npm_lifecycle_hooks": [],
-        "exact_pins_found": 11,
-        "unresolved_entries": 65,
-        "pins_checked": 11,
+        "exact_pins_found": 12,
+        "unresolved_entries": 63,
+        "pins_checked": 12,
         "known_advisory_matches": 0
       },
       "errors": []
@@ -25256,6 +25256,230 @@
         "unresolved_entries": 0,
         "pins_checked": 0,
         "known_advisory_matches": null
+      },
+      "errors": []
+    },
+    {
+      "repo": "githits-com/githits-cli",
+      "url": "https://github.com/githits-com/githits-cli",
+      "checked": "2026-12-29T23:45:39.483315+00:00",
+      "status": "Review required",
+      "notes": [
+        "npm install lifecycle hooks are declared; inspect before installation.",
+        "Some dependency entries were outside the supported or bounded review."
+      ],
+      "checks": {
+        "license": "Apache-2.0",
+        "last_push": "2026-12-29T23:42:04Z",
+        "archived": false,
+        "stars": 161,
+        "root_files": 55,
+        "security_policy_root": false,
+        "dependency_manifests": [
+          "Cargo.lock",
+          "Cargo.toml",
+          "package.json"
+        ],
+        "install_script_names": [],
+        "npm_lifecycle_hooks": [
+          "prepare"
+        ],
+        "exact_pins_found": 12,
+        "unresolved_entries": 15,
+        "pins_checked": 12,
+        "known_advisory_matches": 0
+      },
+      "errors": []
+    },
+    {
+      "repo": "clayrune-io/clayrune",
+      "url": "https://github.com/clayrune-io/clayrune",
+      "checked": "2026-12-29T23:45:39.483315+00:00",
+      "status": "Review required",
+      "notes": [
+        "No exact dependency versions checked; lockfiles and transitive dependencies are not covered.",
+        "Some dependency entries were outside the supported or bounded review."
+      ],
+      "checks": {
+        "license": "MIT",
+        "last_push": "2026-12-29T23:42:03Z",
+        "archived": false,
+        "stars": 23,
+        "root_files": 33,
+        "security_policy_root": true,
+        "dependency_manifests": [
+          "pyproject.toml",
+          "requirements.txt"
+        ],
+        "install_script_names": [],
+        "exact_pins_found": 0,
+        "unresolved_entries": 15,
+        "pins_checked": 0,
+        "known_advisory_matches": null
+      },
+      "errors": []
+    },
+    {
+      "repo": "LeoBernazzoli/co-op",
+      "url": "https://github.com/LeoBernazzoli/co-op",
+      "checked": "2026-12-29T23:45:39.483315+00:00",
+      "status": "Review required",
+      "notes": [
+        "No exact dependency versions checked; lockfiles and transitive dependencies are not covered.",
+        "Some dependency entries were outside the supported or bounded review."
+      ],
+      "checks": {
+        "license": "MIT",
+        "last_push": "2026-12-29T23:43:52Z",
+        "archived": false,
+        "stars": 542,
+        "root_files": 22,
+        "security_policy_root": false,
+        "dependency_manifests": [
+          "package-lock.json",
+          "package.json"
+        ],
+        "install_script_names": [],
+        "npm_lifecycle_hooks": [],
+        "exact_pins_found": 0,
+        "unresolved_entries": 12,
+        "pins_checked": 0,
+        "known_advisory_matches": null
+      },
+      "errors": []
+    },
+    {
+      "repo": "timharris707/modeldeck",
+      "url": "https://github.com/timharris707/modeldeck",
+      "checked": "2026-12-29T23:45:39.483315+00:00",
+      "status": "Review required",
+      "notes": [
+        "License needs manual review.",
+        "Some dependency entries were outside the supported or bounded review."
+      ],
+      "checks": {
+        "license": "NOASSERTION",
+        "last_push": "2026-12-29T23:41:48Z",
+        "archived": false,
+        "stars": 123,
+        "root_files": 36,
+        "security_policy_root": false,
+        "dependency_manifests": [
+          "package-lock.json",
+          "package.json"
+        ],
+        "install_script_names": [],
+        "npm_lifecycle_hooks": [],
+        "exact_pins_found": 1,
+        "unresolved_entries": 8,
+        "pins_checked": 1,
+        "known_advisory_matches": 0
+      },
+      "errors": []
+    },
+    {
+      "repo": "OpenOrangeAI/openorange",
+      "url": "https://github.com/OpenOrangeAI/openorange",
+      "checked": "2026-12-29T23:45:39.483315+00:00",
+      "status": "Review required",
+      "notes": [
+        "License needs manual review.",
+        "No exact dependency versions checked; lockfiles and transitive dependencies are not covered."
+      ],
+      "checks": {
+        "license": "NOASSERTION",
+        "last_push": "2026-12-29T23:44:37Z",
+        "archived": false,
+        "stars": 12,
+        "root_files": 12,
+        "security_policy_root": true,
+        "dependency_manifests": [
+          "pyproject.toml"
+        ],
+        "install_script_names": [],
+        "exact_pins_found": 0,
+        "unresolved_entries": 0,
+        "pins_checked": 0,
+        "known_advisory_matches": null
+      },
+      "errors": []
+    },
+    {
+      "repo": "eliorodr2104/CoCo",
+      "url": "https://github.com/eliorodr2104/CoCo",
+      "checked": "2026-12-29T23:45:39.483315+00:00",
+      "status": "Review required",
+      "notes": [
+        "No exact dependency versions checked; lockfiles and transitive dependencies are not covered."
+      ],
+      "checks": {
+        "license": "AGPL-3.0",
+        "last_push": "2026-12-29T23:40:11Z",
+        "archived": false,
+        "stars": 7,
+        "root_files": 14,
+        "security_policy_root": false,
+        "dependency_manifests": [],
+        "install_script_names": [],
+        "exact_pins_found": 0,
+        "unresolved_entries": 0,
+        "pins_checked": 0,
+        "known_advisory_matches": null
+      },
+      "errors": []
+    },
+    {
+      "repo": "mw00/project-maya",
+      "url": "https://github.com/mw00/project-maya",
+      "checked": "2026-12-29T23:45:39.483315+00:00",
+      "status": "Review required",
+      "notes": [
+        "Review installer scripts before running them.",
+        "No exact dependency versions checked; lockfiles and transitive dependencies are not covered."
+      ],
+      "checks": {
+        "license": "MIT",
+        "last_push": "2026-12-29T23:39:39Z",
+        "archived": false,
+        "stars": 4592,
+        "root_files": 40,
+        "security_policy_root": true,
+        "dependency_manifests": [],
+        "install_script_names": [
+          "setup.py",
+          "setup.sh"
+        ],
+        "exact_pins_found": 0,
+        "unresolved_entries": 0,
+        "pins_checked": 0,
+        "known_advisory_matches": null
+      },
+      "errors": []
+    },
+    {
+      "repo": "HiAi-gg/docsmint",
+      "url": "https://github.com/HiAi-gg/docsmint",
+      "checked": "2026-12-29T23:45:39.483315+00:00",
+      "status": "Review required",
+      "notes": [
+        "Some dependency entries were outside the supported or bounded review."
+      ],
+      "checks": {
+        "license": "Apache-2.0",
+        "last_push": "2026-12-29T23:39:58Z",
+        "archived": false,
+        "stars": 73,
+        "root_files": 39,
+        "security_policy_root": true,
+        "dependency_manifests": [
+          "package.json"
+        ],
+        "install_script_names": [],
+        "npm_lifecycle_hooks": [],
+        "exact_pins_found": 4,
+        "unresolved_entries": 3,
+        "pins_checked": 4,
+        "known_advisory_matches": 0
       },
       "errors": []
     }
