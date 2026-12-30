@@ -1,6 +1,6 @@
 {
-  "updated": "2026-12-30T06:46:43.577642+00:00",
-  "eligible": 180,
+  "updated": "2026-12-30T19:39:00.635432+00:00",
+  "eligible": 177,
   "audits": [
     {
       "repo": "CodebuffAI/freebuff",
@@ -25639,6 +25639,329 @@
         "install_script_names": [],
         "exact_pins_found": 0,
         "unresolved_entries": 0,
+        "pins_checked": 0,
+        "known_advisory_matches": null
+      },
+      "errors": []
+    },
+    {
+      "repo": "benmaster82/Pithos",
+      "url": "https://github.com/benmaster82/Pithos",
+      "checked": "2026-12-30T19:39:00.635432+00:00",
+      "status": "Review required",
+      "notes": [
+        "No exact dependency versions checked; lockfiles and transitive dependencies are not covered."
+      ],
+      "checks": {
+        "license": "MIT",
+        "last_push": "2026-12-30T19:34:23Z",
+        "archived": false,
+        "stars": 82,
+        "root_files": 19,
+        "security_policy_root": false,
+        "dependency_manifests": [],
+        "install_script_names": [],
+        "exact_pins_found": 0,
+        "unresolved_entries": 0,
+        "pins_checked": 0,
+        "known_advisory_matches": null
+      },
+      "errors": []
+    },
+    {
+      "repo": "beep-effect/beep-effect",
+      "url": "https://github.com/beep-effect/beep-effect",
+      "checked": "2026-12-30T19:39:00.635432+00:00",
+      "status": "Review required",
+      "notes": [
+        "npm install lifecycle hooks are declared; inspect before installation.",
+        "No exact dependency versions checked; lockfiles and transitive dependencies are not covered.",
+        "Some dependency entries were outside the supported or bounded review."
+      ],
+      "checks": {
+        "license": "Apache-2.0",
+        "last_push": "2026-12-30T19:36:52Z",
+        "archived": false,
+        "stars": 81,
+        "root_files": 80,
+        "security_policy_root": true,
+        "dependency_manifests": [
+          "package.json"
+        ],
+        "install_script_names": [],
+        "npm_lifecycle_hooks": [
+          "postinstall",
+          "prepare"
+        ],
+        "exact_pins_found": 0,
+        "unresolved_entries": 30,
+        "pins_checked": 0,
+        "known_advisory_matches": null
+      },
+      "errors": []
+    },
+    {
+      "repo": "polang233/Pigeon",
+      "url": "https://github.com/polang233/Pigeon",
+      "checked": "2026-12-30T19:39:00.635432+00:00",
+      "status": "Review required",
+      "notes": [
+        "No exact dependency versions checked; lockfiles and transitive dependencies are not covered."
+      ],
+      "checks": {
+        "license": "MIT",
+        "last_push": "2026-12-30T19:35:44Z",
+        "archived": false,
+        "stars": 14,
+        "root_files": 18,
+        "security_policy_root": false,
+        "dependency_manifests": [],
+        "install_script_names": [],
+        "exact_pins_found": 0,
+        "unresolved_entries": 0,
+        "pins_checked": 0,
+        "known_advisory_matches": null
+      },
+      "errors": []
+    },
+    {
+      "repo": "jx-0-rx/ATool",
+      "url": "https://github.com/jx-0-rx/ATool",
+      "checked": "2026-12-30T19:39:00.635432+00:00",
+      "status": "Review required",
+      "notes": [
+        "Review installer scripts before running them.",
+        "No exact dependency versions checked; lockfiles and transitive dependencies are not covered."
+      ],
+      "checks": {
+        "license": "MIT",
+        "last_push": "2026-12-30T19:35:45Z",
+        "archived": false,
+        "stars": 6,
+        "root_files": 19,
+        "security_policy_root": true,
+        "dependency_manifests": [],
+        "install_script_names": [
+          "install.mjs",
+          "install.ps1",
+          "install.sh"
+        ],
+        "exact_pins_found": 0,
+        "unresolved_entries": 0,
+        "pins_checked": 0,
+        "known_advisory_matches": null
+      },
+      "errors": []
+    },
+    {
+      "repo": "wondelai/skills",
+      "url": "https://github.com/wondelai/skills",
+      "checked": "2026-12-30T19:39:00.635432+00:00",
+      "status": "Review required",
+      "notes": [
+        "No exact dependency versions checked; lockfiles and transitive dependencies are not covered."
+      ],
+      "checks": {
+        "license": "MIT",
+        "last_push": "2026-12-30T19:35:27Z",
+        "archived": false,
+        "stars": 4782,
+        "root_files": 91,
+        "security_policy_root": true,
+        "dependency_manifests": [],
+        "install_script_names": [],
+        "exact_pins_found": 0,
+        "unresolved_entries": 0,
+        "pins_checked": 0,
+        "known_advisory_matches": null
+      },
+      "errors": []
+    },
+    {
+      "repo": "Kernel-Hunter/boost",
+      "url": "https://github.com/Kernel-Hunter/boost",
+      "checked": "2026-12-30T19:39:00.635432+00:00",
+      "status": "Review required",
+      "notes": [
+        "No exact dependency versions checked; lockfiles and transitive dependencies are not covered."
+      ],
+      "checks": {
+        "license": "GPL-3.0",
+        "last_push": "2026-12-30T19:38:37Z",
+        "archived": false,
+        "stars": 37,
+        "root_files": 24,
+        "security_policy_root": true,
+        "dependency_manifests": [],
+        "install_script_names": [],
+        "exact_pins_found": 0,
+        "unresolved_entries": 0,
+        "pins_checked": 0,
+        "known_advisory_matches": null
+      },
+      "errors": []
+    },
+    {
+      "repo": "amirtaherkhani/nestjs-skills",
+      "url": "https://github.com/amirtaherkhani/nestjs-skills",
+      "checked": "2026-12-30T19:39:00.635432+00:00",
+      "status": "Limited checks completed",
+      "notes": [],
+      "checks": {
+        "license": "Apache-2.0",
+        "last_push": "2026-12-30T19:35:21Z",
+        "archived": false,
+        "stars": 28,
+        "root_files": 20,
+        "security_policy_root": false,
+        "dependency_manifests": [
+          "package-lock.json",
+          "package.json"
+        ],
+        "install_script_names": [],
+        "npm_lifecycle_hooks": [],
+        "exact_pins_found": 12,
+        "unresolved_entries": 0,
+        "pins_checked": 12,
+        "known_advisory_matches": 0
+      },
+      "errors": []
+    },
+    {
+      "repo": "nexus-xyz/nexus",
+      "url": "https://github.com/nexus-xyz/nexus",
+      "checked": "2026-12-30T19:39:00.635432+00:00",
+      "status": "Limited checks completed",
+      "notes": [],
+      "checks": {
+        "license": "MIT",
+        "last_push": "2026-12-30T19:38:15Z",
+        "archived": false,
+        "stars": 24,
+        "root_files": 51,
+        "security_policy_root": true,
+        "dependency_manifests": [
+          "Cargo.lock",
+          "Cargo.toml",
+          "package-lock.json",
+          "package.json"
+        ],
+        "install_script_names": [],
+        "npm_lifecycle_hooks": [],
+        "exact_pins_found": 14,
+        "unresolved_entries": 0,
+        "pins_checked": 14,
+        "known_advisory_matches": 0
+      },
+      "errors": []
+    },
+    {
+      "repo": "goondocks-co/myco",
+      "url": "https://github.com/goondocks-co/myco",
+      "checked": "2026-12-30T19:39:00.635432+00:00",
+      "status": "Review required",
+      "notes": [
+        "Some dependency entries were outside the supported or bounded review."
+      ],
+      "checks": {
+        "license": "Apache-2.0",
+        "last_push": "2026-12-30T19:34:54Z",
+        "archived": false,
+        "stars": 18,
+        "root_files": 37,
+        "security_policy_root": false,
+        "dependency_manifests": [
+          "package-lock.json",
+          "package.json"
+        ],
+        "install_script_names": [],
+        "npm_lifecycle_hooks": [],
+        "exact_pins_found": 4,
+        "unresolved_entries": 33,
+        "pins_checked": 4,
+        "known_advisory_matches": 0
+      },
+      "errors": []
+    },
+    {
+      "repo": "GaryChen21/unbloat",
+      "url": "https://github.com/GaryChen21/unbloat",
+      "checked": "2026-12-30T19:39:00.635432+00:00",
+      "status": "Review required",
+      "notes": [
+        "No exact dependency versions checked; lockfiles and transitive dependencies are not covered."
+      ],
+      "checks": {
+        "license": "MIT",
+        "last_push": "2026-12-30T19:38:54Z",
+        "archived": false,
+        "stars": 18,
+        "root_files": 20,
+        "security_policy_root": true,
+        "dependency_manifests": [
+          "package.json",
+          "pyproject.toml"
+        ],
+        "install_script_names": [],
+        "npm_lifecycle_hooks": [],
+        "exact_pins_found": 0,
+        "unresolved_entries": 0,
+        "pins_checked": 0,
+        "known_advisory_matches": null
+      },
+      "errors": []
+    },
+    {
+      "repo": "arkavo-org/arkavo-edge",
+      "url": "https://github.com/arkavo-org/arkavo-edge",
+      "checked": "2026-12-30T19:39:00.635432+00:00",
+      "status": "Review required",
+      "notes": [
+        "No exact dependency versions checked; lockfiles and transitive dependencies are not covered."
+      ],
+      "checks": {
+        "license": "Apache-2.0",
+        "last_push": "2026-12-30T19:36:25Z",
+        "archived": false,
+        "stars": 13,
+        "root_files": 28,
+        "security_policy_root": true,
+        "dependency_manifests": [
+          "Cargo.lock",
+          "Cargo.toml"
+        ],
+        "install_script_names": [],
+        "exact_pins_found": 0,
+        "unresolved_entries": 0,
+        "pins_checked": 0,
+        "known_advisory_matches": null
+      },
+      "errors": []
+    },
+    {
+      "repo": "MajidAsghariTabrizi/free-best-router",
+      "url": "https://github.com/MajidAsghariTabrizi/free-best-router",
+      "checked": "2026-12-30T19:39:00.635432+00:00",
+      "status": "Review required",
+      "notes": [
+        "No exact dependency versions checked; lockfiles and transitive dependencies are not covered.",
+        "Some dependency entries were outside the supported or bounded review."
+      ],
+      "checks": {
+        "license": "MIT",
+        "last_push": "2026-12-30T19:36:22Z",
+        "archived": false,
+        "stars": 10,
+        "root_files": 18,
+        "security_policy_root": true,
+        "dependency_manifests": [
+          "package-lock.json",
+          "package.json"
+        ],
+        "install_script_names": [],
+        "npm_lifecycle_hooks": [],
+        "exact_pins_found": 0,
+        "unresolved_entries": 1,
         "pins_checked": 0,
         "known_advisory_matches": null
       },
