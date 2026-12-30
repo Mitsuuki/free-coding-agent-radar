@@ -1,6 +1,6 @@
 {
-  "updated": "2026-12-30T19:39:00.635432+00:00",
-  "eligible": 177,
+  "updated": "2026-12-30T23:44:54.151987+00:00",
+  "eligible": 180,
   "audits": [
     {
       "repo": "CodebuffAI/freebuff",
@@ -2269,18 +2269,18 @@
     {
       "repo": "kaiser-data/free-llm-proxy-router",
       "url": "https://github.com/kaiser-data/free-llm-proxy-router",
-      "checked": "2026-12-10T18:33:53.090719+00:00",
+      "checked": "2026-12-30T23:44:54.151987+00:00",
       "status": "Review required",
       "notes": [
         "No exact dependency versions checked; lockfiles and transitive dependencies are not covered."
       ],
       "checks": {
         "license": "MIT",
-        "last_push": "2026-12-09T23:11:53Z",
+        "last_push": "2026-12-30T23:39:49Z",
         "archived": false,
-        "stars": 33,
-        "root_files": 17,
-        "security_policy_root": false,
+        "stars": 50,
+        "root_files": 18,
+        "security_policy_root": true,
         "dependency_manifests": [
           "go.mod",
           "go.sum"
@@ -2881,7 +2881,7 @@
     {
       "repo": "agent-sh/computer-use-linux",
       "url": "https://github.com/agent-sh/computer-use-linux",
-      "checked": "2026-11-24T13:55:03.378325+00:00",
+      "checked": "2026-12-30T23:44:54.151987+00:00",
       "status": "Review required",
       "notes": [
         "Review installer scripts before running them.",
@@ -2890,10 +2890,10 @@
       ],
       "checks": {
         "license": "MIT",
-        "last_push": "2026-11-24T13:53:24Z",
+        "last_push": "2026-12-30T23:15:50Z",
         "archived": false,
-        "stars": 932,
-        "root_files": 25,
+        "stars": 1183,
+        "root_files": 26,
         "security_policy_root": true,
         "dependency_manifests": [
           "Cargo.lock",
@@ -12997,17 +12997,17 @@
     {
       "repo": "repowise-dev/repowise",
       "url": "https://github.com/repowise-dev/repowise",
-      "checked": "2026-12-10T18:33:53.090719+00:00",
+      "checked": "2026-12-30T23:44:54.151987+00:00",
       "status": "Review required",
       "notes": [
         "No exact dependency versions checked; lockfiles and transitive dependencies are not covered."
       ],
       "checks": {
         "license": "AGPL-3.0",
-        "last_push": "2026-12-10T18:27:50Z",
+        "last_push": "2026-12-30T23:43:44Z",
         "archived": false,
-        "stars": 8578,
-        "root_files": 32,
+        "stars": 8724,
+        "root_files": 33,
         "security_policy_root": false,
         "dependency_manifests": [
           "package-lock.json",
@@ -14042,15 +14042,15 @@
     {
       "repo": "gents-ai/gents",
       "url": "https://github.com/gents-ai/gents",
-      "checked": "2026-12-12T22:26:57.697843+00:00",
+      "checked": "2026-12-30T23:44:54.151987+00:00",
       "status": "Limited checks completed",
       "notes": [],
       "checks": {
         "license": "Apache-2.0",
-        "last_push": "2026-12-12T22:26:29Z",
+        "last_push": "2026-12-30T23:43:18Z",
         "archived": false,
-        "stars": 29,
-        "root_files": 27,
+        "stars": 33,
+        "root_files": 28,
         "security_policy_root": false,
         "dependency_manifests": [
           "Cargo.lock",
@@ -25962,6 +25962,221 @@
         "npm_lifecycle_hooks": [],
         "exact_pins_found": 0,
         "unresolved_entries": 1,
+        "pins_checked": 0,
+        "known_advisory_matches": null
+      },
+      "errors": []
+    },
+    {
+      "repo": "leepokai/Codync",
+      "url": "https://github.com/leepokai/Codync",
+      "checked": "2026-12-30T23:44:54.151987+00:00",
+      "status": "Review required",
+      "notes": [
+        "No exact dependency versions checked; lockfiles and transitive dependencies are not covered."
+      ],
+      "checks": {
+        "license": "Apache-2.0",
+        "last_push": "2026-12-30T23:40:15Z",
+        "archived": false,
+        "stars": 2935,
+        "root_files": 36,
+        "security_policy_root": true,
+        "dependency_manifests": [],
+        "install_script_names": [],
+        "exact_pins_found": 0,
+        "unresolved_entries": 0,
+        "pins_checked": 0,
+        "known_advisory_matches": null
+      },
+      "errors": []
+    },
+    {
+      "repo": "Looted/kibi",
+      "url": "https://github.com/Looted/kibi",
+      "checked": "2026-12-30T23:44:54.151987+00:00",
+      "status": "Review required",
+      "notes": [
+        "Some dependency entries were outside the supported or bounded review."
+      ],
+      "checks": {
+        "license": "AGPL-3.0",
+        "last_push": "2026-12-30T23:41:59Z",
+        "archived": false,
+        "stars": 15,
+        "root_files": 64,
+        "security_policy_root": true,
+        "dependency_manifests": [
+          "package.json"
+        ],
+        "install_script_names": [],
+        "npm_lifecycle_hooks": [],
+        "exact_pins_found": 2,
+        "unresolved_entries": 19,
+        "pins_checked": 2,
+        "known_advisory_matches": 0
+      },
+      "errors": []
+    },
+    {
+      "repo": "gokayfem/shader-skills",
+      "url": "https://github.com/gokayfem/shader-skills",
+      "checked": "2026-12-30T23:44:54.151987+00:00",
+      "status": "Review required",
+      "notes": [
+        "No exact dependency versions checked; lockfiles and transitive dependencies are not covered."
+      ],
+      "checks": {
+        "license": "MIT",
+        "last_push": "2026-12-30T23:40:36Z",
+        "archived": false,
+        "stars": 1614,
+        "root_files": 20,
+        "security_policy_root": false,
+        "dependency_manifests": [],
+        "install_script_names": [],
+        "exact_pins_found": 0,
+        "unresolved_entries": 0,
+        "pins_checked": 0,
+        "known_advisory_matches": null
+      },
+      "errors": []
+    },
+    {
+      "repo": "AgentlyLabs/OpenFactory",
+      "url": "https://github.com/AgentlyLabs/OpenFactory",
+      "checked": "2026-12-30T23:44:54.151987+00:00",
+      "status": "Review required",
+      "notes": [
+        "No exact dependency versions checked; lockfiles and transitive dependencies are not covered."
+      ],
+      "checks": {
+        "license": "MIT",
+        "last_push": "2026-12-30T23:43:47Z",
+        "archived": false,
+        "stars": 1341,
+        "root_files": 32,
+        "security_policy_root": true,
+        "dependency_manifests": [
+          "package.json"
+        ],
+        "install_script_names": [],
+        "npm_lifecycle_hooks": [],
+        "exact_pins_found": 0,
+        "unresolved_entries": 0,
+        "pins_checked": 0,
+        "known_advisory_matches": null
+      },
+      "errors": []
+    },
+    {
+      "repo": "gokayfem/image-to-sculpt",
+      "url": "https://github.com/gokayfem/image-to-sculpt",
+      "checked": "2026-12-30T23:44:54.151987+00:00",
+      "status": "Review required",
+      "notes": [
+        "No exact dependency versions checked; lockfiles and transitive dependencies are not covered.",
+        "Some dependency entries were outside the supported or bounded review."
+      ],
+      "checks": {
+        "license": "MIT",
+        "last_push": "2026-12-30T23:42:43Z",
+        "archived": false,
+        "stars": 751,
+        "root_files": 16,
+        "security_policy_root": false,
+        "dependency_manifests": [
+          "requirements.txt"
+        ],
+        "install_script_names": [],
+        "exact_pins_found": 0,
+        "unresolved_entries": 6,
+        "pins_checked": 0,
+        "known_advisory_matches": null
+      },
+      "errors": []
+    },
+    {
+      "repo": "Codara-Solutions/codara-studio",
+      "url": "https://github.com/Codara-Solutions/codara-studio",
+      "checked": "2026-12-30T23:44:54.151987+00:00",
+      "status": "Review required",
+      "notes": [
+        "npm install lifecycle hooks are declared; inspect before installation.",
+        "Some dependency entries were outside the supported or bounded review."
+      ],
+      "checks": {
+        "license": "MIT",
+        "last_push": "2026-12-30T23:41:01Z",
+        "archived": false,
+        "stars": 98,
+        "root_files": 36,
+        "security_policy_root": true,
+        "dependency_manifests": [
+          "package-lock.json",
+          "package.json"
+        ],
+        "install_script_names": [],
+        "npm_lifecycle_hooks": [
+          "postinstall",
+          "prepare"
+        ],
+        "exact_pins_found": 14,
+        "unresolved_entries": 71,
+        "pins_checked": 14,
+        "known_advisory_matches": 0
+      },
+      "errors": []
+    },
+    {
+      "repo": "DingPei1995/ARPES-viewer",
+      "url": "https://github.com/DingPei1995/ARPES-viewer",
+      "checked": "2026-12-30T23:44:54.151987+00:00",
+      "status": "Review required",
+      "notes": [
+        "License needs manual review.",
+        "No exact dependency versions checked; lockfiles and transitive dependencies are not covered."
+      ],
+      "checks": {
+        "license": "NOASSERTION",
+        "last_push": "2026-12-30T23:41:38Z",
+        "archived": false,
+        "stars": 19,
+        "root_files": 19,
+        "security_policy_root": false,
+        "dependency_manifests": [
+          "pyproject.toml"
+        ],
+        "install_script_names": [],
+        "exact_pins_found": 0,
+        "unresolved_entries": 0,
+        "pins_checked": 0,
+        "known_advisory_matches": null
+      },
+      "errors": []
+    },
+    {
+      "repo": "lukedj78/dev-flow",
+      "url": "https://github.com/lukedj78/dev-flow",
+      "checked": "2026-12-30T23:44:54.151987+00:00",
+      "status": "Review required",
+      "notes": [
+        "Review installer scripts before running them.",
+        "No exact dependency versions checked; lockfiles and transitive dependencies are not covered."
+      ],
+      "checks": {
+        "license": "MIT",
+        "last_push": "2026-12-30T23:05:16Z",
+        "archived": false,
+        "stars": 6,
+        "root_files": 87,
+        "security_policy_root": false,
+        "dependency_manifests": [],
+        "install_script_names": [
+          "install.sh"
+        ],
+        "exact_pins_found": 0,
+        "unresolved_entries": 0,
         "pins_checked": 0,
         "known_advisory_matches": null
       },
