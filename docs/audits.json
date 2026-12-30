@@ -1,6 +1,6 @@
 {
-  "updated": "2026-12-29T23:45:39.483315+00:00",
-  "eligible": 179,
+  "updated": "2026-12-30T06:46:43.577642+00:00",
+  "eligible": 180,
   "audits": [
     {
       "repo": "CodebuffAI/freebuff",
@@ -100,7 +100,7 @@
     {
       "repo": "backnotprop/plannotator",
       "url": "https://github.com/backnotprop/plannotator",
-      "checked": "2026-12-18T05:35:43.952828+00:00",
+      "checked": "2026-12-30T06:46:43.577642+00:00",
       "status": "Review required",
       "notes": [
         "npm install lifecycle hooks are declared; inspect before installation.",
@@ -108,9 +108,9 @@
       ],
       "checks": {
         "license": "Apache-2.0",
-        "last_push": "2026-12-18T05:28:39Z",
+        "last_push": "2026-12-30T05:51:48Z",
         "archived": false,
-        "stars": 17543,
+        "stars": 17903,
         "root_files": 35,
         "security_policy_root": true,
         "dependency_manifests": [
@@ -5869,7 +5869,7 @@
     {
       "repo": "AFK-surf/monoid",
       "url": "https://github.com/AFK-surf/monoid",
-      "checked": "2026-12-17T22:14:05.818936+00:00",
+      "checked": "2026-12-30T06:46:43.577642+00:00",
       "status": "Review required",
       "notes": [
         "npm install lifecycle hooks are declared; inspect before installation.",
@@ -5878,9 +5878,9 @@
       ],
       "checks": {
         "license": "MIT",
-        "last_push": "2026-12-17T22:10:03Z",
+        "last_push": "2026-12-30T06:46:25Z",
         "archived": false,
-        "stars": 95,
+        "stars": 172,
         "root_files": 33,
         "security_policy_root": true,
         "dependency_manifests": [
@@ -6247,7 +6247,7 @@
     {
       "repo": "QAInsights/awesome-ai-tools",
       "url": "https://github.com/QAInsights/awesome-ai-tools",
-      "checked": "2026-12-17T22:14:05.818936+00:00",
+      "checked": "2026-12-30T06:46:43.577642+00:00",
       "status": "Review required",
       "notes": [
         "License needs manual review.",
@@ -6256,9 +6256,9 @@
       ],
       "checks": {
         "license": "Not detected",
-        "last_push": "2026-12-17T19:21:26Z",
+        "last_push": "2026-12-30T05:14:45Z",
         "archived": false,
-        "stars": 38,
+        "stars": 42,
         "root_files": 27,
         "security_policy_root": false,
         "dependency_manifests": [
@@ -6365,19 +6365,18 @@
     {
       "repo": "poe-platform/poe-code",
       "url": "https://github.com/poe-platform/poe-code",
-      "checked": "2026-12-17T22:14:05.818936+00:00",
+      "checked": "2026-12-30T06:46:43.577642+00:00",
       "status": "Review required",
       "notes": [
         "npm install lifecycle hooks are declared; inspect before installation.",
-        "Published advisories match one or more checked dependency versions; review upgrades before use.",
         "Some dependency entries were outside the supported or bounded review."
       ],
       "checks": {
         "license": "MIT",
-        "last_push": "2026-12-17T22:12:55Z",
+        "last_push": "2026-12-30T06:44:08Z",
         "archived": false,
-        "stars": 102,
-        "root_files": 37,
+        "stars": 103,
+        "root_files": 34,
         "security_policy_root": false,
         "dependency_manifests": [
           "package-lock.json",
@@ -6387,10 +6386,10 @@
         "npm_lifecycle_hooks": [
           "prepare"
         ],
-        "exact_pins_found": 34,
-        "unresolved_entries": 347,
-        "pins_checked": 34,
-        "known_advisory_matches": 1
+        "exact_pins_found": 13,
+        "unresolved_entries": 320,
+        "pins_checked": 13,
+        "known_advisory_matches": 0
       },
       "errors": []
     },
@@ -16675,19 +16674,18 @@
     {
       "repo": "yanstd888/9routerx",
       "url": "https://github.com/yanstd888/9routerx",
-      "checked": "2026-12-18T12:58:43.399506+00:00",
+      "checked": "2026-12-30T06:46:43.577642+00:00",
       "status": "Review required",
       "notes": [
-        "License needs manual review.",
         "Review installer scripts before running them.",
         "No exact dependency versions checked; lockfiles and transitive dependencies are not covered."
       ],
       "checks": {
-        "license": "NOASSERTION",
-        "last_push": "2026-12-18T12:55:59Z",
+        "license": "MIT",
+        "last_push": "2026-12-29T21:40:33Z",
         "archived": false,
-        "stars": 387,
-        "root_files": 44,
+        "stars": 430,
+        "root_files": 47,
         "security_policy_root": true,
         "dependency_manifests": [
           "go.mod",
@@ -16811,7 +16809,7 @@
     {
       "repo": "Leonxlnx/taste-skill",
       "url": "https://github.com/Leonxlnx/taste-skill",
-      "checked": "2026-12-18T12:58:43.399506+00:00",
+      "checked": "2026-12-30T06:46:43.577642+00:00",
       "status": "Review required",
       "notes": [
         "Review installer scripts before running them.",
@@ -16819,9 +16817,9 @@
       ],
       "checks": {
         "license": "MIT",
-        "last_push": "2026-12-18T12:57:47Z",
+        "last_push": "2026-12-28T16:57:34Z",
         "archived": false,
-        "stars": 130770,
+        "stars": 135136,
         "root_files": 21,
         "security_policy_root": true,
         "dependency_manifests": [],
@@ -25480,6 +25478,169 @@
         "unresolved_entries": 3,
         "pins_checked": 4,
         "known_advisory_matches": 0
+      },
+      "errors": []
+    },
+    {
+      "repo": "l0ng-ai/openidea",
+      "url": "https://github.com/l0ng-ai/openidea",
+      "checked": "2026-12-30T06:46:43.577642+00:00",
+      "status": "Review required",
+      "notes": [
+        "Some dependency entries were outside the supported or bounded review."
+      ],
+      "checks": {
+        "license": "Apache-2.0",
+        "last_push": "2026-12-30T06:46:41Z",
+        "archived": false,
+        "stars": 17992,
+        "root_files": 62,
+        "security_policy_root": true,
+        "dependency_manifests": [
+          "Cargo.lock",
+          "Cargo.toml",
+          "package.json",
+          "pnpm-lock.yaml"
+        ],
+        "install_script_names": [],
+        "npm_lifecycle_hooks": [],
+        "exact_pins_found": 13,
+        "unresolved_entries": 75,
+        "pins_checked": 13,
+        "known_advisory_matches": 0
+      },
+      "errors": []
+    },
+    {
+      "repo": "velo4705/awesome-free-byok-models",
+      "url": "https://github.com/velo4705/awesome-free-byok-models",
+      "checked": "2026-12-30T06:46:43.577642+00:00",
+      "status": "Review required",
+      "notes": [
+        "No exact dependency versions checked; lockfiles and transitive dependencies are not covered."
+      ],
+      "checks": {
+        "license": "CC0-1.0",
+        "last_push": "2026-12-30T06:44:34Z",
+        "archived": false,
+        "stars": 113,
+        "root_files": 6,
+        "security_policy_root": false,
+        "dependency_manifests": [],
+        "install_script_names": [],
+        "exact_pins_found": 0,
+        "unresolved_entries": 0,
+        "pins_checked": 0,
+        "known_advisory_matches": null
+      },
+      "errors": []
+    },
+    {
+      "repo": "alphaXiv/OpenResearch",
+      "url": "https://github.com/alphaXiv/OpenResearch",
+      "checked": "2026-12-30T06:46:43.577642+00:00",
+      "status": "Limited checks completed",
+      "notes": [],
+      "checks": {
+        "license": "MIT",
+        "last_push": "2026-12-30T06:43:19Z",
+        "archived": false,
+        "stars": 9556,
+        "root_files": 28,
+        "security_policy_root": false,
+        "dependency_manifests": [
+          "Cargo.lock",
+          "Cargo.toml",
+          "package.json",
+          "pnpm-lock.yaml"
+        ],
+        "install_script_names": [],
+        "npm_lifecycle_hooks": [],
+        "exact_pins_found": 4,
+        "unresolved_entries": 0,
+        "pins_checked": 4,
+        "known_advisory_matches": 0
+      },
+      "errors": []
+    },
+    {
+      "repo": "wandercom/pact",
+      "url": "https://github.com/wandercom/pact",
+      "checked": "2026-12-30T06:46:43.577642+00:00",
+      "status": "Review required",
+      "notes": [
+        "No exact dependency versions checked; lockfiles and transitive dependencies are not covered."
+      ],
+      "checks": {
+        "license": "MIT",
+        "last_push": "2026-12-30T06:45:13Z",
+        "archived": false,
+        "stars": 170,
+        "root_files": 34,
+        "security_policy_root": false,
+        "dependency_manifests": [
+          "pyproject.toml"
+        ],
+        "install_script_names": [],
+        "exact_pins_found": 0,
+        "unresolved_entries": 0,
+        "pins_checked": 0,
+        "known_advisory_matches": null
+      },
+      "errors": []
+    },
+    {
+      "repo": "zhexusun10/pi-n",
+      "url": "https://github.com/zhexusun10/pi-n",
+      "checked": "2026-12-30T06:46:43.577642+00:00",
+      "status": "Review required",
+      "notes": [
+        "npm install lifecycle hooks are declared; inspect before installation.",
+        "Some dependency entries were outside the supported or bounded review."
+      ],
+      "checks": {
+        "license": "MIT",
+        "last_push": "2026-12-30T06:44:23Z",
+        "archived": false,
+        "stars": 19,
+        "root_files": 34,
+        "security_policy_root": true,
+        "dependency_manifests": [
+          "package-lock.json",
+          "package.json"
+        ],
+        "install_script_names": [],
+        "npm_lifecycle_hooks": [
+          "postinstall"
+        ],
+        "exact_pins_found": 25,
+        "unresolved_entries": 20,
+        "pins_checked": 25,
+        "known_advisory_matches": 0
+      },
+      "errors": []
+    },
+    {
+      "repo": "1mocat/RedCodeAgent",
+      "url": "https://github.com/1mocat/RedCodeAgent",
+      "checked": "2026-12-30T06:46:43.577642+00:00",
+      "status": "Review required",
+      "notes": [
+        "No exact dependency versions checked; lockfiles and transitive dependencies are not covered."
+      ],
+      "checks": {
+        "license": "MIT",
+        "last_push": "2026-12-30T06:44:02Z",
+        "archived": false,
+        "stars": 16,
+        "root_files": 9,
+        "security_policy_root": false,
+        "dependency_manifests": [],
+        "install_script_names": [],
+        "exact_pins_found": 0,
+        "unresolved_entries": 0,
+        "pins_checked": 0,
+        "known_advisory_matches": null
       },
       "errors": []
     }
