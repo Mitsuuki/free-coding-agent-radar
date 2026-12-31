@@ -1,6 +1,6 @@
 {
-  "updated": "2026-12-31T17:19:46.901782+00:00",
-  "eligible": 184,
+  "updated": "2026-12-31T23:42:37.653606+00:00",
+  "eligible": 185,
   "audits": [
     {
       "repo": "CodebuffAI/freebuff",
@@ -239,16 +239,16 @@
     {
       "repo": "Graphify-Labs/graphify",
       "url": "https://github.com/Graphify-Labs/graphify",
-      "checked": "2026-12-19T17:11:02.328204+00:00",
+      "checked": "2026-12-31T23:42:37.653606+00:00",
       "status": "Review required",
       "notes": [
         "No exact dependency versions checked; lockfiles and transitive dependencies are not covered."
       ],
       "checks": {
         "license": "Apache-2.0",
-        "last_push": "2026-12-18T09:30:57Z",
+        "last_push": "2026-12-30T18:31:34Z",
         "archived": false,
-        "stars": 162708,
+        "stars": 167562,
         "root_files": 34,
         "security_policy_root": true,
         "dependency_manifests": [
@@ -266,7 +266,7 @@
     {
       "repo": "alibaba/open-code-review",
       "url": "https://github.com/alibaba/open-code-review",
-      "checked": "2026-12-19T21:27:53.963269+00:00",
+      "checked": "2026-12-31T23:42:37.653606+00:00",
       "status": "Review required",
       "notes": [
         "Review installer scripts before running them.",
@@ -274,9 +274,9 @@
       ],
       "checks": {
         "license": "Apache-2.0",
-        "last_push": "2026-12-19T14:20:04Z",
+        "last_push": "2026-12-31T14:10:29Z",
         "archived": false,
-        "stars": 59674,
+        "stars": 62439,
         "root_files": 39,
         "security_policy_root": false,
         "dependency_manifests": [
@@ -4087,15 +4087,15 @@
     {
       "repo": "jazzenchen/agent-hud-open",
       "url": "https://github.com/jazzenchen/agent-hud-open",
-      "checked": "2026-12-19T21:27:53.963269+00:00",
+      "checked": "2026-12-31T23:42:37.653606+00:00",
       "status": "Limited checks completed",
       "notes": [],
       "checks": {
         "license": "Apache-2.0",
-        "last_push": "2026-12-19T21:25:36Z",
+        "last_push": "2026-12-31T18:00:54Z",
         "archived": false,
-        "stars": 1550,
-        "root_files": 22,
+        "stars": 2550,
+        "root_files": 32,
         "security_policy_root": false,
         "dependency_manifests": [
           "Cargo.lock",
@@ -17570,7 +17570,7 @@
     {
       "repo": "vastsa/PI-Desktop",
       "url": "https://github.com/vastsa/PI-Desktop",
-      "checked": "2026-12-19T09:24:18.933378+00:00",
+      "checked": "2026-12-31T23:42:37.653606+00:00",
       "status": "Review required",
       "notes": [
         "No exact dependency versions checked; lockfiles and transitive dependencies are not covered.",
@@ -17578,10 +17578,10 @@
       ],
       "checks": {
         "license": "LGPL-3.0",
-        "last_push": "2026-12-19T09:21:26Z",
+        "last_push": "2026-12-31T19:28:26Z",
         "archived": false,
-        "stars": 8641,
-        "root_files": 32,
+        "stars": 8836,
+        "root_files": 31,
         "security_policy_root": true,
         "dependency_manifests": [
           "Cargo.lock",
@@ -17684,7 +17684,7 @@
     {
       "repo": "codecast-sh/codecast",
       "url": "https://github.com/codecast-sh/codecast",
-      "checked": "2026-12-19T09:24:18.933378+00:00",
+      "checked": "2026-12-31T23:42:37.653606+00:00",
       "status": "Review required",
       "notes": [
         "npm install lifecycle hooks are declared; inspect before installation.",
@@ -17693,10 +17693,10 @@
       ],
       "checks": {
         "license": "MIT",
-        "last_push": "2026-12-19T09:24:03Z",
+        "last_push": "2026-12-31T23:38:50Z",
         "archived": false,
-        "stars": 56,
-        "root_files": 47,
+        "stars": 59,
+        "root_files": 44,
         "security_policy_root": false,
         "dependency_manifests": [
           "package.json"
@@ -26541,6 +26541,197 @@
           "pyproject.toml",
           "uv.lock"
         ],
+        "install_script_names": [],
+        "exact_pins_found": 0,
+        "unresolved_entries": 0,
+        "pins_checked": 0,
+        "known_advisory_matches": null
+      },
+      "errors": []
+    },
+    {
+      "repo": "Vinix24/vnx-orchestration",
+      "url": "https://github.com/Vinix24/vnx-orchestration",
+      "checked": "2026-12-31T23:42:37.653606+00:00",
+      "status": "Review required",
+      "notes": [
+        "Review installer scripts before running them.",
+        "No exact dependency versions checked; lockfiles and transitive dependencies are not covered.",
+        "Some dependency entries were outside the supported or bounded review."
+      ],
+      "checks": {
+        "license": "MIT",
+        "last_push": "2026-12-31T23:37:17Z",
+        "archived": false,
+        "stars": 65,
+        "root_files": 44,
+        "security_policy_root": true,
+        "dependency_manifests": [
+          "pyproject.toml",
+          "requirements.txt",
+          "uv.lock"
+        ],
+        "install_script_names": [
+          "install.sh"
+        ],
+        "exact_pins_found": 0,
+        "unresolved_entries": 5,
+        "pins_checked": 0,
+        "known_advisory_matches": null
+      },
+      "errors": []
+    },
+    {
+      "repo": "Astrivya/memnoth",
+      "url": "https://github.com/Astrivya/memnoth",
+      "checked": "2026-12-31T23:42:37.653606+00:00",
+      "status": "Review required",
+      "notes": [
+        "No exact dependency versions checked; lockfiles and transitive dependencies are not covered."
+      ],
+      "checks": {
+        "license": "Apache-2.0",
+        "last_push": "2026-12-31T23:35:36Z",
+        "archived": false,
+        "stars": 26,
+        "root_files": 34,
+        "security_policy_root": true,
+        "dependency_manifests": [
+          "Cargo.lock",
+          "Cargo.toml"
+        ],
+        "install_script_names": [],
+        "exact_pins_found": 0,
+        "unresolved_entries": 0,
+        "pins_checked": 0,
+        "known_advisory_matches": null
+      },
+      "errors": []
+    },
+    {
+      "repo": "tninja/ai-code-interface.el",
+      "url": "https://github.com/tninja/ai-code-interface.el",
+      "checked": "2026-12-31T23:42:37.653606+00:00",
+      "status": "Review required",
+      "notes": [
+        "No exact dependency versions checked; lockfiles and transitive dependencies are not covered."
+      ],
+      "checks": {
+        "license": "Apache-2.0",
+        "last_push": "2026-12-31T23:40:49Z",
+        "archived": false,
+        "stars": 313,
+        "root_files": 102,
+        "security_policy_root": false,
+        "dependency_manifests": [],
+        "install_script_names": [],
+        "exact_pins_found": 0,
+        "unresolved_entries": 0,
+        "pins_checked": 0,
+        "known_advisory_matches": null
+      },
+      "errors": []
+    },
+    {
+      "repo": "DariuszNewecki/CORE",
+      "url": "https://github.com/DariuszNewecki/CORE",
+      "checked": "2026-12-31T23:42:37.653606+00:00",
+      "status": "Review required",
+      "notes": [
+        "No exact dependency versions checked; lockfiles and transitive dependencies are not covered."
+      ],
+      "checks": {
+        "license": "MIT",
+        "last_push": "2026-12-31T23:39:50Z",
+        "archived": false,
+        "stars": 39,
+        "root_files": 33,
+        "security_policy_root": true,
+        "dependency_manifests": [
+          "poetry.lock",
+          "pyproject.toml"
+        ],
+        "install_script_names": [],
+        "exact_pins_found": 0,
+        "unresolved_entries": 0,
+        "pins_checked": 0,
+        "known_advisory_matches": null
+      },
+      "errors": []
+    },
+    {
+      "repo": "razzant/claudexor",
+      "url": "https://github.com/razzant/claudexor",
+      "checked": "2026-12-31T23:42:37.653606+00:00",
+      "status": "Review required",
+      "notes": [
+        "No exact dependency versions checked; lockfiles and transitive dependencies are not covered.",
+        "Some dependency entries were outside the supported or bounded review."
+      ],
+      "checks": {
+        "license": "MIT",
+        "last_push": "2026-12-31T23:36:18Z",
+        "archived": false,
+        "stars": 552,
+        "root_files": 38,
+        "security_policy_root": true,
+        "dependency_manifests": [
+          "package.json",
+          "pnpm-lock.yaml"
+        ],
+        "install_script_names": [],
+        "npm_lifecycle_hooks": [],
+        "exact_pins_found": 0,
+        "unresolved_entries": 14,
+        "pins_checked": 0,
+        "known_advisory_matches": null
+      },
+      "errors": []
+    },
+    {
+      "repo": "AksharP5/cohall",
+      "url": "https://github.com/AksharP5/cohall",
+      "checked": "2026-12-31T23:42:37.653606+00:00",
+      "status": "Review required",
+      "notes": [
+        "No exact dependency versions checked; lockfiles and transitive dependencies are not covered.",
+        "Some dependency entries were outside the supported or bounded review."
+      ],
+      "checks": {
+        "license": "MIT",
+        "last_push": "2026-12-31T23:39:40Z",
+        "archived": false,
+        "stars": 31,
+        "root_files": 22,
+        "security_policy_root": false,
+        "dependency_manifests": [
+          "package.json"
+        ],
+        "install_script_names": [],
+        "npm_lifecycle_hooks": [],
+        "exact_pins_found": 0,
+        "unresolved_entries": 13,
+        "pins_checked": 0,
+        "known_advisory_matches": null
+      },
+      "errors": []
+    },
+    {
+      "repo": "foisalislambd/all-ai-provider-list",
+      "url": "https://github.com/foisalislambd/all-ai-provider-list",
+      "checked": "2026-12-31T23:42:37.653606+00:00",
+      "status": "Review required",
+      "notes": [
+        "No exact dependency versions checked; lockfiles and transitive dependencies are not covered."
+      ],
+      "checks": {
+        "license": "MIT",
+        "last_push": "2026-12-31T23:34:24Z",
+        "archived": false,
+        "stars": 15,
+        "root_files": 11,
+        "security_policy_root": false,
+        "dependency_manifests": [],
         "install_script_names": [],
         "exact_pins_found": 0,
         "unresolved_entries": 0,
