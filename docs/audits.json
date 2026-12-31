@@ -1,6 +1,6 @@
 {
-  "updated": "2026-12-31T06:45:29.874808+00:00",
-  "eligible": 180,
+  "updated": "2026-12-31T17:19:46.901782+00:00",
+  "eligible": 184,
   "audits": [
     {
       "repo": "CodebuffAI/freebuff",
@@ -130,16 +130,16 @@
     {
       "repo": "wanderingstan/vibeconf-app",
       "url": "https://github.com/wanderingstan/vibeconf-app",
-      "checked": "2026-12-19T00:39:22.078534+00:00",
+      "checked": "2026-12-31T17:19:46.901782+00:00",
       "status": "Review required",
       "notes": [
         "No exact dependency versions checked; lockfiles and transitive dependencies are not covered."
       ],
       "checks": {
         "license": "MIT",
-        "last_push": "2026-12-18T22:50:55Z",
+        "last_push": "2026-12-29T19:02:50Z",
         "archived": false,
-        "stars": 48,
+        "stars": 53,
         "root_files": 19,
         "security_policy_root": false,
         "dependency_manifests": [
@@ -158,15 +158,15 @@
     {
       "repo": "elie222/rakazo",
       "url": "https://github.com/elie222/rakazo",
-      "checked": "2026-12-19T00:39:22.078534+00:00",
+      "checked": "2026-12-31T17:19:46.901782+00:00",
       "status": "Limited checks completed",
       "notes": [],
       "checks": {
         "license": "Apache-2.0",
-        "last_push": "2026-12-18T23:56:16Z",
+        "last_push": "2026-12-31T17:19:08Z",
         "archived": false,
-        "stars": 12097,
-        "root_files": 50,
+        "stars": 12917,
+        "root_files": 51,
         "security_policy_root": true,
         "dependency_manifests": [
           "package.json",
@@ -174,9 +174,9 @@
         ],
         "install_script_names": [],
         "npm_lifecycle_hooks": [],
-        "exact_pins_found": 13,
+        "exact_pins_found": 16,
         "unresolved_entries": 0,
-        "pins_checked": 13,
+        "pins_checked": 16,
         "known_advisory_matches": 0
       },
       "errors": []
@@ -184,17 +184,17 @@
     {
       "repo": "yetone/magpie",
       "url": "https://github.com/yetone/magpie",
-      "checked": "2026-12-19T00:39:22.078534+00:00",
+      "checked": "2026-12-31T17:19:46.901782+00:00",
       "status": "Review required",
       "notes": [
         "No exact dependency versions checked; lockfiles and transitive dependencies are not covered."
       ],
       "checks": {
         "license": "MIT",
-        "last_push": "2026-12-19T00:30:43Z",
+        "last_push": "2026-12-31T17:13:54Z",
         "archived": false,
-        "stars": 50230,
-        "root_files": 27,
+        "stars": 54000,
+        "root_files": 32,
         "security_policy_root": false,
         "dependency_manifests": [
           "go.mod",
@@ -211,7 +211,7 @@
     {
       "repo": "Tencent/WeKnora",
       "url": "https://github.com/Tencent/WeKnora",
-      "checked": "2026-12-19T00:39:22.078534+00:00",
+      "checked": "2026-12-31T17:19:46.901782+00:00",
       "status": "Review required",
       "notes": [
         "License needs manual review.",
@@ -219,9 +219,9 @@
       ],
       "checks": {
         "license": "NOASSERTION",
-        "last_push": "2026-12-18T10:17:46Z",
+        "last_push": "2026-12-31T10:39:47Z",
         "archived": false,
-        "stars": 39687,
+        "stars": 40393,
         "root_files": 50,
         "security_policy_root": true,
         "dependency_manifests": [
@@ -17006,7 +17006,7 @@
     {
       "repo": "dcostenco/prism-coder",
       "url": "https://github.com/dcostenco/prism-coder",
-      "checked": "2026-12-18T19:49:53.984266+00:00",
+      "checked": "2026-12-31T17:19:46.901782+00:00",
       "status": "Review required",
       "notes": [
         "npm install lifecycle hooks are declared; inspect before installation.",
@@ -17014,7 +17014,7 @@
       ],
       "checks": {
         "license": "Apache-2.0",
-        "last_push": "2026-12-18T19:46:20Z",
+        "last_push": "2026-12-30T17:56:48Z",
         "archived": false,
         "stars": 156,
         "root_files": 56,
@@ -17037,17 +17037,17 @@
     {
       "repo": "ldbumble/taskuary",
       "url": "https://github.com/ldbumble/taskuary",
-      "checked": "2026-12-18T19:49:53.984266+00:00",
+      "checked": "2026-12-31T17:19:46.901782+00:00",
       "status": "Review required",
       "notes": [
         "No exact dependency versions checked; lockfiles and transitive dependencies are not covered."
       ],
       "checks": {
-        "license": "MIT",
-        "last_push": "2026-12-18T19:49:10Z",
+        "license": "AGPL-3.0",
+        "last_push": "2026-12-31T16:54:27Z",
         "archived": false,
-        "stars": 159,
-        "root_files": 33,
+        "stars": 162,
+        "root_files": 35,
         "security_policy_root": true,
         "dependency_manifests": [
           "pyproject.toml"
@@ -17365,7 +17365,7 @@
     {
       "repo": "cloudrift-ai/emmy",
       "url": "https://github.com/cloudrift-ai/emmy",
-      "checked": "2026-12-19T00:39:22.078534+00:00",
+      "checked": "2026-12-31T17:19:46.901782+00:00",
       "status": "Review required",
       "notes": [
         "No exact dependency versions checked; lockfiles and transitive dependencies are not covered.",
@@ -17373,10 +17373,10 @@
       ],
       "checks": {
         "license": "Apache-2.0",
-        "last_push": "2026-12-19T00:34:26Z",
+        "last_push": "2026-12-31T17:17:16Z",
         "archived": false,
-        "stars": 134,
-        "root_files": 36,
+        "stars": 136,
+        "root_files": 37,
         "security_policy_root": false,
         "dependency_manifests": [
           "Cargo.lock",
@@ -26407,6 +26407,140 @@
         "root_files": 13,
         "security_policy_root": false,
         "dependency_manifests": [],
+        "install_script_names": [],
+        "exact_pins_found": 0,
+        "unresolved_entries": 0,
+        "pins_checked": 0,
+        "known_advisory_matches": null
+      },
+      "errors": []
+    },
+    {
+      "repo": "KnockOutEZ/wigolo",
+      "url": "https://github.com/KnockOutEZ/wigolo",
+      "checked": "2026-12-31T17:19:46.901782+00:00",
+      "status": "Review required",
+      "notes": [
+        "License needs manual review.",
+        "Published advisories match one or more checked dependency versions; review upgrades before use.",
+        "Some dependency entries were outside the supported or bounded review."
+      ],
+      "checks": {
+        "license": "NOASSERTION",
+        "last_push": "2026-12-31T17:19:39Z",
+        "archived": false,
+        "stars": 5758,
+        "root_files": 42,
+        "security_policy_root": true,
+        "dependency_manifests": [
+          "package-lock.json",
+          "package.json"
+        ],
+        "install_script_names": [],
+        "npm_lifecycle_hooks": [],
+        "exact_pins_found": 7,
+        "unresolved_entries": 39,
+        "pins_checked": 7,
+        "known_advisory_matches": 1
+      },
+      "errors": []
+    },
+    {
+      "repo": "ivp5/ds4-m1",
+      "url": "https://github.com/ivp5/ds4-m1",
+      "checked": "2026-12-31T17:19:46.901782+00:00",
+      "status": "Review required",
+      "notes": [
+        "No exact dependency versions checked; lockfiles and transitive dependencies are not covered."
+      ],
+      "checks": {
+        "license": "MIT",
+        "last_push": "2026-12-31T17:17:07Z",
+        "archived": false,
+        "stars": 9,
+        "root_files": 93,
+        "security_policy_root": false,
+        "dependency_manifests": [],
+        "install_script_names": [],
+        "exact_pins_found": 0,
+        "unresolved_entries": 0,
+        "pins_checked": 0,
+        "known_advisory_matches": null
+      },
+      "errors": []
+    },
+    {
+      "repo": "benjilx/cli-kit",
+      "url": "https://github.com/benjilx/cli-kit",
+      "checked": "2026-12-31T17:19:46.901782+00:00",
+      "status": "Review required",
+      "notes": [
+        "No exact dependency versions checked; lockfiles and transitive dependencies are not covered."
+      ],
+      "checks": {
+        "license": "MIT",
+        "last_push": "2026-12-31T17:16:28Z",
+        "archived": false,
+        "stars": 293,
+        "root_files": 95,
+        "security_policy_root": false,
+        "dependency_manifests": [
+          "Cargo.toml",
+          "package.json",
+          "pyproject.toml"
+        ],
+        "install_script_names": [],
+        "npm_lifecycle_hooks": [],
+        "exact_pins_found": 0,
+        "unresolved_entries": 0,
+        "pins_checked": 0,
+        "known_advisory_matches": null
+      },
+      "errors": []
+    },
+    {
+      "repo": "MichelKerkmeester/skilled_harness_spec-driven-agent-loops",
+      "url": "https://github.com/MichelKerkmeester/skilled_harness_spec-driven-agent-loops",
+      "checked": "2026-12-31T17:19:46.901782+00:00",
+      "status": "Review required",
+      "notes": [
+        "No exact dependency versions checked; lockfiles and transitive dependencies are not covered."
+      ],
+      "checks": {
+        "license": "MIT",
+        "last_push": "2026-12-31T17:16:11Z",
+        "archived": false,
+        "stars": 41,
+        "root_files": 23,
+        "security_policy_root": true,
+        "dependency_manifests": [],
+        "install_script_names": [],
+        "exact_pins_found": 0,
+        "unresolved_entries": 0,
+        "pins_checked": 0,
+        "known_advisory_matches": null
+      },
+      "errors": []
+    },
+    {
+      "repo": "Tideseed/eptr2",
+      "url": "https://github.com/Tideseed/eptr2",
+      "checked": "2026-12-31T17:19:46.901782+00:00",
+      "status": "Review required",
+      "notes": [
+        "No exact dependency versions checked; lockfiles and transitive dependencies are not covered."
+      ],
+      "checks": {
+        "license": "Apache-2.0",
+        "last_push": "2026-12-31T17:18:50Z",
+        "archived": false,
+        "stars": 40,
+        "root_files": 28,
+        "security_policy_root": false,
+        "dependency_manifests": [
+          "pyproject.toml",
+          "uv.lock"
+        ],
         "install_script_names": [],
         "exact_pins_found": 0,
         "unresolved_entries": 0,
