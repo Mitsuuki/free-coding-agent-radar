@@ -1,5 +1,5 @@
 {
-  "updated": "2026-12-30T23:44:54.151987+00:00",
+  "updated": "2026-12-31T06:45:29.874808+00:00",
   "eligible": 180,
   "audits": [
     {
@@ -1497,18 +1497,18 @@
     {
       "repo": "reylosql/reylo",
       "url": "https://github.com/reylosql/reylo",
-      "checked": "2026-12-13T13:35:29.607314+00:00",
+      "checked": "2026-12-31T06:45:29.874808+00:00",
       "status": "Review required",
       "notes": [
         "Some dependency entries were outside the supported or bounded review."
       ],
       "checks": {
         "license": "MIT",
-        "last_push": "2026-12-13T04:22:29Z",
+        "last_push": "2026-12-31T06:15:16Z",
         "archived": false,
-        "stars": 1947,
-        "root_files": 33,
-        "security_policy_root": false,
+        "stars": 2140,
+        "root_files": 36,
+        "security_policy_root": true,
         "dependency_manifests": [
           "Cargo.lock",
           "Cargo.toml",
@@ -1517,9 +1517,9 @@
         ],
         "install_script_names": [],
         "npm_lifecycle_hooks": [],
-        "exact_pins_found": 14,
-        "unresolved_entries": 3,
-        "pins_checked": 14,
+        "exact_pins_found": 17,
+        "unresolved_entries": 5,
+        "pins_checked": 17,
         "known_advisory_matches": 0
       },
       "errors": []
@@ -14700,16 +14700,16 @@
     {
       "repo": "komako-workshop/stringers",
       "url": "https://github.com/komako-workshop/stringers",
-      "checked": "2026-12-15T02:07:05.883272+00:00",
+      "checked": "2026-12-31T06:45:29.874808+00:00",
       "status": "Review required",
       "notes": [
         "No exact dependency versions checked; lockfiles and transitive dependencies are not covered."
       ],
       "checks": {
         "license": "MIT",
-        "last_push": "2026-12-15T01:59:14Z",
+        "last_push": "2026-12-31T06:39:40Z",
         "archived": false,
-        "stars": 1253,
+        "stars": 2662,
         "root_files": 13,
         "security_policy_root": false,
         "dependency_manifests": [],
@@ -16370,17 +16370,18 @@
     {
       "repo": "erp-mafia/accounted",
       "url": "https://github.com/erp-mafia/accounted",
-      "checked": "2026-12-17T22:14:05.818936+00:00",
+      "checked": "2026-12-31T06:45:29.874808+00:00",
       "status": "Review required",
       "notes": [
+        "Published advisories match one or more checked dependency versions; review upgrades before use.",
         "Some dependency entries were outside the supported or bounded review."
       ],
       "checks": {
         "license": "AGPL-3.0",
-        "last_push": "2026-12-17T22:08:41Z",
+        "last_push": "2026-12-31T03:47:25Z",
         "archived": false,
-        "stars": 529,
-        "root_files": 40,
+        "stars": 549,
+        "root_files": 41,
         "security_policy_root": false,
         "dependency_manifests": [
           "package-lock.json",
@@ -16391,7 +16392,7 @@
         "exact_pins_found": 17,
         "unresolved_entries": 64,
         "pins_checked": 17,
-        "known_advisory_matches": 0
+        "known_advisory_matches": 1
       },
       "errors": []
     },
@@ -16836,7 +16837,7 @@
     {
       "repo": "deepcoldy/botmux",
       "url": "https://github.com/deepcoldy/botmux",
-      "checked": "2026-12-18T12:58:43.399506+00:00",
+      "checked": "2026-12-31T06:45:29.874808+00:00",
       "status": "Review required",
       "notes": [
         "Review installer scripts before running them.",
@@ -16845,10 +16846,10 @@
       ],
       "checks": {
         "license": "MIT",
-        "last_push": "2026-12-18T12:58:32Z",
+        "last_push": "2026-12-31T06:44:13Z",
         "archived": false,
-        "stars": 2457,
-        "root_files": 33,
+        "stars": 2576,
+        "root_files": 35,
         "security_policy_root": true,
         "dependency_manifests": [
           "package.json"
@@ -16860,9 +16861,9 @@
           "postinstall",
           "prepare"
         ],
-        "exact_pins_found": 10,
+        "exact_pins_found": 9,
         "unresolved_entries": 36,
-        "pins_checked": 10,
+        "pins_checked": 9,
         "known_advisory_matches": 0
       },
       "errors": []
@@ -26175,6 +26176,238 @@
         "install_script_names": [
           "install.sh"
         ],
+        "exact_pins_found": 0,
+        "unresolved_entries": 0,
+        "pins_checked": 0,
+        "known_advisory_matches": null
+      },
+      "errors": []
+    },
+    {
+      "repo": "kwakseongjae/oh-my-design",
+      "url": "https://github.com/kwakseongjae/oh-my-design",
+      "checked": "2026-12-31T06:45:29.874808+00:00",
+      "status": "Review required",
+      "notes": [
+        "npm install lifecycle hooks are declared; inspect before installation.",
+        "Published advisories match one or more checked dependency versions; review upgrades before use.",
+        "Some dependency entries were outside the supported or bounded review."
+      ],
+      "checks": {
+        "license": "MIT",
+        "last_push": "2026-12-31T06:43:19Z",
+        "archived": false,
+        "stars": 696,
+        "root_files": 42,
+        "security_policy_root": false,
+        "dependency_manifests": [
+          "package-lock.json",
+          "package.json"
+        ],
+        "install_script_names": [],
+        "npm_lifecycle_hooks": [
+          "postinstall",
+          "prepare"
+        ],
+        "exact_pins_found": 3,
+        "unresolved_entries": 8,
+        "pins_checked": 3,
+        "known_advisory_matches": 1
+      },
+      "errors": []
+    },
+    {
+      "repo": "mirabase/mirabase",
+      "url": "https://github.com/mirabase/mirabase",
+      "checked": "2026-12-31T06:45:29.874808+00:00",
+      "status": "Review required",
+      "notes": [
+        "Some dependency entries were outside the supported or bounded review."
+      ],
+      "checks": {
+        "license": "Apache-2.0",
+        "last_push": "2026-12-31T06:40:31Z",
+        "archived": false,
+        "stars": 2164,
+        "root_files": 40,
+        "security_policy_root": true,
+        "dependency_manifests": [
+          "package.json",
+          "pnpm-lock.yaml"
+        ],
+        "install_script_names": [],
+        "npm_lifecycle_hooks": [],
+        "exact_pins_found": 1,
+        "unresolved_entries": 4,
+        "pins_checked": 1,
+        "known_advisory_matches": 0
+      },
+      "errors": []
+    },
+    {
+      "repo": "modelstudioai/cli",
+      "url": "https://github.com/modelstudioai/cli",
+      "checked": "2026-12-31T06:45:29.874808+00:00",
+      "status": "Review required",
+      "notes": [
+        "Review installer scripts before running them.",
+        "npm install lifecycle hooks are declared; inspect before installation.",
+        "No exact dependency versions checked; lockfiles and transitive dependencies are not covered.",
+        "Some dependency entries were outside the supported or bounded review."
+      ],
+      "checks": {
+        "license": "Apache-2.0",
+        "last_push": "2026-12-31T06:42:51Z",
+        "archived": false,
+        "stars": 393,
+        "root_files": 28,
+        "security_policy_root": false,
+        "dependency_manifests": [
+          "package.json",
+          "pnpm-lock.yaml"
+        ],
+        "install_script_names": [
+          "INSTALL.md"
+        ],
+        "npm_lifecycle_hooks": [
+          "prepare"
+        ],
+        "exact_pins_found": 0,
+        "unresolved_entries": 4,
+        "pins_checked": 0,
+        "known_advisory_matches": null
+      },
+      "errors": []
+    },
+    {
+      "repo": "Sstobo/bloodlathe",
+      "url": "https://github.com/Sstobo/bloodlathe",
+      "checked": "2026-12-31T06:45:29.874808+00:00",
+      "status": "Review required",
+      "notes": [
+        "No exact dependency versions checked; lockfiles and transitive dependencies are not covered."
+      ],
+      "checks": {
+        "license": "MIT",
+        "last_push": "2026-12-31T06:43:16Z",
+        "archived": false,
+        "stars": 25,
+        "root_files": 23,
+        "security_policy_root": false,
+        "dependency_manifests": [],
+        "install_script_names": [],
+        "exact_pins_found": 0,
+        "unresolved_entries": 0,
+        "pins_checked": 0,
+        "known_advisory_matches": null
+      },
+      "errors": []
+    },
+    {
+      "repo": "icetomoyo/KodaX",
+      "url": "https://github.com/icetomoyo/KodaX",
+      "checked": "2026-12-31T06:45:29.874808+00:00",
+      "status": "Review required",
+      "notes": [
+        "License needs manual review.",
+        "Published advisories match one or more checked dependency versions; review upgrades before use.",
+        "Some dependency entries were outside the supported or bounded review."
+      ],
+      "checks": {
+        "license": "NOASSERTION",
+        "last_push": "2026-12-31T06:44:47Z",
+        "archived": false,
+        "stars": 18,
+        "root_files": 34,
+        "security_policy_root": false,
+        "dependency_manifests": [
+          "package-lock.json",
+          "package.json"
+        ],
+        "install_script_names": [],
+        "npm_lifecycle_hooks": [],
+        "exact_pins_found": 22,
+        "unresolved_entries": 47,
+        "pins_checked": 22,
+        "known_advisory_matches": 3
+      },
+      "errors": []
+    },
+    {
+      "repo": "agegr/pi-web",
+      "url": "https://github.com/agegr/pi-web",
+      "checked": "2026-12-31T06:45:29.874808+00:00",
+      "status": "Review required",
+      "notes": [
+        "npm install lifecycle hooks are declared; inspect before installation.",
+        "Some dependency entries were outside the supported or bounded review."
+      ],
+      "checks": {
+        "license": "MIT",
+        "last_push": "2026-12-31T06:44:05Z",
+        "archived": false,
+        "stars": 9908,
+        "root_files": 35,
+        "security_policy_root": false,
+        "dependency_manifests": [
+          "package-lock.json",
+          "package.json"
+        ],
+        "install_script_names": [],
+        "npm_lifecycle_hooks": [
+          "postinstall"
+        ],
+        "exact_pins_found": 20,
+        "unresolved_entries": 32,
+        "pins_checked": 20,
+        "known_advisory_matches": 0
+      },
+      "errors": []
+    },
+    {
+      "repo": "saigontechnology/AgentCrew",
+      "url": "https://github.com/saigontechnology/AgentCrew",
+      "checked": "2026-12-31T06:45:29.874808+00:00",
+      "status": "Review required",
+      "notes": [
+        "No exact dependency versions checked; lockfiles and transitive dependencies are not covered."
+      ],
+      "checks": {
+        "license": "Apache-2.0",
+        "last_push": "2026-12-31T06:41:21Z",
+        "archived": false,
+        "stars": 228,
+        "root_files": 27,
+        "security_policy_root": false,
+        "dependency_manifests": [
+          "pyproject.toml",
+          "uv.lock"
+        ],
+        "install_script_names": [],
+        "exact_pins_found": 0,
+        "unresolved_entries": 0,
+        "pins_checked": 0,
+        "known_advisory_matches": null
+      },
+      "errors": []
+    },
+    {
+      "repo": "youngjunning/joystack",
+      "url": "https://github.com/youngjunning/joystack",
+      "checked": "2026-12-31T06:45:29.874808+00:00",
+      "status": "Review required",
+      "notes": [
+        "No exact dependency versions checked; lockfiles and transitive dependencies are not covered."
+      ],
+      "checks": {
+        "license": "MIT",
+        "last_push": "2026-12-31T06:43:37Z",
+        "archived": false,
+        "stars": 128,
+        "root_files": 13,
+        "security_policy_root": false,
+        "dependency_manifests": [],
+        "install_script_names": [],
         "exact_pins_found": 0,
         "unresolved_entries": 0,
         "pins_checked": 0,
