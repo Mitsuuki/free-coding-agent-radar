@@ -1,8 +1,8 @@
 {
-  "updated": "2027-01-01T17:35:07.839855+00:00",
+  "updated": "2027-01-01T23:50:15.550138+00:00",
   "feeds": {
     "Remote OK": {
-      "last_attempt": "2027-01-01T17:35:07.839855+00:00",
+      "last_attempt": "2027-01-01T23:50:15.550138+00:00",
       "jobs": [
         {
           "title": "Registered Dietitian",
@@ -131,11 +131,11 @@
           "kind": ""
         }
       ],
-      "last_success": "2027-01-01T17:35:07.839855+00:00",
+      "last_success": "2027-01-01T23:50:15.550138+00:00",
       "error": null
     },
     "Remotive": {
-      "last_attempt": "2027-01-01T17:35:07.839855+00:00",
+      "last_attempt": "2027-01-01T23:50:15.550138+00:00",
       "jobs": [
         {
           "title": "Remote Office Assistant",
@@ -178,23 +178,9 @@
           "posted": "2026-12-05T15:00:35",
           "salary": "$25k - $35k",
           "kind": "full_time"
-        },
-        {
-          "title": "Freelance Copywriter",
-          "company": "Coalition Technologies ",
-          "url": "https://remotive.com/remote-jobs/writing/freelance-copywriter-1749306",
-          "source": "Remotive",
-          "location": "Worldwide",
-          "eligibility": "Potential PH match",
-          "categories": [
-            "Data & research"
-          ],
-          "posted": "2026-12-02T20:02:27",
-          "salary": "$20k -$35k",
-          "kind": "freelance"
         }
       ],
-      "last_success": "2027-01-01T17:35:07.839855+00:00",
+      "last_success": "2027-01-01T23:50:15.550138+00:00",
       "error": null
     }
   },
@@ -240,20 +226,6 @@
       "posted": "2026-12-11T20:18:13",
       "salary": "$35,3k- $52k",
       "kind": "full_time"
-    },
-    {
-      "title": "Freelance Copywriter",
-      "company": "Coalition Technologies ",
-      "url": "https://remotive.com/remote-jobs/writing/freelance-copywriter-1749306",
-      "source": "Remotive",
-      "location": "Worldwide",
-      "eligibility": "Potential PH match",
-      "categories": [
-        "Data & research"
-      ],
-      "posted": "2026-12-02T20:02:27",
-      "salary": "$20k -$35k",
-      "kind": "freelance"
     },
     {
       "title": "Founding Software Engineer",
