@@ -1,8 +1,8 @@
 {
-  "updated": "2027-01-01T07:11:52.677682+00:00",
+  "updated": "2027-01-01T17:35:07.839855+00:00",
   "feeds": {
     "Remote OK": {
-      "last_attempt": "2027-01-01T07:11:52.677682+00:00",
+      "last_attempt": "2027-01-01T17:35:07.839855+00:00",
       "jobs": [
         {
           "title": "Registered Dietitian",
@@ -131,11 +131,11 @@
           "kind": ""
         }
       ],
-      "last_success": "2027-01-01T07:11:52.677682+00:00",
+      "last_success": "2027-01-01T17:35:07.839855+00:00",
       "error": null
     },
     "Remotive": {
-      "last_attempt": "2027-01-01T07:11:52.677682+00:00",
+      "last_attempt": "2027-01-01T17:35:07.839855+00:00",
       "jobs": [
         {
           "title": "Remote Office Assistant",
@@ -194,7 +194,7 @@
           "kind": "freelance"
         }
       ],
-      "last_success": "2027-01-01T07:11:52.677682+00:00",
+      "last_success": "2027-01-01T17:35:07.839855+00:00",
       "error": null
     }
   },

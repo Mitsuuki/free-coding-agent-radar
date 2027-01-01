@@ -1,6 +1,6 @@
 {
-  "updated": "2027-01-01T07:11:49.450746+00:00",
-  "eligible": 184,
+  "updated": "2027-01-01T17:35:04.525097+00:00",
+  "eligible": 187,
   "audits": [
     {
       "repo": "CodebuffAI/freebuff",
@@ -2036,16 +2036,16 @@
     {
       "repo": "earendil-works/pi",
       "url": "https://github.com/earendil-works/pi",
-      "checked": "2026-12-17T10:02:32.457143+00:00",
+      "checked": "2027-01-01T17:35:04.525097+00:00",
       "status": "Review required",
       "notes": [
         "npm install lifecycle hooks are declared; inspect before installation."
       ],
       "checks": {
         "license": "MIT",
-        "last_push": "2026-12-17T09:59:39Z",
+        "last_push": "2027-01-01T17:31:14Z",
         "archived": false,
-        "stars": 127482,
+        "stars": 131041,
         "root_files": 30,
         "security_policy_root": true,
         "dependency_manifests": [
@@ -7874,7 +7874,7 @@
     {
       "repo": "garrytan/gstack",
       "url": "https://github.com/garrytan/gstack",
-      "checked": "2026-12-20T19:23:56.403524+00:00",
+      "checked": "2027-01-01T17:35:04.525097+00:00",
       "status": "Review required",
       "notes": [
         "Review installer scripts before running them.",
@@ -7882,10 +7882,10 @@
       ],
       "checks": {
         "license": "MIT",
-        "last_push": "2026-12-20T19:08:41Z",
+        "last_push": "2027-01-01T17:31:03Z",
         "archived": false,
-        "stars": 145117,
-        "root_files": 131,
+        "stars": 146780,
+        "root_files": 129,
         "security_policy_root": true,
         "dependency_manifests": [
           "package.json"
@@ -7896,7 +7896,7 @@
         ],
         "npm_lifecycle_hooks": [],
         "exact_pins_found": 6,
-        "unresolved_entries": 12,
+        "unresolved_entries": 11,
         "pins_checked": 6,
         "known_advisory_matches": 0
       },
@@ -13269,17 +13269,17 @@
     {
       "repo": "vawe-hq/vawe",
       "url": "https://github.com/vawe-hq/vawe",
-      "checked": "2026-12-11T10:56:42.032632+00:00",
+      "checked": "2027-01-01T17:35:04.525097+00:00",
       "status": "Review required",
       "notes": [
         "npm install lifecycle hooks are declared; inspect before installation."
       ],
       "checks": {
         "license": "Apache-2.0",
-        "last_push": "2026-12-11T10:53:57Z",
+        "last_push": "2027-01-01T17:34:40Z",
         "archived": false,
-        "stars": 26,
-        "root_files": 54,
+        "stars": 29,
+        "root_files": 56,
         "security_policy_root": false,
         "dependency_manifests": [
           "package-lock.json",
@@ -13289,9 +13289,9 @@
         "npm_lifecycle_hooks": [
           "postinstall"
         ],
-        "exact_pins_found": 8,
+        "exact_pins_found": 5,
         "unresolved_entries": 0,
-        "pins_checked": 8,
+        "pins_checked": 5,
         "known_advisory_matches": 0
       },
       "errors": []
@@ -26965,6 +26965,247 @@
           "go.mod",
           "go.sum"
         ],
+        "install_script_names": [],
+        "exact_pins_found": 0,
+        "unresolved_entries": 0,
+        "pins_checked": 0,
+        "known_advisory_matches": null
+      },
+      "errors": []
+    },
+    {
+      "repo": "sherman-yang/nvidia-nim-model-finder",
+      "url": "https://github.com/sherman-yang/nvidia-nim-model-finder",
+      "checked": "2027-01-01T17:35:04.525097+00:00",
+      "status": "Review required",
+      "notes": [
+        "No exact dependency versions checked; lockfiles and transitive dependencies are not covered.",
+        "Some dependency entries were outside the supported or bounded review."
+      ],
+      "checks": {
+        "license": "MIT",
+        "last_push": "2027-01-01T08:31:51Z",
+        "archived": false,
+        "stars": 19,
+        "root_files": 26,
+        "security_policy_root": true,
+        "dependency_manifests": [
+          "package-lock.json",
+          "package.json"
+        ],
+        "install_script_names": [],
+        "npm_lifecycle_hooks": [],
+        "exact_pins_found": 0,
+        "unresolved_entries": 2,
+        "pins_checked": 0,
+        "known_advisory_matches": null
+      },
+      "errors": []
+    },
+    {
+      "repo": "dragonked2/alphacode",
+      "url": "https://github.com/dragonked2/alphacode",
+      "checked": "2027-01-01T17:35:04.525097+00:00",
+      "status": "Review required",
+      "notes": [
+        "No exact dependency versions checked; lockfiles and transitive dependencies are not covered."
+      ],
+      "checks": {
+        "license": "MIT",
+        "last_push": "2027-01-01T17:29:36Z",
+        "archived": false,
+        "stars": 809,
+        "root_files": 31,
+        "security_policy_root": true,
+        "dependency_manifests": [
+          "Cargo.lock",
+          "Cargo.toml"
+        ],
+        "install_script_names": [],
+        "exact_pins_found": 0,
+        "unresolved_entries": 0,
+        "pins_checked": 0,
+        "known_advisory_matches": null
+      },
+      "errors": []
+    },
+    {
+      "repo": "Link2theWorld/Myntra",
+      "url": "https://github.com/Link2theWorld/Myntra",
+      "checked": "2027-01-01T17:35:04.525097+00:00",
+      "status": "Review required",
+      "notes": [
+        "No exact dependency versions checked; lockfiles and transitive dependencies are not covered."
+      ],
+      "checks": {
+        "license": "GPL-3.0",
+        "last_push": "2027-01-01T17:33:25Z",
+        "archived": false,
+        "stars": 462,
+        "root_files": 53,
+        "security_policy_root": true,
+        "dependency_manifests": [],
+        "install_script_names": [],
+        "exact_pins_found": 0,
+        "unresolved_entries": 0,
+        "pins_checked": 0,
+        "known_advisory_matches": null
+      },
+      "errors": []
+    },
+    {
+      "repo": "zou172866/Antigravity-agy-dart",
+      "url": "https://github.com/zou172866/Antigravity-agy-dart",
+      "checked": "2027-01-01T17:35:04.525097+00:00",
+      "status": "Review required",
+      "notes": [
+        "Review installer scripts before running them.",
+        "No exact dependency versions checked; lockfiles and transitive dependencies are not covered."
+      ],
+      "checks": {
+        "license": "MIT",
+        "last_push": "2027-01-01T17:33:53Z",
+        "archived": false,
+        "stars": 455,
+        "root_files": 43,
+        "security_policy_root": true,
+        "dependency_manifests": [
+          "go.mod",
+          "go.sum"
+        ],
+        "install_script_names": [
+          "install.ps1",
+          "install.sh"
+        ],
+        "exact_pins_found": 0,
+        "unresolved_entries": 0,
+        "pins_checked": 0,
+        "known_advisory_matches": null
+      },
+      "errors": []
+    },
+    {
+      "repo": "bartan34/yardmaster",
+      "url": "https://github.com/bartan34/yardmaster",
+      "checked": "2027-01-01T17:35:04.525097+00:00",
+      "status": "Review required",
+      "notes": [
+        "No exact dependency versions checked; lockfiles and transitive dependencies are not covered."
+      ],
+      "checks": {
+        "license": "MIT",
+        "last_push": "2027-01-01T17:33:14Z",
+        "archived": false,
+        "stars": 125,
+        "root_files": 24,
+        "security_policy_root": true,
+        "dependency_manifests": [
+          "Cargo.lock",
+          "Cargo.toml"
+        ],
+        "install_script_names": [],
+        "exact_pins_found": 0,
+        "unresolved_entries": 0,
+        "pins_checked": 0,
+        "known_advisory_matches": null
+      },
+      "errors": []
+    },
+    {
+      "repo": "evgeny-golubev/raptorpack",
+      "url": "https://github.com/evgeny-golubev/raptorpack",
+      "checked": "2027-01-01T17:35:04.525097+00:00",
+      "status": "Review required",
+      "notes": [
+        "License needs manual review.",
+        "No exact dependency versions checked; lockfiles and transitive dependencies are not covered."
+      ],
+      "checks": {
+        "license": "NOASSERTION",
+        "last_push": "2027-01-01T17:32:12Z",
+        "archived": false,
+        "stars": 111,
+        "root_files": 21,
+        "security_policy_root": false,
+        "dependency_manifests": [
+          "go.mod",
+          "go.sum"
+        ],
+        "install_script_names": [],
+        "exact_pins_found": 0,
+        "unresolved_entries": 0,
+        "pins_checked": 0,
+        "known_advisory_matches": null
+      },
+      "errors": []
+    },
+    {
+      "repo": "codepawl/marrow",
+      "url": "https://github.com/codepawl/marrow",
+      "checked": "2027-01-01T17:35:04.525097+00:00",
+      "status": "Review required",
+      "notes": [
+        "No exact dependency versions checked; lockfiles and transitive dependencies are not covered."
+      ],
+      "checks": {
+        "license": "MIT",
+        "last_push": "2027-01-01T17:33:23Z",
+        "archived": false,
+        "stars": 57,
+        "root_files": 27,
+        "security_policy_root": true,
+        "dependency_manifests": [],
+        "install_script_names": [],
+        "exact_pins_found": 0,
+        "unresolved_entries": 0,
+        "pins_checked": 0,
+        "known_advisory_matches": null
+      },
+      "errors": []
+    },
+    {
+      "repo": "wnzai/magpie-rust",
+      "url": "https://github.com/wnzai/magpie-rust",
+      "checked": "2027-01-01T17:35:04.525097+00:00",
+      "status": "Review required",
+      "notes": [
+        "No exact dependency versions checked; lockfiles and transitive dependencies are not covered."
+      ],
+      "checks": {
+        "license": "MIT",
+        "last_push": "2027-01-01T17:29:15Z",
+        "archived": false,
+        "stars": 50,
+        "root_files": 31,
+        "security_policy_root": true,
+        "dependency_manifests": [
+          "Cargo.lock",
+          "Cargo.toml"
+        ],
+        "install_script_names": [],
+        "exact_pins_found": 0,
+        "unresolved_entries": 0,
+        "pins_checked": 0,
+        "known_advisory_matches": null
+      },
+      "errors": []
+    },
+    {
+      "repo": "NewLifeX/NewLife.AI",
+      "url": "https://github.com/NewLifeX/NewLife.AI",
+      "checked": "2027-01-01T17:35:04.525097+00:00",
+      "status": "Review required",
+      "notes": [
+        "No exact dependency versions checked; lockfiles and transitive dependencies are not covered."
+      ],
+      "checks": {
+        "license": "MIT",
+        "last_push": "2027-01-01T17:33:58Z",
+        "archived": false,
+        "stars": 25,
+        "root_files": 45,
+        "security_policy_root": false,
+        "dependency_manifests": [],
         "install_script_names": [],
         "exact_pins_found": 0,
         "unresolved_entries": 0,
