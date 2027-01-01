@@ -1,6 +1,6 @@
 {
-  "updated": "2026-12-31T23:42:37.653606+00:00",
-  "eligible": 185,
+  "updated": "2027-01-01T07:11:49.450746+00:00",
+  "eligible": 184,
   "audits": [
     {
       "repo": "CodebuffAI/freebuff",
@@ -301,7 +301,7 @@
     {
       "repo": "jordan-gibbs/hyperresearch",
       "url": "https://github.com/jordan-gibbs/hyperresearch",
-      "checked": "2026-12-20T19:23:56.403524+00:00",
+      "checked": "2027-01-01T07:11:49.450746+00:00",
       "status": "Review required",
       "notes": [
         "No exact dependency versions checked; lockfiles and transitive dependencies are not covered."
@@ -310,7 +310,7 @@
         "license": "MIT",
         "last_push": "2026-12-08T19:05:10Z",
         "archived": false,
-        "stars": 5427,
+        "stars": 5608,
         "root_files": 17,
         "security_policy_root": false,
         "dependency_manifests": [
@@ -327,16 +327,16 @@
     {
       "repo": "mvalentsev/awesome-free-ai-coding",
       "url": "https://github.com/mvalentsev/awesome-free-ai-coding",
-      "checked": "2026-12-20T19:23:56.403524+00:00",
+      "checked": "2027-01-01T07:11:49.450746+00:00",
       "status": "Review required",
       "notes": [
         "No exact dependency versions checked; lockfiles and transitive dependencies are not covered."
       ],
       "checks": {
         "license": "MIT",
-        "last_push": "2026-12-20T17:09:14Z",
+        "last_push": "2027-01-01T07:09:23Z",
         "archived": false,
-        "stars": 348,
+        "stars": 362,
         "root_files": 32,
         "security_policy_root": false,
         "dependency_manifests": [
@@ -18236,16 +18236,16 @@
     {
       "repo": "ChanMeng666/archlang",
       "url": "https://github.com/ChanMeng666/archlang",
-      "checked": "2026-12-19T21:27:53.963269+00:00",
+      "checked": "2027-01-01T07:11:49.450746+00:00",
       "status": "Review required",
       "notes": [
         "Some dependency entries were outside the supported or bounded review."
       ],
       "checks": {
         "license": "MIT",
-        "last_push": "2026-12-19T21:27:14Z",
+        "last_push": "2027-01-01T07:11:40Z",
         "archived": false,
-        "stars": 450,
+        "stars": 496,
         "root_files": 60,
         "security_policy_root": true,
         "dependency_manifests": [
@@ -18255,7 +18255,7 @@
         "install_script_names": [],
         "npm_lifecycle_hooks": [],
         "exact_pins_found": 3,
-        "unresolved_entries": 15,
+        "unresolved_entries": 16,
         "pins_checked": 3,
         "known_advisory_matches": 0
       },
@@ -18410,17 +18410,17 @@
     {
       "repo": "mlflow/mlflow",
       "url": "https://github.com/mlflow/mlflow",
-      "checked": "2026-12-20T05:15:59.614429+00:00",
+      "checked": "2027-01-01T07:11:49.450746+00:00",
       "status": "Review required",
       "notes": [
         "No exact dependency versions checked; lockfiles and transitive dependencies are not covered."
       ],
       "checks": {
         "license": "Apache-2.0",
-        "last_push": "2026-12-20T05:13:23Z",
+        "last_push": "2027-01-01T05:55:32Z",
         "archived": false,
-        "stars": 29299,
-        "root_files": 46,
+        "stars": 30926,
+        "root_files": 47,
         "security_policy_root": true,
         "dependency_manifests": [
           "pyproject.toml",
@@ -26732,6 +26732,239 @@
         "root_files": 11,
         "security_policy_root": false,
         "dependency_manifests": [],
+        "install_script_names": [],
+        "exact_pins_found": 0,
+        "unresolved_entries": 0,
+        "pins_checked": 0,
+        "known_advisory_matches": null
+      },
+      "errors": []
+    },
+    {
+      "repo": "ygncode/pi-web",
+      "url": "https://github.com/ygncode/pi-web",
+      "checked": "2027-01-01T07:11:49.450746+00:00",
+      "status": "Review required",
+      "notes": [
+        "Review installer scripts before running them.",
+        "npm install lifecycle hooks are declared; inspect before installation.",
+        "No exact dependency versions checked; lockfiles and transitive dependencies are not covered.",
+        "Some dependency entries were outside the supported or bounded review."
+      ],
+      "checks": {
+        "license": "MIT",
+        "last_push": "2027-01-01T07:07:13Z",
+        "archived": false,
+        "stars": 127,
+        "root_files": 29,
+        "security_policy_root": false,
+        "dependency_manifests": [
+          "go.mod",
+          "go.sum",
+          "package-lock.json",
+          "package.json"
+        ],
+        "install_script_names": [
+          "install.ps1",
+          "install.sh"
+        ],
+        "npm_lifecycle_hooks": [
+          "postinstall"
+        ],
+        "exact_pins_found": 0,
+        "unresolved_entries": 3,
+        "pins_checked": 0,
+        "known_advisory_matches": null
+      },
+      "errors": []
+    },
+    {
+      "repo": "modelplan/modelplan",
+      "url": "https://github.com/modelplan/modelplan",
+      "checked": "2027-01-01T07:11:49.450746+00:00",
+      "status": "Review required",
+      "notes": [
+        "Review installer scripts before running them.",
+        "No exact dependency versions checked; lockfiles and transitive dependencies are not covered."
+      ],
+      "checks": {
+        "license": "MIT",
+        "last_push": "2027-01-01T07:08:41Z",
+        "archived": false,
+        "stars": 76,
+        "root_files": 38,
+        "security_policy_root": true,
+        "dependency_manifests": [
+          "package.json"
+        ],
+        "install_script_names": [
+          "install.sh"
+        ],
+        "npm_lifecycle_hooks": [],
+        "exact_pins_found": 0,
+        "unresolved_entries": 0,
+        "pins_checked": 0,
+        "known_advisory_matches": null
+      },
+      "errors": []
+    },
+    {
+      "repo": "AvichalKhanna/sparecore",
+      "url": "https://github.com/AvichalKhanna/sparecore",
+      "checked": "2027-01-01T07:11:49.450746+00:00",
+      "status": "Review required",
+      "notes": [
+        "Review installer scripts before running them.",
+        "No exact dependency versions checked; lockfiles and transitive dependencies are not covered."
+      ],
+      "checks": {
+        "license": "Apache-2.0",
+        "last_push": "2027-01-01T07:06:45Z",
+        "archived": false,
+        "stars": 20,
+        "root_files": 24,
+        "security_policy_root": false,
+        "dependency_manifests": [],
+        "install_script_names": [
+          "install.ps1",
+          "install.sh"
+        ],
+        "exact_pins_found": 0,
+        "unresolved_entries": 0,
+        "pins_checked": 0,
+        "known_advisory_matches": null
+      },
+      "errors": []
+    },
+    {
+      "repo": "rolottr/orca-os",
+      "url": "https://github.com/rolottr/orca-os",
+      "checked": "2027-01-01T07:11:49.450746+00:00",
+      "status": "Review required",
+      "notes": [
+        "No exact dependency versions checked; lockfiles and transitive dependencies are not covered."
+      ],
+      "checks": {
+        "license": "MIT",
+        "last_push": "2027-01-01T07:05:04Z",
+        "archived": false,
+        "stars": 9,
+        "root_files": 21,
+        "security_policy_root": true,
+        "dependency_manifests": [],
+        "install_script_names": [],
+        "exact_pins_found": 0,
+        "unresolved_entries": 0,
+        "pins_checked": 0,
+        "known_advisory_matches": null
+      },
+      "errors": []
+    },
+    {
+      "repo": "Krittof/gemini-web-bridge-cli",
+      "url": "https://github.com/Krittof/gemini-web-bridge-cli",
+      "checked": "2027-01-01T07:11:49.450746+00:00",
+      "status": "Review required",
+      "notes": [
+        "Review installer scripts before running them.",
+        "No exact dependency versions checked; lockfiles and transitive dependencies are not covered.",
+        "Some dependency entries were outside the supported or bounded review."
+      ],
+      "checks": {
+        "license": "MIT",
+        "last_push": "2027-01-01T07:05:02Z",
+        "archived": false,
+        "stars": 123,
+        "root_files": 27,
+        "security_policy_root": false,
+        "dependency_manifests": [
+          "requirements.txt"
+        ],
+        "install_script_names": [
+          "Install.ps1",
+          "install.sh"
+        ],
+        "exact_pins_found": 0,
+        "unresolved_entries": 8,
+        "pins_checked": 0,
+        "known_advisory_matches": null
+      },
+      "errors": []
+    },
+    {
+      "repo": "MiniMax-AI/MiniMax-Code-MiniApps",
+      "url": "https://github.com/MiniMax-AI/MiniMax-Code-MiniApps",
+      "checked": "2027-01-01T07:11:49.450746+00:00",
+      "status": "Review required",
+      "notes": [
+        "No exact dependency versions checked; lockfiles and transitive dependencies are not covered."
+      ],
+      "checks": {
+        "license": "MIT",
+        "last_push": "2027-01-01T07:07:28Z",
+        "archived": false,
+        "stars": 114,
+        "root_files": 16,
+        "security_policy_root": false,
+        "dependency_manifests": [
+          "package-lock.json",
+          "package.json"
+        ],
+        "install_script_names": [],
+        "npm_lifecycle_hooks": [],
+        "exact_pins_found": 0,
+        "unresolved_entries": 0,
+        "pins_checked": 0,
+        "known_advisory_matches": null
+      },
+      "errors": []
+    },
+    {
+      "repo": "fishmingyu/agent-infra-cookbook",
+      "url": "https://github.com/fishmingyu/agent-infra-cookbook",
+      "checked": "2027-01-01T07:11:49.450746+00:00",
+      "status": "Review required",
+      "notes": [
+        "No exact dependency versions checked; lockfiles and transitive dependencies are not covered."
+      ],
+      "checks": {
+        "license": "MIT",
+        "last_push": "2027-01-01T07:09:12Z",
+        "archived": false,
+        "stars": 59,
+        "root_files": 23,
+        "security_policy_root": false,
+        "dependency_manifests": [
+          "pyproject.toml",
+          "uv.lock"
+        ],
+        "install_script_names": [],
+        "exact_pins_found": 0,
+        "unresolved_entries": 0,
+        "pins_checked": 0,
+        "known_advisory_matches": null
+      },
+      "errors": []
+    },
+    {
+      "repo": "S3096/tricut",
+      "url": "https://github.com/S3096/tricut",
+      "checked": "2027-01-01T07:11:49.450746+00:00",
+      "status": "Review required",
+      "notes": [
+        "No exact dependency versions checked; lockfiles and transitive dependencies are not covered."
+      ],
+      "checks": {
+        "license": "Apache-2.0",
+        "last_push": "2027-01-01T07:08:34Z",
+        "archived": false,
+        "stars": 11,
+        "root_files": 32,
+        "security_policy_root": true,
+        "dependency_manifests": [
+          "go.mod",
+          "go.sum"
+        ],
         "install_script_names": [],
         "exact_pins_found": 0,
         "unresolved_entries": 0,

@@ -1,9 +1,23 @@
 {
-  "updated": "2026-12-31T23:42:40.263738+00:00",
+  "updated": "2027-01-01T07:11:52.677682+00:00",
   "feeds": {
     "Remote OK": {
-      "last_attempt": "2026-12-31T23:42:40.263738+00:00",
+      "last_attempt": "2027-01-01T07:11:52.677682+00:00",
       "jobs": [
+        {
+          "title": "Registered Dietitian",
+          "company": "Nabi",
+          "url": "https://remoteOK.com/remote-jobs/remote-registered-dietitian-nabi-1139609",
+          "source": "Remote OK",
+          "location": "Shreveport",
+          "eligibility": "Check region",
+          "categories": [
+            "Virtual assistant"
+          ],
+          "posted": "2026-12-31T00:00:14+00:00",
+          "salary": "65000\u201390000 (units per listing)",
+          "kind": ""
+        },
         {
           "title": "Practice Growth Specialist",
           "company": "Fullscript",
@@ -117,11 +131,11 @@
           "kind": ""
         }
       ],
-      "last_success": "2026-12-31T23:42:40.263738+00:00",
+      "last_success": "2027-01-01T07:11:52.677682+00:00",
       "error": null
     },
     "Remotive": {
-      "last_attempt": "2026-12-31T23:42:40.263738+00:00",
+      "last_attempt": "2027-01-01T07:11:52.677682+00:00",
       "jobs": [
         {
           "title": "Remote Office Assistant",
@@ -180,7 +194,7 @@
           "kind": "freelance"
         }
       ],
-      "last_success": "2026-12-31T23:42:40.263738+00:00",
+      "last_success": "2027-01-01T07:11:52.677682+00:00",
       "error": null
     }
   },
@@ -295,6 +309,20 @@
       ],
       "posted": "2026-12-23T16:19:41+00:00",
       "salary": "200000\u2013240000 (units per listing)",
+      "kind": ""
+    },
+    {
+      "title": "Registered Dietitian",
+      "company": "Nabi",
+      "url": "https://remoteOK.com/remote-jobs/remote-registered-dietitian-nabi-1139609",
+      "source": "Remote OK",
+      "location": "Shreveport",
+      "eligibility": "Check region",
+      "categories": [
+        "Virtual assistant"
+      ],
+      "posted": "2026-12-31T00:00:14+00:00",
+      "salary": "65000\u201390000 (units per listing)",
       "kind": ""
     },
     {
