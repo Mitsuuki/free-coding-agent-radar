@@ -1,6 +1,6 @@
 {
-  "updated": "2027-01-02T06:43:02.390537+00:00",
-  "eligible": 188,
+  "updated": "2027-01-02T16:24:30.360797+00:00",
+  "eligible": 196,
   "audits": [
     {
       "repo": "CodebuffAI/freebuff",
@@ -664,7 +664,7 @@
     {
       "repo": "tashfeenahmed/freellmapi",
       "url": "https://github.com/tashfeenahmed/freellmapi",
-      "checked": "2026-12-22T19:26:51.008354+00:00",
+      "checked": "2027-01-02T16:24:30.360797+00:00",
       "status": "Review required",
       "notes": [
         "No exact dependency versions checked; lockfiles and transitive dependencies are not covered.",
@@ -672,10 +672,10 @@
       ],
       "checks": {
         "license": "MIT",
-        "last_push": "2026-12-22T08:53:47Z",
+        "last_push": "2027-01-02T14:40:55Z",
         "archived": false,
-        "stars": 68135,
-        "root_files": 40,
+        "stars": 71701,
+        "root_files": 29,
         "security_policy_root": true,
         "dependency_manifests": [
           "package-lock.json",
@@ -746,7 +746,7 @@
     {
       "repo": "ClawLabsAI/free-ai-models",
       "url": "https://github.com/ClawLabsAI/free-ai-models",
-      "checked": "2026-12-23T01:28:14.985762+00:00",
+      "checked": "2027-01-02T16:24:30.360797+00:00",
       "status": "Review required",
       "notes": [
         "No exact dependency versions checked; lockfiles and transitive dependencies are not covered.",
@@ -754,9 +754,9 @@
       ],
       "checks": {
         "license": "MIT",
-        "last_push": "2026-12-22T11:08:27Z",
+        "last_push": "2027-01-02T11:11:28Z",
         "archived": false,
-        "stars": 330,
+        "stars": 350,
         "root_files": 12,
         "security_policy_root": false,
         "dependency_manifests": [
@@ -9065,17 +9065,17 @@
     {
       "repo": "using-system/otelyssey",
       "url": "https://github.com/using-system/otelyssey",
-      "checked": "2026-12-20T19:23:56.403524+00:00",
+      "checked": "2027-01-02T16:24:30.360797+00:00",
       "status": "Review required",
       "notes": [
         "No exact dependency versions checked; lockfiles and transitive dependencies are not covered."
       ],
       "checks": {
         "license": "MIT",
-        "last_push": "2026-12-20T09:28:41Z",
+        "last_push": "2027-01-02T16:22:32Z",
         "archived": false,
-        "stars": 179,
-        "root_files": 22,
+        "stars": 193,
+        "root_files": 23,
         "security_policy_root": true,
         "dependency_manifests": [
           "pyproject.toml",
@@ -27523,6 +27523,259 @@
         "exact_pins_found": 21,
         "unresolved_entries": 1,
         "pins_checked": 21,
+        "known_advisory_matches": 0
+      },
+      "errors": []
+    },
+    {
+      "repo": "nicedreamzapp/claude-code-local",
+      "url": "https://github.com/nicedreamzapp/claude-code-local",
+      "checked": "2027-01-02T16:24:30.360797+00:00",
+      "status": "Review required",
+      "notes": [
+        "Review installer scripts before running them.",
+        "No exact dependency versions checked; lockfiles and transitive dependencies are not covered."
+      ],
+      "checks": {
+        "license": "MIT",
+        "last_push": "2027-01-02T16:22:18Z",
+        "archived": false,
+        "stars": 3751,
+        "root_files": 35,
+        "security_policy_root": true,
+        "dependency_manifests": [],
+        "install_script_names": [
+          "install.ps1",
+          "install.sh",
+          "setup.sh"
+        ],
+        "exact_pins_found": 0,
+        "unresolved_entries": 0,
+        "pins_checked": 0,
+        "known_advisory_matches": null
+      },
+      "errors": []
+    },
+    {
+      "repo": "narumiruna/pi-extensions",
+      "url": "https://github.com/narumiruna/pi-extensions",
+      "checked": "2027-01-02T16:24:30.360797+00:00",
+      "status": "Review required",
+      "notes": [
+        "npm install lifecycle hooks are declared; inspect before installation.",
+        "Some dependency entries were outside the supported or bounded review."
+      ],
+      "checks": {
+        "license": "MIT",
+        "last_push": "2027-01-02T16:22:37Z",
+        "archived": false,
+        "stars": 850,
+        "root_files": 21,
+        "security_policy_root": false,
+        "dependency_manifests": [
+          "package-lock.json",
+          "package.json"
+        ],
+        "install_script_names": [],
+        "npm_lifecycle_hooks": [
+          "prepare"
+        ],
+        "exact_pins_found": 15,
+        "unresolved_entries": 7,
+        "pins_checked": 15,
+        "known_advisory_matches": 0
+      },
+      "errors": []
+    },
+    {
+      "repo": "7shdcd77cb-ship-it/awesome-free-ai-apis",
+      "url": "https://github.com/7shdcd77cb-ship-it/awesome-free-ai-apis",
+      "checked": "2027-01-02T16:24:30.360797+00:00",
+      "status": "Review required",
+      "notes": [
+        "No exact dependency versions checked; lockfiles and transitive dependencies are not covered."
+      ],
+      "checks": {
+        "license": "MIT",
+        "last_push": "2027-01-02T16:23:55Z",
+        "archived": false,
+        "stars": 683,
+        "root_files": 27,
+        "security_policy_root": false,
+        "dependency_manifests": [],
+        "install_script_names": [],
+        "exact_pins_found": 0,
+        "unresolved_entries": 0,
+        "pins_checked": 0,
+        "known_advisory_matches": null
+      },
+      "errors": []
+    },
+    {
+      "repo": "AaravKashyap12/advise-project-approach",
+      "url": "https://github.com/AaravKashyap12/advise-project-approach",
+      "checked": "2027-01-02T16:24:30.360797+00:00",
+      "status": "Review required",
+      "notes": [
+        "No exact dependency versions checked; lockfiles and transitive dependencies are not covered."
+      ],
+      "checks": {
+        "license": "MIT",
+        "last_push": "2027-01-02T16:21:00Z",
+        "archived": false,
+        "stars": 336,
+        "root_files": 22,
+        "security_policy_root": true,
+        "dependency_manifests": [],
+        "install_script_names": [],
+        "exact_pins_found": 0,
+        "unresolved_entries": 0,
+        "pins_checked": 0,
+        "known_advisory_matches": null
+      },
+      "errors": []
+    },
+    {
+      "repo": "Gentleman-Programming/gentleman-architecture-agents",
+      "url": "https://github.com/Gentleman-Programming/gentleman-architecture-agents",
+      "checked": "2027-01-02T16:24:30.360797+00:00",
+      "status": "Review required",
+      "notes": [
+        "License needs manual review.",
+        "No exact dependency versions checked; lockfiles and transitive dependencies are not covered."
+      ],
+      "checks": {
+        "license": "Not detected",
+        "last_push": "2027-01-02T16:20:42Z",
+        "archived": false,
+        "stars": 145,
+        "root_files": 2,
+        "security_policy_root": false,
+        "dependency_manifests": [],
+        "install_script_names": [],
+        "exact_pins_found": 0,
+        "unresolved_entries": 0,
+        "pins_checked": 0,
+        "known_advisory_matches": null
+      },
+      "errors": []
+    },
+    {
+      "repo": "aisathome/aisathome",
+      "url": "https://github.com/aisathome/aisathome",
+      "checked": "2027-01-02T16:24:30.360797+00:00",
+      "status": "Review required",
+      "notes": [
+        "No exact dependency versions checked; lockfiles and transitive dependencies are not covered."
+      ],
+      "checks": {
+        "license": "Apache-2.0",
+        "last_push": "2027-01-02T16:20:52Z",
+        "archived": false,
+        "stars": 10,
+        "root_files": 23,
+        "security_policy_root": false,
+        "dependency_manifests": [
+          "go.mod",
+          "go.sum"
+        ],
+        "install_script_names": [],
+        "exact_pins_found": 0,
+        "unresolved_entries": 0,
+        "pins_checked": 0,
+        "known_advisory_matches": null
+      },
+      "errors": []
+    },
+    {
+      "repo": "xsignon-secure/E2E",
+      "url": "https://github.com/xsignon-secure/E2E",
+      "checked": "2027-01-02T16:24:30.360797+00:00",
+      "status": "Review required",
+      "notes": [
+        "npm install lifecycle hooks are declared; inspect before installation.",
+        "Some dependency entries were outside the supported or bounded review."
+      ],
+      "checks": {
+        "license": "MIT",
+        "last_push": "2027-01-02T16:20:59Z",
+        "archived": false,
+        "stars": 7,
+        "root_files": 36,
+        "security_policy_root": true,
+        "dependency_manifests": [
+          "package-lock.json",
+          "package.json"
+        ],
+        "install_script_names": [],
+        "npm_lifecycle_hooks": [
+          "prepare"
+        ],
+        "exact_pins_found": 3,
+        "unresolved_entries": 8,
+        "pins_checked": 3,
+        "known_advisory_matches": 0
+      },
+      "errors": []
+    },
+    {
+      "repo": "aijacob/nemesis",
+      "url": "https://github.com/aijacob/nemesis",
+      "checked": "2027-01-02T16:24:30.360797+00:00",
+      "status": "Review required",
+      "notes": [
+        "No exact dependency versions checked; lockfiles and transitive dependencies are not covered."
+      ],
+      "checks": {
+        "license": "Apache-2.0",
+        "last_push": "2027-01-02T16:22:27Z",
+        "archived": false,
+        "stars": 6,
+        "root_files": 22,
+        "security_policy_root": true,
+        "dependency_manifests": [
+          "package.json"
+        ],
+        "install_script_names": [],
+        "npm_lifecycle_hooks": [],
+        "exact_pins_found": 0,
+        "unresolved_entries": 0,
+        "pins_checked": 0,
+        "known_advisory_matches": null
+      },
+      "errors": []
+    },
+    {
+      "repo": "aemwhozz/nooncut",
+      "url": "https://github.com/aemwhozz/nooncut",
+      "checked": "2027-01-02T16:24:30.360797+00:00",
+      "status": "Review required",
+      "notes": [
+        "Review installer scripts before running them.",
+        "Some dependency entries were outside the supported or bounded review."
+      ],
+      "checks": {
+        "license": "AGPL-3.0",
+        "last_push": "2027-01-02T16:24:23Z",
+        "archived": false,
+        "stars": 6,
+        "root_files": 112,
+        "security_policy_root": true,
+        "dependency_manifests": [
+          "package-lock.json",
+          "package.json",
+          "requirements.txt"
+        ],
+        "install_script_names": [
+          "Install.cmd",
+          "install.mjs",
+          "install.ps1",
+          "install.sh"
+        ],
+        "npm_lifecycle_hooks": [],
+        "exact_pins_found": 9,
+        "unresolved_entries": 50,
+        "pins_checked": 9,
         "known_advisory_matches": 0
       },
       "errors": []
