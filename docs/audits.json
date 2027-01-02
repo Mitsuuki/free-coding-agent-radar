@@ -1,5 +1,5 @@
 {
-  "updated": "2027-01-01T23:50:12.325355+00:00",
+  "updated": "2027-01-02T06:43:02.390537+00:00",
   "eligible": 188,
   "audits": [
     {
@@ -500,17 +500,17 @@
     {
       "repo": "open-free-llm-api/awesome-freellm-apis",
       "url": "https://github.com/open-free-llm-api/awesome-freellm-apis",
-      "checked": "2026-12-22T19:26:51.008354+00:00",
+      "checked": "2027-01-02T06:43:02.390537+00:00",
       "status": "Review required",
       "notes": [
         "No exact dependency versions checked; lockfiles and transitive dependencies are not covered."
       ],
       "checks": {
         "license": "MIT",
-        "last_push": "2026-12-22T10:38:35Z",
+        "last_push": "2027-01-01T11:40:20Z",
         "archived": false,
-        "stars": 6958,
-        "root_files": 12,
+        "stars": 7191,
+        "root_files": 14,
         "security_policy_root": false,
         "dependency_manifests": [],
         "install_script_names": [],
@@ -524,16 +524,16 @@
     {
       "repo": "nejib1/Free-LLM",
       "url": "https://github.com/nejib1/Free-LLM",
-      "checked": "2026-12-22T10:27:25.841313+00:00",
+      "checked": "2027-01-02T06:43:02.390537+00:00",
       "status": "Review required",
       "notes": [
         "No exact dependency versions checked; lockfiles and transitive dependencies are not covered."
       ],
       "checks": {
         "license": "MIT",
-        "last_push": "2026-12-22T03:00:06Z",
+        "last_push": "2027-01-02T03:00:06Z",
         "archived": false,
-        "stars": 1419,
+        "stars": 1534,
         "root_files": 27,
         "security_policy_root": true,
         "dependency_manifests": [
@@ -872,16 +872,16 @@
     {
       "repo": "kitepon/aiterm-mcp",
       "url": "https://github.com/kitepon/aiterm-mcp",
-      "checked": "2026-12-07T00:21:55.522311+00:00",
+      "checked": "2027-01-02T06:43:02.390537+00:00",
       "status": "Review required",
       "notes": [
         "Some dependency entries were outside the supported or bounded review."
       ],
       "checks": {
         "license": "MIT",
-        "last_push": "2026-12-06T02:20:23Z",
+        "last_push": "2027-01-02T06:39:03Z",
         "archived": false,
-        "stars": 6,
+        "stars": 7,
         "root_files": 31,
         "security_policy_root": true,
         "dependency_manifests": [
@@ -20262,16 +20262,16 @@
     {
       "repo": "shashankpandya/claude-code-freellmapi",
       "url": "https://github.com/shashankpandya/claude-code-freellmapi",
-      "checked": "2026-12-22T19:26:51.008354+00:00",
+      "checked": "2027-01-02T06:43:02.390537+00:00",
       "status": "Review required",
       "notes": [
         "No exact dependency versions checked; lockfiles and transitive dependencies are not covered."
       ],
       "checks": {
         "license": "MIT",
-        "last_push": "2026-12-22T17:03:19Z",
+        "last_push": "2026-12-31T14:59:44Z",
         "archived": false,
-        "stars": 40,
+        "stars": 58,
         "root_files": 16,
         "security_policy_root": true,
         "dependency_manifests": [],
@@ -27300,6 +27300,230 @@
         "unresolved_entries": 0,
         "pins_checked": 0,
         "known_advisory_matches": null
+      },
+      "errors": []
+    },
+    {
+      "repo": "krl-gr/upcomputer",
+      "url": "https://github.com/krl-gr/upcomputer",
+      "checked": "2027-01-02T06:43:02.390537+00:00",
+      "status": "Review required",
+      "notes": [
+        "npm install lifecycle hooks are declared; inspect before installation.",
+        "Some dependency entries were outside the supported or bounded review."
+      ],
+      "checks": {
+        "license": "MIT",
+        "last_push": "2027-01-02T06:36:06Z",
+        "archived": false,
+        "stars": 596,
+        "root_files": 47,
+        "security_policy_root": true,
+        "dependency_manifests": [
+          "package.json",
+          "pnpm-lock.yaml"
+        ],
+        "install_script_names": [],
+        "npm_lifecycle_hooks": [
+          "prepare"
+        ],
+        "exact_pins_found": 4,
+        "unresolved_entries": 2,
+        "pins_checked": 4,
+        "known_advisory_matches": 0
+      },
+      "errors": []
+    },
+    {
+      "repo": "1337isnot1337/stratopass",
+      "url": "https://github.com/1337isnot1337/stratopass",
+      "checked": "2027-01-02T06:43:02.390537+00:00",
+      "status": "Review required",
+      "notes": [
+        "No exact dependency versions checked; lockfiles and transitive dependencies are not covered."
+      ],
+      "checks": {
+        "license": "MIT",
+        "last_push": "2027-01-02T06:42:37Z",
+        "archived": false,
+        "stars": 20,
+        "root_files": 15,
+        "security_policy_root": false,
+        "dependency_manifests": [],
+        "install_script_names": [],
+        "exact_pins_found": 0,
+        "unresolved_entries": 0,
+        "pins_checked": 0,
+        "known_advisory_matches": null
+      },
+      "errors": []
+    },
+    {
+      "repo": "zhitongblog/unterm",
+      "url": "https://github.com/zhitongblog/unterm",
+      "checked": "2027-01-02T06:43:02.390537+00:00",
+      "status": "Review required",
+      "notes": [
+        "License needs manual review.",
+        "No exact dependency versions checked; lockfiles and transitive dependencies are not covered."
+      ],
+      "checks": {
+        "license": "NOASSERTION",
+        "last_push": "2027-01-02T06:40:18Z",
+        "archived": false,
+        "stars": 34,
+        "root_files": 70,
+        "security_policy_root": false,
+        "dependency_manifests": [
+          "Cargo.lock",
+          "Cargo.toml"
+        ],
+        "install_script_names": [],
+        "exact_pins_found": 0,
+        "unresolved_entries": 0,
+        "pins_checked": 0,
+        "known_advisory_matches": null
+      },
+      "errors": []
+    },
+    {
+      "repo": "amlyczz/dsh-agy-link",
+      "url": "https://github.com/amlyczz/dsh-agy-link",
+      "checked": "2027-01-02T06:43:02.390537+00:00",
+      "status": "Review required",
+      "notes": [
+        "License needs manual review.",
+        "npm install lifecycle hooks are declared; inspect before installation.",
+        "Some dependency entries were outside the supported or bounded review."
+      ],
+      "checks": {
+        "license": "NOASSERTION",
+        "last_push": "2027-01-02T06:41:22Z",
+        "archived": false,
+        "stars": 376,
+        "root_files": 23,
+        "security_policy_root": false,
+        "dependency_manifests": [
+          "package-lock.json",
+          "package.json"
+        ],
+        "install_script_names": [],
+        "npm_lifecycle_hooks": [
+          "prepare"
+        ],
+        "exact_pins_found": 3,
+        "unresolved_entries": 11,
+        "pins_checked": 3,
+        "known_advisory_matches": 0
+      },
+      "errors": []
+    },
+    {
+      "repo": "esrrhs/divvy",
+      "url": "https://github.com/esrrhs/divvy",
+      "checked": "2027-01-02T06:43:02.390537+00:00",
+      "status": "Review required",
+      "notes": [
+        "No exact dependency versions checked; lockfiles and transitive dependencies are not covered."
+      ],
+      "checks": {
+        "license": "MIT",
+        "last_push": "2027-01-02T06:38:44Z",
+        "archived": false,
+        "stars": 62,
+        "root_files": 13,
+        "security_policy_root": false,
+        "dependency_manifests": [
+          "go.mod",
+          "go.sum"
+        ],
+        "install_script_names": [],
+        "exact_pins_found": 0,
+        "unresolved_entries": 0,
+        "pins_checked": 0,
+        "known_advisory_matches": null
+      },
+      "errors": []
+    },
+    {
+      "repo": "851-labs/codevisor",
+      "url": "https://github.com/851-labs/codevisor",
+      "checked": "2027-01-02T06:43:02.390537+00:00",
+      "status": "Review required",
+      "notes": [
+        "Published advisories match one or more checked dependency versions; review upgrades before use."
+      ],
+      "checks": {
+        "license": "AGPL-3.0",
+        "last_push": "2027-01-02T06:42:48Z",
+        "archived": false,
+        "stars": 34,
+        "root_files": 42,
+        "security_policy_root": false,
+        "dependency_manifests": [
+          "package.json"
+        ],
+        "install_script_names": [],
+        "npm_lifecycle_hooks": [],
+        "exact_pins_found": 11,
+        "unresolved_entries": 0,
+        "pins_checked": 11,
+        "known_advisory_matches": 2
+      },
+      "errors": []
+    },
+    {
+      "repo": "Randomizez/pycodex",
+      "url": "https://github.com/Randomizez/pycodex",
+      "checked": "2027-01-02T06:43:02.390537+00:00",
+      "status": "Review required",
+      "notes": [
+        "No exact dependency versions checked; lockfiles and transitive dependencies are not covered."
+      ],
+      "checks": {
+        "license": "Apache-2.0",
+        "last_push": "2027-01-02T06:41:56Z",
+        "archived": false,
+        "stars": 29,
+        "root_files": 16,
+        "security_policy_root": false,
+        "dependency_manifests": [
+          "pyproject.toml"
+        ],
+        "install_script_names": [],
+        "exact_pins_found": 0,
+        "unresolved_entries": 0,
+        "pins_checked": 0,
+        "known_advisory_matches": null
+      },
+      "errors": []
+    },
+    {
+      "repo": "kuchugurin/ai-delivery-board",
+      "url": "https://github.com/kuchugurin/ai-delivery-board",
+      "checked": "2027-01-02T06:43:02.390537+00:00",
+      "status": "Review required",
+      "notes": [
+        "License needs manual review.",
+        "Some dependency entries were outside the supported or bounded review."
+      ],
+      "checks": {
+        "license": "NOASSERTION",
+        "last_push": "2027-01-02T06:40:21Z",
+        "archived": false,
+        "stars": 16,
+        "root_files": 23,
+        "security_policy_root": true,
+        "dependency_manifests": [
+          "package-lock.json",
+          "package.json"
+        ],
+        "install_script_names": [],
+        "npm_lifecycle_hooks": [],
+        "exact_pins_found": 21,
+        "unresolved_entries": 1,
+        "pins_checked": 21,
+        "known_advisory_matches": 0
       },
       "errors": []
     }
